@@ -21,31 +21,20 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-          cache: "npm"
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Run ESLint
-        run: npm run lint
-
-      - name: Check formatting
-        run: npm run format:check
-
-      - name: Type check
-        run: npm run typecheck
-
-      - name: Build with Next.js
-        run: npm run build
+      - name: Verify Studio export
+        run: |
+          test -s dist/index.html
+          test -s dist/Daniel-Agostinho.pdf
+          test -s dist/library/index.html
+          test -s dist/components/button/index.html
+          test -d dist/_next/static
+          grep -q 'folio studio' dist/index.html
+          diff CNAME dist/CNAME
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
+          path: ./dist
 
   deploy:
     environment:

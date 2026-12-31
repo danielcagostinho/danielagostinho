@@ -1,0 +1,101 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
+22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+23:I[514,["7378","$10","494","$22"],"PageTransition"]
+2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+32:"ViewportBoundary"
+33:I[40445,[],"$32"]
+34:"MetadataBoundary"
+35:I[40445,[],"$34"]
+36:"$Sreact.suspense"
+37:I[4232,[],"IconMark"]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+1e:X
+27:X
+27:C
+2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SegmentedControl"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","TradeSide",{"demo":{"id":"TradeSide","key":"SegmentedControl/TradeSide","title":"Trade side","description":"Accent tones make the active side the signal: `primary` for long, `destructive` for short.","code":"import { useState } from \"react\";\nimport { SegmentedControl } from \"@/components/ui\";\n\ntype Side = \"long\" | \"short\";\n\nexport default function SegmentedControlTradeSide() {\n  const [side, setSide] = useState<Side>(\"long\");\n\n  return (\n    <div className=\"mx-auto w-full max-w-xs\">\n      <SegmentedControl\n        ariaLabel=\"Trade side\"\n        size=\"lg\"\n        value={side}\n        onChange={setSide}\n        options={[\n          { value: \"long\", label: \"Long\", tone: \"primary\" },\n          { value: \"short\", label: \"Short\", tone: \"destructive\" },\n        ]}\n      />\n    </div>\n  );\n}"}}],["$","$L2b","Animated",{"demo":{"id":"Animated","key":"SegmentedControl/Animated","title":"Animated thumb","description":"`animated` slides a shared chip between neutral options.","code":"import { useState } from \"react\";\nimport { SegmentedControl } from \"@/components/ui\";\n\ntype Mode = \"market\" | \"limit\" | \"twap\";\n\nexport default function SegmentedControlAnimated() {\n  const [mode, setMode] = useState<Mode>(\"market\");\n\n  return (\n    <div className=\"mx-auto flex w-full max-w-xs flex-col gap-3\">\n      <SegmentedControl\n        ariaLabel=\"Order type\"\n        animated\n        value={mode}\n        onChange={setMode}\n        options={[\n          { value: \"market\", label: \"Market\" },\n          { value: \"limit\", label: \"Limit\" },\n          { value: \"twap\", label: \"TWAP\", disabled: true },\n        ]}\n      />\n      <p className=\"body-sm text-center text-muted-foreground\">\n        {mode === \"market\" ? \"Fills now at the best available price.\" : \"Rests on the book until your price is hit.\"}\n      </p>\n    </div>\n  );\n}"}}],"$L2c"]]}],"$L2d","$L2e"]}],"$L2f"]}],null,"$L30"]}],"p":"$@31","v":null,"s":"$1e"}}]]
+28:[["children",{"s":{"n":"slug","t":"d","k":"segmented-control","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
+25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
+1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L33",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L35",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$36",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SegmentedControl · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L37","2",{}]]}]}],null]}],null]}],"p":"$@38","v":null,"s":"$1e"}},"u":"$@39","b":"7QVPQQzDscKLzmYUWw5i6"}
+3b:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+40:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+41:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+42:I[40445,[],"OutletBoundary"]
+3a:T43c,import { useState } from "react";
+import { SegmentedControl } from "@/components/ui";
+
+type Density = "compact" | "comfortable" | "spacious";
+
+export default function SegmentedControlRadio() {
+  const [density, setDensity] = useState<Density>("comfortable");
+
+  return (
+    <div className="mx-auto flex w-full max-w-lg items-center justify-between gap-4 rounded-2xl bg-card px-5 py-4">
+      <div className="flex flex-col">
+        <span className="body font-medium text-foreground">Table density</span>
+        <span className="body-sm text-muted-foreground">Row height in positions and activity.</span>
+      </div>
+      <SegmentedControl
+        ariaLabel="Table density"
+        selectionMode="radio"
+        surface="inset"
+        size="sm"
+        stretch={false}
+        value={density}
+        onChange={setDensity}
+        options={[
+          { value: "compact", label: "Compact", tone: "subtle" },
+          { value: "comfortable", label: "Default", tone: "subtle" },
+          { value: "spacious", label: "Roomy", tone: "subtle" },
+        ]}
+      />
+    </div>
+  );
+}2c:["$","$L2b","Radio",{"demo":{"id":"Radio","key":"SegmentedControl/Radio","title":"Radio group in settings","description":"Radio `selectionMode` renders a fieldset with radio semantics; `inset` + `sm` suit settings rows.","code":"$3a"}}]
+2d:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared app-tier segmented toggle for compact two-or-three choice controls such as ticket side pickers, transfer mode switches, density settings, and inline token/mode selectors."}],"\n",["$","p","p-1",{"children":"Use this before building another rounded row of mutually-exclusive buttons by hand."}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"The control has a small fixed set of mutually-exclusive options."}],"\n",["$","li","li-1",{"children":"Each option should reuse the same active/inactive interaction treatment."}],"\n",["$","li","li-2",{"children":"The choices belong in dense product surfaces like Shells tickets, modal headers, or settings rows."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"The control is true route navigation. Use tabs or links."}],"\n",["$","li","li-1",{"children":"The selection needs dropdown behavior, search, or async loading. Use a menu/combobox/select instead."}],"\n",["$","li","li-2",{"children":"The UI is a one-off visual treatment with no second consumer."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"surface"}],": ",["$","code","code-1",{"children":"inset"}],", ",["$","code","code-2",{"children":"panel"}],", ",["$","code","code-3",{"children":"overlay"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"selectionMode"}],": ",["$","code","code-1",{"children":"pressed"}]," or ",["$","code","code-2",{"children":"radio"}]]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"options[].tone"}],": ",["$","code","code-1",{"children":"default"}],", ",["$","code","code-2",{"children":"subtle"}],", ",["$","code","code-3",{"children":"primary"}],", ",["$","code","code-4",{"children":"destructive"}]]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"options[].label"}],": accepts ",["$","code","code-1",{"children":"ReactNode"}]," so dense labels can include supporting text or iconography"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Always pass a meaningful ",["$","code","code-0",{"children":"ariaLabel"}],"."]}],"\n",["$","li","li-1",{"children":["Prefer ",["$","code","code-0",{"children":"selectionMode=\"radio\""}]," when the control behaves like a radio group in forms or settings."]}],"\n",["$","li","li-2",{"children":["Prefer ",["$","code","code-0",{"children":"selectionMode=\"pressed\""}]," for mode toggles that swap local UI state without acting like a form field."]}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":"Extend the shared tones and sizes before duplicating active-state class strings inline."}],"\n",["$","li","li-1",{"children":["Keep per-option ",["$","code","code-0",{"children":"className"}]," for light content tweaks, not for reimplementing the whole primitive."]}],"\n",["$","li","li-2",{"children":"If a wrapper needs a brand-new chrome treatment, add a documented variant here instead of cloning the component."}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L3b","pre-0,code-0",{"code":"<SegmentedControl\n  ariaLabel=\"Transfer direction\"\n  value={mode}\n  onChange={setMode}\n  options={[\n    { value: \"deposit\", label: \"Deposit\", tone: \"primary\" },\n    { value: \"withdraw\", label: \"Withdraw\", tone: \"primary\" },\n  ]}\n/>\n\n<SegmentedControl\n  ariaLabel=\"Display density\"\n  selectionMode=\"radio\"\n  surface=\"inset\"\n  size=\"sm\"\n  value={density}\n  onChange={setDensity}\n  options={[\n    { value: \"small\", label: <span className=\"text-[13px]\">Aa</span>, tone: \"subtle\" },\n    { value: \"medium\", label: <span className=\"text-[14px]\">Aa</span>, tone: \"subtle\" },\n    { value: \"large\", label: <span className=\"text-[16px]\">Aa</span>, tone: \"subtle\" },\n  ]}\n/>","lang":"tsx","className":"my-4"}],"\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f"]}]}]
+2e:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/labeled-field","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L40",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"LabeledField"}]]}],["$","$L1c",null,{"href":"/components/sliding-segmented-control","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L40",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SlidingSegmentedControl"}]]}]]}]
+2f:["$","$L41",null,{"items":[{"id":"examples","text":"Examples"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"},{"id":"references","text":"References"}]}]
+30:["$","$L42",null,{"children":["$","$36",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
+1e:300
+3c:["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}]
+3d:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Another raw ",["$","code","code-0",{"children":"<button>"}]," row with copied rounded/background/active classes."]}],"\n",["$","li","li-1",{"children":"A local wrapper whose only job is rebuilding this primitive's active-state logic."}],"\n",["$","li","li-2",{"children":["Using ",["$","code","code-0",{"children":"SegmentedControl"}]," for actual page navigation just because the visuals look close."]}],"\n"]}]
+3e:["$","h2","h2-8",{"id":"references","children":"References"}]
+3f:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":["Story: ",["$","code","code-0",{"children":"apps/web/src/components/ui/SegmentedControl/SegmentedControl.stories.tsx"}]]}],"\n",["$","li","li-1",{"children":["Source: ",["$","code","code-0",{"children":"apps/web/src/components/ui/SegmentedControl/SegmentedControl.tsx"}]]}],"\n",["$","li","li-2",{"children":["Library index: ",["$","code","code-0",{"children":"apps/web/src/components/UI_COMPONENT_LIBRARY.md"}]]}],"\n"]}]
+43:null
+39:true
+1e:C
+29:"$undefined"
+26:"$undefined"
+24:"$undefined"
+1d:"$undefined"
+38:"$undefined"
+31:"$undefined"

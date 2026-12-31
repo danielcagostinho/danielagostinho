@@ -1,0 +1,243 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
+22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+23:I[514,["7378","$10","494","$22"],"PageTransition"]
+2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+34:"ViewportBoundary"
+35:I[40445,[],"$34"]
+36:"MetadataBoundary"
+37:I[40445,[],"$36"]
+38:"$Sreact.suspense"
+39:I[4232,[],"IconMark"]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+1e:X
+27:X
+27:C
+2c:T918,import { Settings2 } from "lucide-react";
+import { useState } from "react";
+import { SegmentedControl } from "@/components/ui";
+import {
+  Popover,
+  PopoverAlign,
+  PopoverContent,
+  PopoverHeader,
+  PopoverTrigger,
+} from "@/components/ui/Popover";
+
+type Slippage = "0.1" | "0.5" | "1.0";
+
+export default function PopoverSlippageSettings() {
+  const [slippage, setSlippage] = useState<Slippage>("0.5");
+
+  return (
+    <div className="mx-auto flex w-full max-w-sm items-center justify-between rounded-2xl bg-card px-4 py-3">
+      <div className="flex flex-col">
+        <span className="label-xs text-muted-foreground">Swap 1,000 USDC to ETH</span>
+        <span className="body text-foreground tabular-nums">Max slippage {slippage}%</span>
+      </div>
+      <Popover>
+        <PopoverTrigger
+          aria-label="Swap settings"
+          className="grid size-8 cursor-pointer place-items-center rounded-lg text-muted-foreground outline-none transition-[background-color,color] duration-150 ease-out hover:bg-surface-2 hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60 data-popup-open:bg-surface-2 data-popup-open:text-foreground"
+        >
+          <Settings2 className="size-4" aria-hidden />
+        </PopoverTrigger>
+        <PopoverContent align={PopoverAlign.End}>
+          <PopoverHeader
+            title="Slippage tolerance"
+            description="Your swap reverts if the price moves more than this before it settles."
+            showCloseButton
+          />
+          <SegmentedControl
+            ariaLabel="Slippage tolerance"
+            selectionMode="radio"
+            animated
+            size="sm"
+            value={slippage}
+            onChange={setSlippage}
+            options={[
+              { value: "0.1", label: <span className="tabular-nums">0.1%</span> },
+              { value: "0.5", label: <span className="tabular-nums">0.5%</span> },
+              { value: "1.0", label: <span className="tabular-nums">1.0%</span> },
+            ]}
+          />
+          <p className="label-xs text-muted-foreground">
+            Minimum received{" "}
+            <span className="text-foreground tabular-nums">
+              {(0.2931 * (1 - Number(slippage) / 100)).toFixed(4)} ETH
+            </span>
+          </p>
+        </PopoverContent>
+      </Popover>
+    </div>
+  );
+}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Overlays"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Popover"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Click-to-open panel anchored to a trigger, on @base-ui/react/popover, with DS chrome (bg-card, inset ring, rounded-2xl), an optional arrow and a title/description/close header."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","SlippageSettings",{"demo":{"id":"SlippageSettings","key":"Popover/SlippageSettings","title":"Settings popover","description":"Anchored panel with a header, close button and live controls. Click outside or press Escape to dismiss.","code":"$2c"}}],"$L2d","$L2e"]]}],"$L2f","$L30"]}],"$L31"]}],null,"$L32"]}],"p":"$@33","v":null,"s":"$1e"}}]]
+28:[["children",{"s":{"n":"slug","t":"d","k":"popover","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
+25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
+1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L35",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L37",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$38",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Popover · Component Library"}],["$","meta","1",{"name":"description","content":"Click-to-open panel anchored to a trigger, on @base-ui/react/popover, with DS chrome (bg-card, inset ring, rounded-2xl), an optional arrow and a title/description/close header."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L39","3",{}]]}]}],null]}],null]}],"p":"$@3a","v":null,"s":"$1e"}},"u":"$@3b","b":"7QVPQQzDscKLzmYUWw5i6"}
+3e:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+4b:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+4c:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+4d:I[40445,[],"OutletBoundary"]
+3c:T7c2,import { Info } from "lucide-react";
+import {
+  Popover,
+  PopoverContent,
+  PopoverHeader,
+  PopoverSide,
+  PopoverTrigger,
+} from "@/components/ui/Popover";
+
+const BREAKDOWN = [
+  { label: "Lending yield", value: "+5.10%", tone: "text-foreground" },
+  { label: "Incentive rewards", value: "+3.62%", tone: "text-(--tone-up)" },
+  { label: "Performance fee", value: "-0.30%", tone: "text-(--tone-down)" },
+];
+
+export default function PopoverMetricInfo() {
+  return (
+    <div className="flex justify-center">
+      <div className="flex items-center gap-1.5 body text-muted-foreground">
+        Net APY
+        <span className="text-(--tone-up) tabular-nums">8.42%</span>
+        <Popover>
+          <PopoverTrigger
+            aria-label="How net APY is calculated"
+            className="grid size-5 cursor-pointer place-items-center rounded-full text-muted-foreground outline-none transition-colors hover:text-foreground focus-visible:ring-2 focus-visible:ring-ring/60 data-popup-open:text-foreground"
+          >
+            <Info className="size-3.5" aria-hidden />
+          </PopoverTrigger>
+          <PopoverContent side={PopoverSide.Top} showArrow className="w-64">
+            <PopoverHeader title="Net APY" description="7-day average for the Stable Yield vault." />
+            <dl className="flex flex-col gap-1.5 label-xs">
+              {BREAKDOWN.map((row) => (
+                <div key={row.label} className="flex justify-between">
+                  <dt className="text-muted-foreground">{row.label}</dt>
+                  <dd className={`tabular-nums ${row.tone}`}>{row.value}</dd>
+                </div>
+              ))}
+              <div className="mt-1 flex justify-between border-border border-t pt-2 font-semibold">
+                <dt className="text-foreground">Net</dt>
+                <dd className="text-(--tone-up) tabular-nums">8.42%</dd>
+              </div>
+            </dl>
+          </PopoverContent>
+        </Popover>
+      </div>
+    </div>
+  );
+}2d:["$","$L2b","MetricInfo",{"demo":{"id":"MetricInfo","key":"Popover/MetricInfo","title":"Info on a metric","description":"`showArrow` points back at the trigger. Unlike a tooltip, it opens on click and its content can be read and selected.","code":"$3c"}}]
+3d:T77d,import { BellPlus } from "lucide-react";
+import { useState } from "react";
+import { Button, ButtonSize, ButtonVariant, Input } from "@/components/ui";
+import {
+  Popover,
+  PopoverClose,
+  PopoverContent,
+  PopoverHeader,
+  PopoverTrigger,
+} from "@/components/ui/Popover";
+
+export default function PopoverControlled() {
+  const [open, setOpen] = useState(false);
+  const [price, setPrice] = useState("3,600");
+  const [saved, setSaved] = useState<string | null>(null);
+
+  return (
+    <div className="flex flex-col items-center gap-3 [&>*]:self-center">
+      <Popover open={open} onOpenChange={setOpen}>
+        <PopoverTrigger asChild>
+          <Button variant={ButtonVariant.Outline} size={ButtonSize.Sm}>
+            <BellPlus aria-hidden />
+            {saved ? "Edit price alert" : "Set price alert"}
+          </Button>
+        </PopoverTrigger>
+        <PopoverContent>
+          <PopoverHeader title="ETH price alert" description="Get notified when ETH crosses this price." />
+          <Input
+            aria-label="Alert price"
+            inputMode="decimal"
+            suffix="USD"
+            value={price}
+            onChange={(event) => setPrice(event.target.value)}
+            className="tabular-nums"
+          />
+          <div className="flex gap-2 *:flex-1">
+            <PopoverClose asChild>
+              <Button variant={ButtonVariant.Secondary} size={ButtonSize.Sm}>
+                Cancel
+              </Button>
+            </PopoverClose>
+            <Button
+              size={ButtonSize.Sm}
+              onClick={() => {
+                setSaved(price);
+                setOpen(false);
+              }}
+            >
+              Save alert
+            </Button>
+          </div>
+        </PopoverContent>
+      </Popover>
+      <p className="label-xs text-muted-foreground tabular-nums">
+        {saved ? `Alert set at $${saved}` : "No alert set"}
+      </p>
+    </div>
+  );
+}2e:["$","$L2b","Controlled",{"demo":{"id":"Controlled","key":"Popover/Controlled","title":"Controlled form","description":"Hold `open` yourself to close the popover after a save; `PopoverClose asChild` turns any button into a dismiss.","code":"$3d"}}]
+2f:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a small panel of related content or controls tied to one\ntrigger: swap settings (slippage), a breakdown behind a metric, a quick form\nlike a price alert.\n",["$","strong","strong-1",{"children":"When not to"}]," — a one-line hover hint (use ",["$","code","code-0",{"children":"Tooltip"}],"); a list of actions\n(use ",["$","code","code-1",{"children":"DropdownMenu"}],"); a step that needs the whole screen's attention or a\nconfirmation (use ",["$","code","code-2",{"children":"Dialog"}]," or ",["$","code","code-3",{"children":"AlertDialog"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3e","pre-0,code-0",{"code":"import {\n  Popover,\n  PopoverAlign,\n  PopoverContent,\n  PopoverHeader,\n  PopoverTrigger,\n} from \"@/components/ui/Popover\";\n\n<Popover>\n  <PopoverTrigger aria-label=\"Swap settings\" className=\"…\">\n    <Settings2 aria-hidden />\n  </PopoverTrigger>\n  <PopoverContent align={PopoverAlign.End}>\n    <PopoverHeader\n      title=\"Slippage tolerance\"\n      description=\"Your swap reverts if the price moves more than this.\"\n      showCloseButton\n    />\n    <SegmentedControl … />\n  </PopoverContent>\n</Popover>\n\n<Popover open={open} onOpenChange={setOpen}>\n  <PopoverTrigger asChild>\n    <Button variant={ButtonVariant.Outline}>Set price alert</Button>\n  </PopoverTrigger>\n  <PopoverContent side={PopoverSide.Top} showArrow>…</PopoverContent>\n</Popover>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"parts-and-props","children":"Parts and props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Part"}],["$","th","th-1",{"children":"Props"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"Popover"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Root"}]," props"]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"open"}]," / ",["$","code","code-1",{"children":"onOpenChange"}]," for controlled, ",["$","code","code-2",{"children":"defaultOpen"}]," for uncontrolled. ",["$","code","code-3",{"children":"modal"}]," defaults to ",["$","code","code-4",{"children":"false"}],"."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverTrigger"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Trigger"}]," props + ",["$","code","code-1",{"children":"asChild?: boolean"}]]}],["$","td","td-2",{"children":["Renders a ",["$","code","code-0",{"children":"<button>"}]," unless ",["$","code","code-1",{"children":"asChild"}]," passes a single element child as ",["$","code","code-2",{"children":"render"}],". Sets ",["$","code","code-3",{"children":"data-popup-open"}]," while open, handy for an active style. ",["$","code","code-4",{"children":"openOnHover"}]," / ",["$","code","code-5",{"children":"delay"}]," are available for hover cards."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverContent"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Popup"}]," props (no ",["$","code","code-1",{"children":"render"}],") + the props below"]}],["$","td","td-2",{"children":"Renders portal, positioner and popup."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverHeader"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"title: ReactNode"}],", ",["$","code","code-1",{"children":"description?: ReactNode"}],", ",["$","code","code-2",{"children":"showCloseButton?: boolean"}]," (default ",["$","code","code-3",{"children":"false"}],"), ",["$","code","code-4",{"children":"className?"}]]}],["$","td","td-2",{"children":["Title and description wired to ",["$","code","code-0",{"children":"aria-labelledby"}]," / ",["$","code","code-1",{"children":"aria-describedby"}],", plus an optional X."]}]]}],"$L3f","$L40","$L41","$L42"]}]]}],"\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a"]}]}]
+30:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/mount-on-first-open","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L4b",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"MountOnFirstOpen"}]]}],["$","$L1c",null,{"href":"/components/alert-dialog","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L4b",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"AlertDialog"}]]}]]}]
+31:["$","$L4c",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"parts-and-props","text":"Parts and props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+32:["$","$L4d",null,{"children":["$","$38",null,{"name":"Next.MetadataOutlet","children":"$@4e"}]}]
+1e:300
+3f:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverTitle"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Title"}]," props"]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"label-sm font-semibold"}],". Use it if you skip ",["$","code","code-1",{"children":"PopoverHeader"}],"."]}]]}]
+40:["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverDescription"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Description"}]," props"]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"label-xs text-muted-foreground"}],"."]}]]}]
+41:["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverClose"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Close"}]," props + ",["$","code","code-1",{"children":"asChild"}]]}],["$","td","td-2",{"children":["Closes the popover; ",["$","code","code-0",{"children":"asChild"}]," turns any button into a close."]}]]}]
+42:["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"PopoverCloseButton"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Popover.Close"}]," props, no ",["$","code","code-1",{"children":"children"}]]}],["$","td","td-2",{"children":["Pre-styled 28px X with ",["$","code","code-0",{"children":"aria-label=\"Close\""}]," and a 40px hit area."]}]]}]
+43:["$","p","p-1",{"children":[["$","code","code-0",{"children":"PopoverContent"}]," props:"]}]
+44:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"side"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"PopoverSide"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"bottom\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Top"}],", ",["$","code","code-1",{"children":"Right"}],", ",["$","code","code-2",{"children":"Bottom"}],", ",["$","code","code-3",{"children":"Left"}],". Flips on collision."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"PopoverAlign"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"center\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Start"}],", ",["$","code","code-1",{"children":"Center"}],", ",["$","code","code-2",{"children":"End"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"sideOffset"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"8"}]}],["$","td","td-3",{"children":"Gap to the trigger in px."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"alignOffset"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"collisionPadding"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"12"}]}],["$","td","td-3",{"children":"Distance kept from the viewport edge."}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"showArrow"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":["Draws a ",["$","code","code-0",{"children":"fill-card"}]," arrow pointing at the trigger."]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Popup classes. Width defaults to ",["$","code","code-0",{"children":"w-72"}],"; override with ",["$","code","code-1",{"children":"w-64"}],", ",["$","code","code-2",{"children":"w-80"}],", …"]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"positionerClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["e.g. a different ",["$","code","code-0",{"children":"z-*"}],"."]}]]}]]}]]}]
+45:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
+46:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Default: ",["$","code","code-0",{"children":"w-72"}]," panel, ",["$","code","code-1",{"children":"p-4"}],", ",["$","code","code-2",{"children":"gap-3"}]," between children, so header, controls\nand footer space themselves."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"showArrow"}],": the arrow rotates with the resolved side, so it still points at\nthe trigger after a collision flip."]}],"\n",["$","li","li-2",{"children":["Open/close: scales from 95% and fades over 150ms, from\n",["$","code","code-0",{"children":"--transform-origin"}]," (the trigger side), like ",["$","code","code-1",{"children":"DropdownMenu"}],"."]}],"\n"]}]
+47:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+48:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Non-modal by default: the page stays scrollable and interactive, and an\noutside click or Escape closes the popover. Pass ",["$","code","code-0",{"children":"modal"}]," to trap focus and\nlock scroll."]}],"\n",["$","li","li-1",{"children":["Focus moves into the popup on open (first tabbable element, often the close\nbutton or the first control) and returns to the trigger on close. Pass\n",["$","code","code-0",{"children":"initialFocus"}]," to change that."]}],"\n",["$","li","li-2",{"children":["Portaled to ",["$","code","code-0",{"children":"<body>"}],", so it inherits the theme tokens there. The positioner\nis ",["$","code","code-1",{"children":"z-130"}],", the same layer as ",["$","code","code-2",{"children":"DropdownMenu"}],": above ",["$","code","code-3",{"children":"Dialog"}]," (",["$","code","code-4",{"children":"z-121"}],"), so a\npopover inside a dialog works, and below toasts (",["$","code","code-5",{"children":"z-140"}],") and ",["$","code","code-6",{"children":"Tooltip"}],"\n(",["$","code","code-7",{"children":"z-150"}],")."]}],"\n",["$","li","li-3",{"children":["The positioner and popup set ",["$","code","code-0",{"children":"pointer-events-auto"}],", so the popover still\nworks when opened inside a Radix modal that sets ",["$","code","code-1",{"children":"pointer-events: none"}]," on\n",["$","code","code-2",{"children":"<body>"}],"."]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"PopoverTrigger"}]," with ",["$","code","code-1",{"children":"asChild"}]," needs a child that forwards its ref and\nprops (",["$","code","code-2",{"children":"Button"}],", ",["$","code","code-3",{"children":"IconButton"}],", a native element)."]}],"\n",["$","li","li-5",{"children":["The popup has ",["$","code","code-0",{"children":"max-w-[calc(100vw-2rem)]"}],", so a wide ",["$","code","code-1",{"children":"className"}]," width still\nfits on a phone."]}],"\n"]}]
+49:["$","h2","h2-4",{"id":"related","children":"Related"}]
+4a:["$","p","p-2",{"children":[["$","$L1c","a-0",{"href":"/components/tooltip","children":"Tooltip"}]," · ",["$","$L1c","a-1",{"href":"/components/dropdown-menu","children":"DropdownMenu"}]," · ",["$","$L1c","a-2",{"href":"/components/dialog","children":"Dialog"}]," · ",["$","$L1c","a-3",{"href":"/components/alert-dialog","children":"AlertDialog"}]," · ",["$","$L1c","a-4",{"href":"/components/segmented-control","children":"SegmentedControl"}]]}]
+4e:null
+3b:true
+1e:C
+29:"$undefined"
+26:"$undefined"
+24:"$undefined"
+1d:"$undefined"
+3a:"$undefined"
+33:"$undefined"

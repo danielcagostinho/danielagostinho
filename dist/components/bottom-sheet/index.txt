@@ -1,0 +1,125 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
+20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+21:I[514,["7378","$10","494","$20"],"PageTransition"]
+27:I[40445,[],"OutletBoundary"]
+28:"$Sreact.suspense"
+2a:"ViewportBoundary"
+2b:I[40445,[],"$2a"]
+2d:"MetadataBoundary"
+2e:I[40445,[],"$2d"]
+30:I[79628,[],"default",1]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+23:X
+25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
+24:[["children",{"s":{"n":"slug","t":"d","k":"bottom-sheet","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
+22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
+1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
+0:{"P":null,"c":["","components","bottom-sheet",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
+31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+23:C
+32:T5b8,import { Check } from "lucide-react";
+import { useState } from "react";
+import { Button } from "@/components/ui";
+import { BottomSheet } from "@/components/ui/BottomSheet";
+
+const CHAINS = ["All chains", "Ethereum", "Base", "Arbitrum", "HyperEVM", "Solana", "Avalanche"];
+
+export default function BottomSheetBasic() {
+  const [open, setOpen] = useState(false);
+  const [chain, setChain] = useState("All chains");
+
+  return (
+    <div className="flex flex-col items-center gap-2 [&>*]:self-center">
+      <Button onClick={() => setOpen(true)}>Filter by chain</Button>
+      <span className="text-caption text-muted-foreground">Showing: {chain}</span>
+      <BottomSheet open={open} onOpenChange={setOpen} title="Filter by chain" heightFraction={0.6}>
+        <ul className="flex min-h-0 flex-1 flex-col overflow-y-auto p-2">
+          {CHAINS.map((name) => (
+            <li key={name}>
+              <button
+                type="button"
+                onClick={() => {
+                  setChain(name);
+                  setOpen(false);
+                }}
+                className="body flex w-full cursor-pointer items-center justify-between rounded-lg px-3 py-3 text-foreground transition-colors hover:bg-surface-2"
+              >
+                {name}
+                {name === chain ? <Check className="size-4 text-primary" aria-hidden /> : null}
+              </button>
+            </li>
+          ))}
+        </ul>
+      </BottomSheet>
+    </div>
+  );
+}33:T4fe,import { useState } from "react";
+import { Button, ButtonVariant } from "@/components/ui";
+import { BottomSheet } from "@/components/ui/BottomSheet";
+
+export default function BottomSheetFitContent() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <div className="flex justify-center">
+      <Button variant={ButtonVariant.Secondary} onClick={() => setOpen(true)}>
+        Stop agent
+      </Button>
+      <BottomSheet open={open} onOpenChange={setOpen} fitContent hideClose>
+        <div className="mx-auto flex w-full max-w-md flex-col gap-4 px-5 pt-5 pb-6">
+          <div className="flex flex-col gap-1">
+            <span className="body font-semibold text-foreground">Stop the Basis Trade agent?</span>
+            <span className="body text-muted-foreground">
+              Open positions stay as they are. You can restart it any time.
+            </span>
+          </div>
+          <div className="flex gap-3 [&>*]:flex-1">
+            <Button variant={ButtonVariant.Secondary} onClick={() => setOpen(false)}>
+              Cancel
+            </Button>
+            <Button variant={ButtonVariant.Destructive} onClick={() => setOpen(false)}>
+              Stop agent
+            </Button>
+          </div>
+        </div>
+      </BottomSheet>
+    </div>
+  );
+}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Overlays"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"BottomSheet"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Basic",{"demo":{"id":"Basic","key":"BottomSheet/Basic","title":"Basic","description":"Edge-to-edge sheet with a title and close button, sized to a fraction of the viewport.","code":"$32"}}],["$","$L31","FitContent",{"demo":{"id":"FitContent","key":"BottomSheet/FitContent","title":"Fit content, own close","description":"fitContent sizes the sheet to its body; hideClose drops the header when the content brings its own actions.","code":"$33"}}]]]}],null,"$L34"]}],"$L35"]}]
+36:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+37:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+34:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/dialog","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L36",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Dialog"}]]}],["$","$L1c",null,{"href":"/components/simple-bottom-sheet","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L36",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleBottomSheet"}]]}]]}]
+35:["$","$L37",null,{"items":[{"id":"examples","text":"Examples"}]}]
+2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+38:I[4232,[],"IconMark"]
+29:null
+2f:[["$","title","0",{"children":"BottomSheet · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L38","2",{}]]

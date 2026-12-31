@@ -1,0 +1,122 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
+20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+21:I[514,["7378","$10","494","$20"],"PageTransition"]
+27:I[40445,[],"OutletBoundary"]
+28:"$Sreact.suspense"
+2a:"ViewportBoundary"
+2b:I[40445,[],"$2a"]
+2d:"MetadataBoundary"
+2e:I[40445,[],"$2d"]
+30:I[79628,[],"default",1]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+23:X
+25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
+24:[["children",{"s":{"n":"slug","t":"d","k":"simple-ellipse-with-badge","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
+22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
+1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
+0:{"P":null,"c":["","components","simple-ellipse-with-badge",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
+31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+23:C
+32:T433,import { SimpleChainBadge } from "@/components/ui";
+import { SimpleEllipseWithBadge } from "@/components/ui/SimpleEllipseWithBadge";
+import { ChainId } from "@/data/enums/ChainId";
+
+export default function SimpleEllipseWithBadgeTokenOnChain() {
+  return (
+    <div className="flex flex-wrap items-center justify-center gap-4">
+      <div className="rounded-xl bg-surface-1 p-4">
+        <SimpleEllipseWithBadge
+          ellipseContent={<img src="/tokens/usdc.svg" alt="" />}
+          badgeContent={<SimpleChainBadge chainId={ChainId.Base} />}
+        />
+      </div>
+      <div className="rounded-xl bg-surface-3 p-4">
+        <SimpleEllipseWithBadge
+          ellipseContent={<img src="/tokens/sol.svg" alt="" />}
+          badgeContent={<SimpleChainBadge chainId={ChainId.Solana} />}
+        />
+      </div>
+      <div className="rounded-xl bg-primary/20 p-4">
+        <SimpleEllipseWithBadge
+          ellipseContent={<img src="/tokens/eth.svg" alt="" />}
+          badgeContent={<SimpleChainBadge chainId={ChainId.Arbitrum} />}
+        />
+      </div>
+    </div>
+  );
+}33:T474,import { HyperliquidWave, SimpleAvatar, SimpleChainBadge } from "@/components/ui";
+import { SimpleEllipseWithBadge } from "@/components/ui/SimpleEllipseWithBadge";
+import { ChainId } from "@/data/enums/ChainId";
+
+export default function SimpleEllipseWithBadgeCustomContent() {
+  return (
+    <div className="flex items-center justify-center gap-5">
+      <SimpleEllipseWithBadge
+        size="xl"
+        ellipseContent={<SimpleAvatar address="0x8f3a2b7c91d04e5a6b3c8d9e0f1a2b3c4d5ec21d" size={40} />}
+        badgeContent={<SimpleChainBadge chainId={ChainId.Base} />}
+      />
+      <SimpleEllipseWithBadge
+        size="xl"
+        ellipseContent={<img src="/tokens/btc.svg" alt="" />}
+        badgeClassName="bg-hyperliquid-bg text-hyperliquid"
+        badgeContent={<HyperliquidWave />}
+      />
+      <SimpleEllipseWithBadge
+        size="xl"
+        ellipseContent={
+          <span className="flex size-full items-center justify-center bg-surface-3 text-caption text-muted-foreground">
+            AB
+          </span>
+        }
+        badgeContent={<SimpleChainBadge chainId={ChainId.EthereumMainnet} />}
+      />
+    </div>
+  );
+}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleEllipseWithBadge"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"A round icon with a small square badge notched into its bottom-right — the /simple fork of @/components EllipseWithBadge. The network badge's painted dark ring is replaced by a true mask cutout, so the underlying surface shows through the gap around the badge."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","TokenOnChain",{"demo":{"id":"TokenOnChain","key":"SimpleEllipseWithBadge/TokenOnChain","title":"Token on a chain","description":"The badge is cut out of the circle with a mask, so the surface shows through the gap.","code":"$32"}}],["$","$L31","Sizes",{"demo":{"id":"Sizes","key":"SimpleEllipseWithBadge/Sizes","title":"Sizes","description":"small (24px), large (32px, default) and xl (40px), each with its own matching mask.","code":"import { SimpleChainBadge } from \"@/components/ui\";\nimport { SimpleEllipseWithBadge } from \"@/components/ui/SimpleEllipseWithBadge\";\nimport { ChainId } from \"@/data/enums/ChainId\";\n\nexport default function SimpleEllipseWithBadgeSizes() {\n  return (\n    <div className=\"flex items-center justify-center gap-5\">\n      {([\"small\", \"large\", \"xl\"] as const).map((size) => (\n        <SimpleEllipseWithBadge\n          key={size}\n          size={size}\n          ellipseContent={<img src=\"/tokens/avax.svg\" alt=\"\" />}\n          badgeContent={<SimpleChainBadge chainId={ChainId.Avalanche} />}\n        />\n      ))}\n    </div>\n  );\n}"}}],["$","$L31","CustomContent",{"demo":{"id":"CustomContent","key":"SimpleEllipseWithBadge/CustomContent","title":"Any content","description":"Both slots take any node: a wallet avatar with its chain, a perp market with a venue mark, a monogram.","code":"$33"}}]]]}],"$L34","$L35"]}],"$L36"]}]
+37:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+3f:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+40:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+34:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a primary round glyph (token, wallet) that needs a secondary\nmark overlaid, e.g. a token icon with its chain badge, in ",["$","code","code-0",{"children":"/simple"}]," and ",["$","code","code-1",{"children":"/pro"}],".\n",["$","strong","strong-1",{"children":"When not to"}]," — a bare chain mark (use ",["$","code","code-2",{"children":"SimpleChainBadge"}],"); a wallet identity\nalone (use ",["$","code","code-3",{"children":"SimpleAvatar"}],"); a token with no overlay badge."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L37","pre-0,code-0",{"code":"import { SimpleEllipseWithBadge, SimpleChainBadge } from \"@/components/ui\";\n\n<SimpleEllipseWithBadge\n  size=\"large\"\n  ellipseContent={<img src={token.logo} alt=\"\" />}\n  badgeContent={<SimpleChainBadge chainId={token.chainId} />}\n/>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":[["$","code","code-0",{"children":"ellipseContent"}]," and ",["$","code","code-1",{"children":"badgeContent"}]," are auto-sized to fill their container: any\nchild ",["$","code","code-2",{"children":"<img>"}]," / ",["$","code","code-3",{"children":"<svg>"}]," is stretched to full size with ",["$","code","code-4",{"children":"object-cover"}],"."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-2",{"children":["Extends ",["$","code","code-0",{"children":"ComponentPropsWithoutRef<\"div\">"}]," — all native ",["$","code","code-1",{"children":"div"}]," attributes pass\nthrough to the outer wrapper."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"ellipseContent"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"The main round glyph."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"badgeContent"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"The overlaid badge glyph."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"size"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"small\" | \"large\" | \"xl\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"large\""}]}],["$","td","td-3",{"children":"Preset container + badge dimensions."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"badgeClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Merged onto the badge tile (position/size/shape)."}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Merged onto the outer wrapper."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"size"}]}],["$","th","th-1",{"children":"Container"}],["$","th","th-2",{"children":"Badge"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"small"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"size-6"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"size-3"}],", ",["$","code","code-1",{"children":"rounded-[4px]"}]]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"large"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"size-8"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"size-4"}],", ",["$","code","code-1",{"children":"rounded-[5px]"}]]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"xl"}]}],"$L38","$L39"]}]]}]]}],"\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e"]}]}]
+35:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/simple-chain-badge","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3f",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleChainBadge"}]]}],["$","$L1c",null,{"href":"/components/simple-avatar","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3f",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleAvatar"}]]}]]}]
+36:["$","$L40",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+38:["$","td","td-1",{"children":["$","code","code-0",{"children":"size-10"}]}]
+39:["$","td","td-2",{"children":[["$","code","code-0",{"children":"size-4"}],", ",["$","code","code-1",{"children":"rounded-[5px]"}]]}]
+3a:["$","p","p-3",{"children":["The badge sits at the bottom-right, overhanging the container edge slightly\n(negative offsets), and is ",["$","code","code-0",{"children":"pointer-events-none"}],"."]}]
+3b:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+3c:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["The cutout is a per-size evenodd SVG alpha mask (",["$","code","code-0",{"children":"MASKS"}],"): a full square minus\na rounded-rect hole sized to the badge tile inflated by the old ring width\n(2px / 1.5px). Applied via ",["$","code","code-1",{"children":"maskImage"}]," + ",["$","code","code-2",{"children":"WebkitMaskImage"}]," at\n",["$","code","code-3",{"children":"maskSize: 100% 100%"}],", so the gap is transparent and the host surface shows\nthrough — no painted ring color to match."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"MASKS"}]," and ",["$","code","code-1",{"children":"SIZE_STYLES"}]," are keyed by the same ",["$","code","code-2",{"children":"size"}]," union; add a size by\nextending both (the mask path must match the new badge geometry)."]}],"\n",["$","li","li-2",{"children":["Ellipse container has a ",["$","code","code-0",{"children":"bg-white/8"}]," fallback; the badge tile has ",["$","code","code-1",{"children":"bg-surface-3"}],"."]}],"\n"]}]
+3d:["$","h2","h2-4",{"id":"related","children":"Related"}]
+3e:["$","p","p-4",{"children":[["$","$L1c","a-0",{"href":"/components/simple-chain-badge","children":"SimpleChainBadge"}]," · ",["$","$L1c","a-1",{"href":"/components/simple-token-icon","children":"SimpleTokenIcon"}]," · ",["$","$L1c","a-2",{"href":"/components/simple-avatar","children":"SimpleAvatar"}]]}]
+2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+41:I[4232,[],"IconMark"]
+29:null
+2f:[["$","title","0",{"children":"SimpleEllipseWithBadge · Component Library"}],["$","meta","1",{"name":"description","content":"A round icon with a small square badge notched into its bottom-right — the /simple fork of @/components EllipseWithBadge. The network badge's painted dark ring is replaced by a true mask cutout, so the underlying surface shows through the gap around the badge."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L41","3",{}]]

@@ -1,0 +1,163 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
+22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+23:I[514,["7378","$10","494","$22"],"PageTransition"]
+2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+34:"ViewportBoundary"
+35:I[40445,[],"$34"]
+36:"MetadataBoundary"
+37:I[40445,[],"$36"]
+38:"$Sreact.suspense"
+39:I[4232,[],"IconMark"]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+1e:X
+27:X
+27:C
+2c:T602,import { useState } from "react";
+import { Button, Input } from "@/components/ui";
+
+const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+export default function InputEmail() {
+  const [email, setEmail] = useState("");
+  const [touched, setTouched] = useState(false);
+  const [joined, setJoined] = useState(false);
+  const invalid = touched && !EMAIL.test(email);
+
+  return (
+    <form
+      className="mx-auto flex w-full max-w-sm flex-col gap-2"
+      onSubmit={(e) => {
+        e.preventDefault();
+        setTouched(true);
+        if (EMAIL.test(email)) setJoined(true);
+      }}
+    >
+      <label htmlFor="waitlist-email" className="body text-muted-foreground">
+        Get notified when new vaults launch
+      </label>
+      <div className="flex gap-2 [&>*]:self-center">
+        <Input
+          id="waitlist-email"
+          type="email"
+          autoComplete="email"
+          placeholder="you@example.com"
+          value={email}
+          error={invalid}
+          aria-invalid={invalid || undefined}
+          aria-describedby={invalid ? "waitlist-email-error" : undefined}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            setJoined(false);
+          }}
+        />
+        <Button type="submit">Notify me</Button>
+      </div>
+      {invalid ? (
+        <p id="waitlist-email-error" className="body-sm text-(--tone-down)">
+          Enter a valid email address.
+        </p>
+      ) : joined ? (
+        <p className="body-sm text-(--tone-up)">You're on the list.</p>
+      ) : null}
+    </form>
+  );
+}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Input"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"The design-system text input: rounded-2xl, glassy bg-card/40, inset ring, primary focus ring, with an optional non-interactive trailing suffix."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","Email",{"demo":{"id":"Email","key":"Input/Email","title":"Email capture","description":"Validates on submit; `error` paints the ring, `aria-invalid` tells screen readers.","code":"$2c"}}],"$L2d","$L2e"]]}],"$L2f","$L30"]}],"$L31"]}],null,"$L32"]}],"p":"$@33","v":null,"s":"$1e"}}]]
+28:[["children",{"s":{"n":"slug","t":"d","k":"input","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
+25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
+1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L35",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L37",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$38",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Input · Component Library"}],["$","meta","1",{"name":"description","content":"The design-system text input: rounded-2xl, glassy bg-card/40, inset ring, primary focus ring, with an optional non-interactive trailing suffix."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L39","3",{}]]}]}],null]}],null]}],"p":"$@3a","v":null,"s":"$1e"}},"u":"$@3b","b":"7QVPQQzDscKLzmYUWw5i6"}
+3d:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+44:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+45:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+46:I[40445,[],"OutletBoundary"]
+3c:T537,import { useState } from "react";
+import { Input } from "@/components/ui";
+
+const BALANCE = 1250;
+
+export default function InputSuffix() {
+  const [amount, setAmount] = useState("500");
+  const value = Number(amount);
+  const tooMuch = amount !== "" && value > BALANCE;
+
+  return (
+    <div className="mx-auto flex w-full max-w-xs flex-col gap-2">
+      <div className="flex items-baseline justify-between">
+        <label htmlFor="stake-amount" className="body text-muted-foreground">
+          Stake amount
+        </label>
+        <button
+          type="button"
+          className="body-sm text-muted-foreground tabular-nums hover:text-foreground"
+          onClick={() => setAmount(String(BALANCE))}
+        >
+          Balance {BALANCE.toLocaleString()} PROMPT
+        </button>
+      </div>
+      <Input
+        id="stake-amount"
+        inputMode="decimal"
+        placeholder="0.00"
+        suffix="PROMPT"
+        className="tabular-nums"
+        value={amount}
+        error={tooMuch}
+        aria-invalid={tooMuch || undefined}
+        onChange={(e) => setAmount(e.target.value.replace(/[^0-9.]/g, ""))}
+      />
+      <p className={tooMuch ? "body-sm text-(--tone-down)" : "body-sm text-muted-foreground"}>
+        {tooMuch ? "Amount exceeds your balance." : "Staked PROMPT earns 12.4% APY."}
+      </p>
+    </div>
+  );
+}2d:["$","$L2b","Suffix",{"demo":{"id":"Suffix","key":"Input/Suffix","title":"Amount with unit","description":"A `suffix` labels the unit; the field errors when the amount exceeds the balance.","code":"$3c"}}]
+2e:["$","$L2b","Sizes",{"demo":{"id":"Sizes","key":"Input/Sizes","title":"Sizes and states","code":"import { Input, InputSize } from \"@/components/ui\";\n\nexport default function InputSizes() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-sm flex-col gap-3\">\n      <Input size={InputSize.Sm} placeholder=\"Small\" aria-label=\"Small input\" />\n      <Input placeholder=\"Default\" aria-label=\"Default input\" />\n      <Input size={InputSize.Lg} placeholder=\"Large\" aria-label=\"Large input\" />\n      <Input disabled value=\"0x8f3a…c21d\" aria-label=\"Connected wallet\" readOnly />\n      <Input error defaultValue=\"not-an-address\" aria-invalid aria-label=\"Recipient\" />\n    </div>\n  );\n}"}}]
+2f:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — single-line fields in marketing and DS surfaces: email,\namounts with a unit, phone numbers, keys.\n",["$","strong","strong-1",{"children":"When not to"}]," — dense app-tier fields with leading or trailing affordances\n(use ",["$","code","code-0",{"children":"TextInput"}],"); compact trade-ticket rows (use ",["$","code","code-1",{"children":"InputShell"}],"); multi-line\ntext (use ",["$","code","code-2",{"children":"Textarea"}],"); settings rows (use ",["$","code","code-3",{"children":"SettingsInput"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3d","pre-0,code-0",{"code":"import { Input, InputSize } from \"@/components/ui\";\n\n<Input\n  type=\"email\"\n  ref={inputRef}\n  autoComplete=\"email\"\n  placeholder=\"you@example.com\"\n  aria-label=\"Email\"\n  value={email}\n  onChange={(e) => setEmail(e.target.value)}\n/>\n\n<Input inputMode=\"decimal\" placeholder=\"0.00\" suffix=\"PROMPT\" size={InputSize.Sm} />\n\n<Input aria-invalid={invalid || undefined} error={invalid} … />","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Every native ",["$","code","code-0",{"children":"<input>"}]," attribute except the HTML ",["$","code","code-1",{"children":"size"}]," attribute; ",["$","code","code-2",{"children":"ref"}],"\nforwards to the ",["$","code","code-3",{"children":"<input>"}],"."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"size"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"InputSize"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"default\""}]}],["$","td","td-3",{"children":["Height and padding, not the HTML ",["$","code","code-0",{"children":"size"}]," attribute."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"error"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Sets ",["$","code","code-0",{"children":"data-error"}],", red ring."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"suffix"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Trailing label, e.g. a unit. ",["$","code","code-0",{"children":"aria-hidden"}],", no pointer events."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"disabled"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Passed to the ",["$","code","code-0",{"children":"<input>"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged over the chrome. Goes on the wrapper when ",["$","code","code-0",{"children":"suffix"}]," is set."]}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-2",{"children":[["$","code","code-0",{"children":"InputSize"}],": ",["$","code","code-1",{"children":"Sm"}]," (",["$","code","code-2",{"children":"h-9 px-3"}],"), ",["$","code","code-3",{"children":"Default"}]," (",["$","code","code-4",{"children":"h-11 px-3.5"}],"), ",["$","code","code-5",{"children":"Lg"}]," (",["$","code","code-6",{"children":"h-12 px-4"}],").\nText is ",["$","code","code-7",{"children":"text-sm"}]," at every size."]}],"\n",["$","p","p-3",{"children":["States: hover lightens the background; focus (",["$","code","code-0",{"children":"focus-within"}],") brightens it and\nshows a ",["$","code","code-1",{"children":"ring-2 ring-primary/40"}],"; ",["$","code","code-2",{"children":"error"}]," or ",["$","code","code-3",{"children":"aria-invalid"}]," turns the ring red;\n","$L3e"," goes to ","$L3f"," with a not-allowed cursor."]}],"\n","$L40","\n","$L41","\n","$L42","\n","$L43"]}]}]
+30:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/router-link","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L44",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"RouterLink"}]]}],["$","$L1c",null,{"href":"/components/text-input","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L44",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"TextInput"}]]}]]}]
+31:["$","$L45",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+32:["$","$L46",null,{"children":["$","$38",null,{"name":"Next.MetadataOutlet","children":"$@47"}]}]
+1e:300
+3e:["$","code","code-4",{"children":"disabled"}]
+3f:["$","code","code-5",{"children":"opacity-50"}]
+40:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+41:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"w-full"}]," by default. Pass ",["$","code","code-1",{"children":"w-auto"}]," or a ",["$","code","code-2",{"children":"max-w-*"}]," to shrink it."]}],"\n",["$","li","li-1",{"children":["Two DOM shapes:","\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["No ",["$","code","code-0",{"children":"suffix"}],": a single ",["$","code","code-1",{"children":"<input>"}]," carrying all the classes."]}],"\n",["$","li","li-1",{"children":["With ",["$","code","code-0",{"children":"suffix"}]," (anything other than ",["$","code","code-1",{"children":"undefined"}],"): a ",["$","code","code-2",{"children":"<div>"}]," wrapper\ncarries the chrome and ",["$","code","code-3",{"children":"className"}],", and the ",["$","code","code-4",{"children":"<input>"}]," inside is\ntransparent. All other props, including ",["$","code","code-5",{"children":"id"}],", ",["$","code","code-6",{"children":"aria-*"}]," and ",["$","code","code-7",{"children":"onChange"}],", go\nto the inner ",["$","code","code-8",{"children":"<input>"}],"."]}],"\n"]}],"\n"]}],"\n",["$","li","li-2",{"children":["In suffix mode the wrapper gets ",["$","code","code-0",{"children":"data-disabled"}],", and the chrome reacts to it\nas well as to ",["$","code","code-1",{"children":":disabled"}],", so a disabled suffix input dims the same way.\n",["$","code","code-2",{"children":"aria-invalid"}]," on the inner input does not reach the wrapper; use ",["$","code","code-3",{"children":"error"}],"\nfor the red ring."]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"error"}]," only styles. Set ",["$","code","code-1",{"children":"aria-invalid"}]," yourself for screen readers."]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"suffix"}]," is hidden from assistive tech. If the unit matters, put it in the\nlabel or ",["$","code","code-1",{"children":"aria-label"}],"."]}],"\n",["$","li","li-5",{"children":[["$","code","code-0",{"children":"inputVariants"}]," is not exported."]}],"\n"]}]
+42:["$","h2","h2-4",{"id":"related","children":"Related"}]
+43:["$","p","p-4",{"children":[["$","$L1c","a-0",{"href":"/components/text-input","children":"TextInput"}]," · ",["$","$L1c","a-1",{"href":"/components/input-shell","children":"InputShell"}]," · ",["$","$L1c","a-2",{"href":"/components/labeled-field","children":"LabeledField"}]," · ",["$","$L1c","a-3",{"href":"/components/textarea","children":"Textarea"}]," · ",["$","$L1c","a-4",{"href":"/components/settings-controls","children":"SettingsControls"}]]}]
+47:null
+3b:true
+1e:C
+29:"$undefined"
+26:"$undefined"
+24:"$undefined"
+1d:"$undefined"
+3a:"$undefined"
+33:"$undefined"

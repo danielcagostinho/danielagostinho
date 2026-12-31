@@ -1,0 +1,139 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
+20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+21:I[514,["7378","$10","494","$20"],"PageTransition"]
+27:I[40445,[],"OutletBoundary"]
+28:"$Sreact.suspense"
+2a:"ViewportBoundary"
+2b:I[40445,[],"$2a"]
+2d:"MetadataBoundary"
+2e:I[40445,[],"$2d"]
+30:I[79628,[],"default",1]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+23:X
+25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
+24:[["children",{"s":{"n":"slug","t":"d","k":"radio-group","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
+22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
+1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
+0:{"P":null,"c":["","components","radio-group",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
+31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+23:C
+32:T53d,import { useState } from "react";
+import { SimpleButton } from "@/components/ui";
+import { RadioGroup } from "@/components/ui/RadioGroup";
+
+type Strategy = "conservative" | "balanced" | "aggressive";
+
+const APY: Record<Strategy, string> = { conservative: "5.20%", balanced: "9.85%", aggressive: "18.40%" };
+
+export default function RadioGroupCards() {
+  const [strategy, setStrategy] = useState<Strategy>("balanced");
+
+  return (
+    <div className="mx-auto flex w-full max-w-md flex-col gap-4">
+      <RadioGroup
+        ariaLabel="Vault strategy"
+        variant="card"
+        value={strategy}
+        onValueChange={setStrategy}
+        options={[
+          { value: "conservative", label: "Conservative", description: "Stablecoin lending across blue-chip markets.", trailing: <span className="text-(--tone-up)">{APY.conservative}</span> },
+          { value: "balanced", label: "Balanced", description: "Lending plus delta-neutral ETH basis trades.", trailing: <span className="text-(--tone-up)">{APY.balanced}</span> },
+          { value: "aggressive", label: "Aggressive", description: "Leveraged loops. Liquidation risk in sharp moves.", trailing: <span className="text-(--tone-up)">{APY.aggressive}</span> },
+        ]}
+      />
+      <SimpleButton className="w-full">Continue at {APY[strategy]} APY</SimpleButton>
+    </div>
+  );
+}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"RadioGroup"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"One-of-many choice on @base-ui/react/radio-group + radio, driven by an options array: a plain list with descriptions, or selectable cards."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","GasSpeed",{"demo":{"id":"GasSpeed","key":"RadioGroup/GasSpeed","title":"List with descriptions","description":"The default `list` variant: a radio, label, optional description and trailing value.","code":"import { useState } from \"react\";\nimport { SimpleCard } from \"@/components/ui\";\nimport { RadioGroup } from \"@/components/ui/RadioGroup\";\n\ntype Speed = \"slow\" | \"standard\" | \"fast\";\n\nexport default function RadioGroupGasSpeed() {\n  const [speed, setSpeed] = useState<Speed>(\"standard\");\n\n  return (\n    <SimpleCard className=\"mx-auto w-full max-w-sm gap-4 px-5\">\n      <span id=\"gas-speed-label\" className=\"body font-semibold text-foreground\">Transaction speed</span>\n      <RadioGroup\n        aria-labelledby=\"gas-speed-label\"\n        value={speed}\n        onValueChange={setSpeed}\n        options={[\n          { value: \"slow\", label: \"Slow\", description: \"About 5 minutes\", trailing: \"$0.42\" },\n          { value: \"standard\", label: \"Standard\", description: \"About 30 seconds\", trailing: \"$0.88\" },\n          { value: \"fast\", label: \"Fast\", description: \"Next block\", trailing: \"$1.94\" },\n        ]}\n      />\n    </SimpleCard>\n  );\n}"}}],["$","$L31","Cards",{"demo":{"id":"Cards","key":"RadioGroup/Cards","title":"Card options","description":"`variant=\"card\"` turns each option into a selectable tile; the checked tile gets a primary ring.","code":"$32"}}],"$L33"]]}],"$L34","$L35"]}],"$L36"]}]
+38:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+48:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+49:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+37:T49f,import { useState } from "react";
+import { RadioGroup } from "@/components/ui/RadioGroup";
+
+type OrderType = "market" | "limit" | "stop";
+type Chain = "base" | "arbitrum" | "solana";
+
+export default function RadioGroupHorizontal() {
+  const [orderType, setOrderType] = useState<OrderType>("market");
+  const [chain, setChain] = useState<Chain>("base");
+
+  return (
+    <div className="mx-auto flex w-full max-w-md flex-col gap-6">
+      <RadioGroup
+        ariaLabel="Order type"
+        orientation="horizontal"
+        value={orderType}
+        onValueChange={setOrderType}
+        options={[
+          { value: "market", label: "Market" },
+          { value: "limit", label: "Limit" },
+          { value: "stop", label: "Stop", disabled: true },
+        ]}
+      />
+      <RadioGroup
+        ariaLabel="Destination chain"
+        variant="card"
+        columns={3}
+        value={chain}
+        onValueChange={setChain}
+        options={[
+          { value: "base", label: "Base", description: "~2s" },
+          { value: "arbitrum", label: "Arbitrum", description: "~4s" },
+          { value: "solana", label: "Solana", description: "~1s" },
+        ]}
+      />
+    </div>
+  );
+}33:["$","$L31","Horizontal",{"demo":{"id":"Horizontal","key":"RadioGroup/Horizontal","title":"Horizontal and grid","description":"`orientation=\"horizontal\"` for short inline choices; `columns` lays card options out in a grid. Options can be disabled one by one.","code":"$37"}}]
+34:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — picking one option where each needs a sentence of\nexplanation or a value beside it (transaction speed with fees, a vault\nstrategy with its APY, a destination chain).\n",["$","strong","strong-1",{"children":"When not to"}]," — two or three short labels in a compact row (use\n",["$","code","code-0",{"children":"SegmentedControl"}],"); a long list or one that needs search (use ",["$","code","code-1",{"children":"SelectMenu"}],");\nindependent yes/no choices (use ",["$","code","code-2",{"children":"Checkbox"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L38","pre-0,code-0",{"code":"import { RadioGroup } from \"@/components/ui/RadioGroup\";\n\n<RadioGroup\n  ariaLabel=\"Transaction speed\"\n  value={speed}\n  onValueChange={setSpeed}\n  options={[\n    { value: \"slow\", label: \"Slow\", description: \"About 5 minutes\", trailing: \"$0.42\" },\n    { value: \"fast\", label: \"Fast\", description: \"Next block\", trailing: \"$1.94\" },\n  ]}\n/>\n\n<RadioGroup\n  ariaLabel=\"Destination chain\"\n  variant=\"card\"\n  columns={3}\n  value={chain}\n  onValueChange={setChain}\n  options={chains}\n/>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":"Closed prop set; nothing else passes through."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"options"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOption<T>[]"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"See below."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"value"}]," / ",["$","code","code-1",{"children":"defaultValue"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T extends string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Controlled / uncontrolled."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onValueChange"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(value: T) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Typed to the option values, so ",["$","code","code-0",{"children":"setState"}]," fits."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"ariaLabel"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Names the ",["$","code","code-0",{"children":"radiogroup"}],". Pass this or ",["$","code","code-1",{"children":"aria-labelledby"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"aria-labelledby"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Id of a visible heading that names the group."}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"list\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"List"}]," or ",["$","code","code-1",{"children":"Card"}],"."]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"orientation"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOrientation"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"vertical\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Vertical"}]," stacks; ",["$","code","code-1",{"children":"Horizontal"}]," wraps in a row (list) or splits into equal columns (card)."]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"columns"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"1 | 2 | 3"}]}],"$L39","$L3a"]}],"$L3b","$L3c","$L3d","$L3e"]}]]}],"\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47"]}]}]
+35:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/checkbox","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L48",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Checkbox"}]]}],["$","$L1c",null,{"href":"/components/switch","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L48",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Switch"}]]}]]}]
+36:["$","$L49",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+39:["$","td","td-2",{"children":"—"}]
+3a:["$","td","td-3",{"children":["Card variant only: a grid that collapses to one column below ",["$","code","code-0",{"children":"sm"}],". Overrides ",["$","code","code-1",{"children":"orientation"}],"."]}]
+3b:["$","tr","tr-8",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"name"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Form field name."}]]}]
+3c:["$","tr","tr-9",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"disabled"}]," / ",["$","code","code-1",{"children":"readOnly"}]," / ",["$","code","code-2",{"children":"required"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":"Whole group."}]]}]
+3d:["$","tr","tr-10",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Classes on the group root."}]]}]
+3e:["$","tr","tr-11",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"itemClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Classes on every option ",["$","code","code-0",{"children":"<label>"}],"."]}]]}]
+3f:["$","p","p-2",{"children":[["$","code","code-0",{"children":"RadioGroupOption<T>"}],":"]}]
+40:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Field"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"value"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T"}]}],["$","td","td-2",{"children":"Unique within the group."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"Main text. Medium weight in cards."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"description"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Muted second line, linked via ",["$","code","code-0",{"children":"aria-describedby"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"trailing"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Right-aligned, ",["$","code","code-0",{"children":"tabular-nums"}]," (a fee, an APY). Colour it yourself, e.g. ",["$","code","code-1",{"children":"text-(--tone-up)"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"disabled"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"Disables just this option."}]]}]]}]]}]
+41:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
+42:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Variant"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"list"}]}],["$","td","td-1",{"children":"18px circle, label and description beside it. No chrome around the row."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"card"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"rounded-xl bg-surface-1"}]," tile with a ",["$","code","code-1",{"children":"--line-2"}]," inset ring. Checked: ",["$","code","code-2",{"children":"bg-surface-2"}]," and a primary ring. Hover: ",["$","code","code-3",{"children":"bg-surface-2"}],"."]}]]}]]}]]}]
+43:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"State"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Checked radio"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"bg-primary"}]," circle with a dark centre dot that scales in."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Disabled"}],["$","td","td-1",{"children":["Option at 50% opacity, ",["$","code","code-0",{"children":"cursor-not-allowed"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Focus"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"list"}],": ring on the circle. ",["$","code","code-1",{"children":"card"}],": ring on the whole tile."]}]]}]]}]]}]
+44:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+45:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Each option is a ",["$","code","code-0",{"children":"<label>"}]," around a Base UI ",["$","code","code-1",{"children":"Radio.Root"}],", so the whole row\nor tile is clickable. The radio is labelled by the option's label text\n(",["$","code","code-2",{"children":"aria-labelledby"}],"), so the trailing value is not read as part of its name."]}],"\n",["$","li","li-1",{"children":"Arrow keys move the selection; Tab enters and leaves the group (Base UI's\nroving focus)."}],"\n",["$","li","li-2",{"children":["Card checked and focus styles are ",["$","code","code-0",{"children":"has-*"}]," variants on the ",["$","code","code-1",{"children":"<label>"}],"\n(matching the radio's ",["$","code","code-2",{"children":"data-checked"}]," attribute and ",["$","code","code-3",{"children":":focus-visible"}],"), so the\ntile reads the Base UI state of the radio inside."]}],"\n",["$","li","li-3",{"children":["The circle has a ",["$","code","code-0",{"children":"::before"}]," hit-area extension of 10px (RULES §5)."]}],"\n"]}]
+46:["$","h2","h2-4",{"id":"related","children":"Related"}]
+47:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/segmented-control","children":"SegmentedControl"}]," · ",["$","$L1c","a-1",{"href":"/components/checkbox","children":"Checkbox"}]," · ",["$","$L1c","a-2",{"href":"/components/select-menu","children":"SelectMenu"}]," · ",["$","$L1c","a-3",{"href":"/components/switch","children":"Switch"}]]}]
+2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+4a:I[4232,[],"IconMark"]
+29:null
+2f:[["$","title","0",{"children":"RadioGroup · Component Library"}],["$","meta","1",{"name":"description","content":"One-of-many choice on @base-ui/react/radio-group + radio, driven by an options array: a plain list with descriptions, or selectable cards."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L4a","3",{}]]

@@ -1,0 +1,103 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
+20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+21:I[514,["7378","$10","494","$20"],"PageTransition"]
+27:I[40445,[],"OutletBoundary"]
+28:"$Sreact.suspense"
+2a:"ViewportBoundary"
+2b:I[40445,[],"$2a"]
+2d:"MetadataBoundary"
+2e:I[40445,[],"$2d"]
+30:I[79628,[],"default",1]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+23:X
+25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
+24:[["children",{"s":{"n":"slug","t":"d","k":"kbd","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
+22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
+1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
+0:{"P":null,"c":["","components","kbd",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
+31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+23:C
+32:T48f,import { Kbd } from "@/components/ui";
+import { KbdGroup } from "@/components/ui/Kbd/Kbd";
+
+export default function KbdShortcutList() {
+  return (
+    <div className="mx-auto flex w-full max-w-sm flex-col gap-3 rounded-2xl bg-card p-5">
+      <div className="flex items-center justify-between">
+        <span className="body text-foreground">Navigate results</span>
+        <span className="inline-flex items-center gap-1.5">
+          <Kbd size="md">↑</Kbd>
+          <Kbd size="md">↓</Kbd>
+        </span>
+      </div>
+      <div className="flex items-center justify-between">
+        <span className="body text-foreground">Open trade ticket</span>
+        <Kbd size="md">T</Kbd>
+      </div>
+      <div className="flex items-center justify-between">
+        <span className="body text-foreground">Toggle Pro mode</span>
+        <KbdGroup ariaLabel="Toggle Pro mode: Shift P">
+          <Kbd size="md">Shift</Kbd>
+          <Kbd size="md">P</Kbd>
+        </KbdGroup>
+      </div>
+      <div className="flex items-center justify-between">
+        <span className="body text-foreground">Close</span>
+        <Kbd size="md">Esc</Kbd>
+      </div>
+    </div>
+  );
+}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Kbd"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Shortcut",{"demo":{"id":"Shortcut","key":"Kbd/Shortcut","title":"Search hint","description":"Wrap a multi-key shortcut in KbdGroup so it reads as one command.","code":"import { Search } from \"lucide-react\";\nimport { Kbd } from \"@/components/ui\";\nimport { KbdGroup } from \"@/components/ui/Kbd/Kbd\";\n\nexport default function KbdShortcut() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-sm items-center gap-2 rounded-xl bg-surface-2 px-3 py-2.5\">\n      <Search aria-hidden className=\"size-4 text-muted-foreground\" />\n      <span className=\"body flex-1 text-muted-foreground\">Search tokens, paths, agents</span>\n      <KbdGroup ariaLabel=\"Open command palette: Command K\">\n        <Kbd>⌘</Kbd>\n        <Kbd>K</Kbd>\n      </KbdGroup>\n    </div>\n  );\n}"}}],["$","$L31","Sizes",{"demo":{"id":"Sizes","key":"Kbd/Sizes","title":"Sizes","description":"sm is the hint chip beside inputs; md is the ringed key for shortcut listings.","code":"import { Kbd } from \"@/components/ui\";\n\nexport default function KbdSizes() {\n  return (\n    <div className=\"flex flex-col items-center gap-4\">\n      <div className=\"flex items-center gap-1.5\">\n        <Kbd>esc</Kbd>\n        <Kbd>↵</Kbd>\n        <Kbd>⌘</Kbd>\n        <Kbd mono>/</Kbd>\n      </div>\n      <div className=\"flex items-center gap-1.5\">\n        <Kbd size=\"md\">Esc</Kbd>\n        <Kbd size=\"md\">Enter</Kbd>\n        <Kbd size=\"md\">⌘</Kbd>\n        <Kbd size=\"md\" mono>/</Kbd>\n      </div>\n    </div>\n  );\n}"}}],["$","$L31","ShortcutList",{"demo":{"id":"ShortcutList","key":"Kbd/ShortcutList","title":"Shortcut listing","description":"$undefined","code":"$32"}}]]]}],["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared keyboard shortcut cap for command surfaces, search affordances, and compact key hints."}],"\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41"]}]}],"$L42"]}],"$L43"]}]
+44:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+45:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+46:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+33:["$","p","p-1",{"children":["Use this before recreating another dark rounded ",["$","code","code-0",{"children":"⌘K"}],", ",["$","code","code-1",{"children":"esc"}],", or arrow-key label inline."]}]
+34:["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}]
+35:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["The content is a short keyboard hint like ",["$","code","code-0",{"children":"⌘K"}],", ",["$","code","code-1",{"children":"esc"}],", ",["$","code","code-2",{"children":"↑"}],", ",["$","code","code-3",{"children":"↓"}],", or ",["$","code","code-4",{"children":"↵"}],"."]}],"\n",["$","li","li-1",{"children":"The surface is passive and instructional."}],"\n",["$","li","li-2",{"children":["You need denser treatment than ",["$","code","code-0",{"children":"Badge"}]," or ",["$","code","code-1",{"children":"Pill"}],"."]}],"\n"]}]
+36:["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}]
+37:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The label is a status or metadata tag. Use ",["$","code","code-0",{"children":"Badge"}]," or ",["$","code","code-1",{"children":"Pill"}],"."]}],"\n",["$","li","li-1",{"children":["The surface is interactive. Use ",["$","code","code-0",{"children":"Button"}],", ",["$","code","code-1",{"children":"ChipButton"}],", or another control."]}],"\n",["$","li","li-2",{"children":["The content is code, logs, or rich technical output. Use ",["$","code","code-0",{"children":"CodeBlock"}]," or a route-private surface."]}],"\n"]}]
+38:["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}]
+39:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"mono"}],": opt into monospace when the surrounding layout wants that look"]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"KbdGroup"}],": grouped shortcut wrapper with an accessible name for combinations like ",["$","code","code-1",{"children":"⌘K"}]]}],"\n"]}]
+3a:["$","h2","h2-4",{"id":"composition-rules","children":"Composition Rules"}]
+3b:["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Keep the content very short."}],"\n",["$","li","li-1",{"children":["Prefer one ",["$","code","code-0",{"children":"Kbd"}]," per key rather than smashing unrelated shortcuts together."]}],"\n",["$","li","li-2",{"children":["For multi-key shortcuts like ",["$","code","code-0",{"children":"⌘K"}]," or ",["$","code","code-1",{"children":"Ctrl+Shift+P"}],", wrap the keys in ",["$","code","code-2",{"children":"KbdGroup"}],"."]}],"\n",["$","li","li-3",{"children":["For multi-key hints like arrow navigation, render multiple ",["$","code","code-0",{"children":"Kbd"}],"s with text beside them."]}],"\n"]}]
+3c:["$","h2","h2-5",{"id":"accessibility","children":"Accessibility"}]
+3d:["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"Kbd"}]," uses the semantic ",["$","code","code-1",{"children":"<kbd>"}]," element."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"KbdGroup"}]," should carry the accessible shortcut name when multiple keys form one command."]}],"\n",["$","li","li-2",{"children":"Keep the visible key text short and literal."}],"\n"]}]
+3e:["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}]
+3f:["$","$L44","pre-0,code-0",{"code":"<KbdGroup ariaLabel=\"Open command palette: Command K\">\n  <Kbd>⌘</Kbd>\n  <Kbd>K</Kbd>\n</KbdGroup>\n\n<span className=\"inline-flex items-center gap-1.5\">\n  <Kbd>↑</Kbd>\n  <Kbd>↓</Kbd>\n  Navigate\n</span>","lang":"tsx","className":"my-4"}]
+40:["$","h2","h2-7",{"id":"references","children":"References"}]
+41:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Story: ",["$","code","code-0",{"children":"apps/web/src/components/ui/Kbd/Kbd.stories.tsx"}]]}],"\n",["$","li","li-1",{"children":["Source: ",["$","code","code-0",{"children":"apps/web/src/components/ui/Kbd/Kbd.tsx"}]]}],"\n",["$","li","li-2",{"children":["Library index: ",["$","code","code-0",{"children":"apps/web/src/components/UI_COMPONENT_LIBRARY.md"}]]}],"\n"]}]
+42:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/status-dot","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L45",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"StatusDot"}]]}],["$","$L1c",null,{"href":"/components/token-chip","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L45",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"TokenChip"}]]}]]}]
+43:["$","$L46",null,{"items":[{"id":"examples","text":"Examples"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"composition-rules","text":"Composition Rules"},{"id":"accessibility","text":"Accessibility"},{"id":"common-patterns","text":"Common Patterns"},{"id":"references","text":"References"}]}]
+2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+47:I[4232,[],"IconMark"]
+29:null
+2f:[["$","title","0",{"children":"Kbd · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L47","2",{}]]

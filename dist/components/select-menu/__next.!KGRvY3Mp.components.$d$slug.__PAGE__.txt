@@ -1,0 +1,140 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
+22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+23:I[514,["7378","$10","494","$22"],"PageTransition"]
+2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+32:"ViewportBoundary"
+33:I[40445,[],"$32"]
+34:"MetadataBoundary"
+35:I[40445,[],"$34"]
+36:"$Sreact.suspense"
+37:I[4232,[],"IconMark"]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+1e:X
+27:X
+27:C
+2c:T48d,import { ChevronDown } from "lucide-react";
+import { useState } from "react";
+import { SelectMenu } from "@/components/ui/SelectMenu";
+
+type Year = "2026" | "2025" | "2024";
+
+const CREDITS: Record<Year, string> = { "2026": "18,420", "2025": "9,870", "2024": "1,205" };
+
+export default function SelectMenuYearPicker() {
+  const [year, setYear] = useState<Year>("2026");
+
+  return (
+    <div className="mx-auto flex w-full max-w-sm items-center justify-between rounded-2xl bg-card px-5 py-4">
+      <div className="flex flex-col">
+        <span className="label-sm text-muted-foreground">API usage</span>
+        <span className="body-lg text-foreground tabular-nums">{CREDITS[year]} credits</span>
+      </div>
+      <SelectMenu
+        ariaLabel="Select year"
+        onSelect={setYear}
+        groups={[{ options: (["2026", "2025", "2024"] as const).map((y) => ({ value: y, label: y })) }]}
+      >
+        <span className="flex items-center gap-1.5">
+          <span className="label-sm text-foreground tabular-nums">{year}</span>
+          <ChevronDown className="size-4 text-muted-foreground" aria-hidden />
+        </span>
+      </SelectMenu>
+    </div>
+  );
+}2d:T5e4,import { ArrowDownUp } from "lucide-react";
+import { useState } from "react";
+import { SelectMenu } from "@/components/ui/SelectMenu";
+
+type Sort = "value-desc" | "value-asc" | "apy-desc" | "apy-asc" | "name";
+
+const LABELS: Record<Sort, string> = {
+  "value-desc": "Value, high to low",
+  "value-asc": "Value, low to high",
+  "apy-desc": "APY, high to low",
+  "apy-asc": "APY, low to high",
+  name: "Name",
+};
+
+export default function SelectMenuGrouped() {
+  const [sort, setSort] = useState<Sort>("value-desc");
+
+  return (
+    <div className="mx-auto flex w-full max-w-sm items-center justify-between gap-3">
+      <span className="body text-muted-foreground">
+        Sorted by <span className="text-foreground">{LABELS[sort]}</span>
+      </span>
+      <SelectMenu
+        ariaLabel="Sort vaults"
+        onSelect={setSort}
+        groups={[
+          {
+            heading: "Total value",
+            options: [
+              { value: "value-desc", label: LABELS["value-desc"] },
+              { value: "value-asc", label: LABELS["value-asc"] },
+            ],
+          },
+          {
+            heading: "Yield",
+            options: [
+              { value: "apy-desc", label: LABELS["apy-desc"] },
+              { value: "apy-asc", label: LABELS["apy-asc"] },
+            ],
+          },
+          { heading: "Other", options: [{ value: "name", label: LABELS.name }] },
+        ]}
+      >
+        <ArrowDownUp className="size-4 text-foreground" aria-hidden />
+      </SelectMenu>
+    </div>
+  );
+}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SelectMenu"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","YearPicker",{"demo":{"id":"YearPicker","key":"SelectMenu/YearPicker","title":"Year picker","description":"The children are the trigger's content; the menu opens aligned to its end.","code":"$2c"}}],["$","$L2b","Grouped",{"demo":{"id":"Grouped","key":"SelectMenu/Grouped","title":"Grouped options","description":"Each group can carry a heading; an icon-only trigger still needs `ariaLabel`.","code":"$2d"}}]]]}],null,"$L2e"]}],"$L2f"]}],null,"$L30"]}],"p":"$@31","v":null,"s":"$1e"}}]]
+28:[["children",{"s":{"n":"slug","t":"d","k":"select-menu","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
+25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
+1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L33",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L35",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$36",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SelectMenu · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L37","2",{}]]}]}],null]}],null]}],"p":"$@38","v":null,"s":"$1e"}},"u":"$@39","b":"7QVPQQzDscKLzmYUWw5i6"}
+3a:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+3b:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+3c:I[40445,[],"OutletBoundary"]
+2e:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/tabs","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3a",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Tabs"}]]}],["$","$L1c",null,{"href":"/components/settings-controls","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3a",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SettingsControls"}]]}]]}]
+2f:["$","$L3b",null,{"items":[{"id":"examples","text":"Examples"}]}]
+30:["$","$L3c",null,{"children":["$","$36",null,{"name":"Next.MetadataOutlet","children":"$@3d"}]}]
+1e:300
+3d:null
+39:true
+1e:C
+29:"$undefined"
+26:"$undefined"
+24:"$undefined"
+1d:"$undefined"
+38:"$undefined"
+31:"$undefined"

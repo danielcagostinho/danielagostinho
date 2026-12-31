@@ -1,0 +1,191 @@
+1:"$Sreact.fragment"
+2:"static/chunks/7524-901bb374b38e6be3.js"
+3:"static/chunks/1485-29a06d163907e1a2.js"
+4:"static/chunks/5834-381a4bd33ce5679f.js"
+5:"static/chunks/4235-138267d5067dba28.js"
+6:"static/chunks/6887-f99b960b2a62e744.js"
+7:"static/chunks/9211-015219f49af33ba3.js"
+8:"static/chunks/2855-b32c428808dd049a.js"
+9:"static/chunks/737-40e59e518a19c25d.js"
+a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
+b:"static/chunks/6301-7bcf4190aef6d7f2.js"
+c:"static/chunks/7784-73a191c4d7f2b3e7.js"
+d:"static/chunks/8203-725d14a8141015fb.js"
+e:"static/chunks/8017-fbbfd99b99196f38.js"
+f:"static/chunks/2993-44bf666925b3cb2e.js"
+10:"static/chunks/7378-a18913ad3243a6b7.js"
+11:"static/chunks/9839-6a7101b4ce661cd4.js"
+12:"static/chunks/1001-cb9edfc42ac85796.js"
+13:"static/chunks/2660-1c558dc144b20401.js"
+14:"static/chunks/3465-936502cafea96660.js"
+15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
+16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
+17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
+18:I[5776,[],""]
+19:I[41110,[],""]
+1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
+1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
+1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
+1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
+1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
+20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
+21:I[514,["7378","$10","494","$20"],"PageTransition"]
+27:I[40445,[],"OutletBoundary"]
+28:"$Sreact.suspense"
+2a:"ViewportBoundary"
+2b:I[40445,[],"$2a"]
+2d:"MetadataBoundary"
+2e:I[40445,[],"$2d"]
+30:I[79628,[],"default",1]
+:HL["/_next/static/css/347a91a91070db73.css","style"]
+23:X
+25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
+24:[["children",{"s":{"n":"slug","t":"d","k":"dropdown-menu","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
+22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
+1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
+0:{"P":null,"c":["","components","dropdown-menu",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
+31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
+23:C
+32:T7f8,import { Copy, ExternalLink, MoreHorizontal, Pencil, Trash2 } from "lucide-react";
+import { useState } from "react";
+import {
+  DropdownMenu,
+  DropdownMenuAlign,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+  IconButton,
+} from "@/components/ui";
+
+export default function DropdownMenuBasic() {
+  const [last, setLast] = useState<string | null>(null);
+
+  return (
+    <div className="mx-auto flex w-full max-w-sm flex-col gap-2">
+      <div className="flex items-center justify-between rounded-2xl bg-surface-1 px-4 py-3">
+        <div className="flex flex-col">
+          <span className="body font-semibold text-foreground">Main wallet</span>
+          <span className="text-caption text-muted-foreground tabular-nums">0x8f3a…c21d · $24,180.55</span>
+        </div>
+        <DropdownMenu>
+          <DropdownMenuTrigger asChild>
+            <IconButton aria-label="Wallet actions" icon={<MoreHorizontal className="size-4" />} />
+          </DropdownMenuTrigger>
+          <DropdownMenuContent align={DropdownMenuAlign.End} className="w-48">
+            <DropdownMenuItem onClick={() => setLast("Copied address")}>
+              <Copy className="mr-2 size-3.5" aria-hidden />
+              Copy address
+            </DropdownMenuItem>
+            <DropdownMenuItem onClick={() => setLast("Opened explorer")}>
+              <ExternalLink className="mr-2 size-3.5" aria-hidden />
+              View on explorer
+            </DropdownMenuItem>
+            <DropdownMenuItem onClick={() => setLast("Renamed")}>
+              <Pencil className="mr-2 size-3.5" aria-hidden />
+              Rename
+            </DropdownMenuItem>
+            <DropdownMenuItem disabled className="text-tone-down">
+              <Trash2 className="mr-2 size-3.5" aria-hidden />
+              Remove (has balance)
+            </DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
+      </div>
+      <span className="text-caption text-muted-foreground">{last ?? "Pick an action from the menu."}</span>
+    </div>
+  );
+}33:T5cd,import { Check } from "lucide-react";
+import { useState } from "react";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  StyledDropdownMenuTrigger,
+} from "@/components/ui";
+
+const VERSIONS = [
+  { id: "v3", label: "v3 · Live", note: "Deployed Dec 2" },
+  { id: "v2", label: "v2", note: "Deployed Nov 14" },
+  { id: "v1", label: "v1", note: "Deployed Oct 30" },
+];
+
+export default function DropdownMenuStyledTrigger() {
+  const [version, setVersion] = useState(VERSIONS[0]);
+
+  return (
+    <div className="mx-auto w-full max-w-sm">
+      <DropdownMenu>
+        <StyledDropdownMenuTrigger>
+          <span className="flex flex-col items-start">
+            <span className="text-caption text-muted-foreground">Path version</span>
+            <span className="body text-foreground">{version.label}</span>
+          </span>
+        </StyledDropdownMenuTrigger>
+        <DropdownMenuContent className="w-(--anchor-width)">
+          {VERSIONS.map((v) => (
+            <DropdownMenuItem key={v.id} onClick={() => setVersion(v)} className="justify-between">
+              <span className="flex flex-col">
+                <span>{v.label}</span>
+                <span className="text-caption text-muted-foreground">{v.note}</span>
+              </span>
+              {v.id === version.id ? <Check className="size-3.5 text-primary" aria-hidden /> : null}
+            </DropdownMenuItem>
+          ))}
+        </DropdownMenuContent>
+      </DropdownMenu>
+    </div>
+  );
+}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Overlays"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"DropdownMenu"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Anchored action menu built on @base-ui/react/menu: a root, a trigger, a portaled popup and items."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Basic",{"demo":{"id":"Basic","key":"DropdownMenu/Basic","title":"Overflow menu","description":"An icon-button trigger with an end-aligned menu of actions.","code":"$32"}}],["$","$L31","StyledTrigger",{"demo":{"id":"StyledTrigger","key":"DropdownMenu/StyledTrigger","title":"Field trigger","description":"StyledDropdownMenuTrigger: a full-width bordered field whose chevron flips while open.","code":"$33"}}],"$L34"]]}],"$L35","$L36"]}],"$L37"]}]
+39:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
+43:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
+44:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
+38:T434,import {
+  Button,
+  ButtonVariant,
+  DropdownMenu,
+  DropdownMenuAlign,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from "@/components/ui";
+
+const PLACEMENTS = [
+  { label: "Bottom start", side: "bottom", align: DropdownMenuAlign.Start },
+  { label: "Top center", side: "top", align: DropdownMenuAlign.Center },
+  { label: "Right start", side: "right", align: DropdownMenuAlign.Start },
+] as const;
+
+export default function DropdownMenuPlacement() {
+  return (
+    <div className="flex flex-wrap justify-center gap-3 [&>*]:self-center">
+      {PLACEMENTS.map((p) => (
+        <DropdownMenu key={p.label}>
+          <DropdownMenuTrigger asChild>
+            <Button variant={ButtonVariant.Outline}>{p.label}</Button>
+          </DropdownMenuTrigger>
+          <DropdownMenuContent side={p.side} align={p.align}>
+            <DropdownMenuItem>1D</DropdownMenuItem>
+            <DropdownMenuItem>1W</DropdownMenuItem>
+            <DropdownMenuItem>1M</DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
+      ))}
+    </div>
+  );
+}34:["$","$L31","Placement",{"demo":{"id":"Placement","key":"DropdownMenu/Placement","title":"Side and alignment","description":"side takes a string literal; align takes DropdownMenuAlign.","code":"$38"}}]
+35:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a list of actions or choices opened from a button, pill or\nicon (version picker, overflow menu, account actions).\n",["$","strong","strong-1",{"children":"When not to"}]," — picking one value from grouped options with a heading per\ngroup (use ",["$","code","code-0",{"children":"SelectMenu"}],", which is built on this); a modal flow (use ",["$","code","code-1",{"children":"Dialog"}],");\nmobile sheets in ",["$","code","code-2",{"children":"/simple"}]," (use ",["$","code","code-3",{"children":"SimpleBottomSheet"}],"); hover-only hints (use\n",["$","code","code-4",{"children":"Tooltip"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L39","pre-0,code-0",{"code":"import {\n  DropdownMenu, DropdownMenuAlign, DropdownMenuContent,\n  DropdownMenuItem, DropdownMenuTrigger, IconButton,\n} from \"@/components/ui\";\n\n<DropdownMenu open={open} onOpenChange={setOpen}>\n  <DropdownMenuTrigger asChild>\n    <IconButton aria-label=\"Text your agent\" icon={<Vibrate />} />\n  </DropdownMenuTrigger>\n  <DropdownMenuContent align={DropdownMenuAlign.End} className=\"w-64\">\n    <DropdownMenuItem onClick={openSettings}>Settings</DropdownMenuItem>\n  </DropdownMenuContent>\n</DropdownMenu>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"parts-and-props","children":"Parts and props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Part"}],["$","th","th-1",{"children":"Props"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"DropdownMenu"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Menu.Root"}]," as is"]}],["$","td","td-2",{"children":["Controlled (",["$","code","code-0",{"children":"open"}]," + ",["$","code","code-1",{"children":"onOpenChange"}],") or uncontrolled."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"DropdownMenuTrigger"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Menu.Trigger"}]," props + ",["$","code","code-1",{"children":"asChild?: boolean"}]]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"asChild"}]," with one element child passes it as ",["$","code","code-1",{"children":"render"}],". Without it, the trigger is Base UI's own button."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"DropdownMenuContent"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Menu.Popup"}]," props (no ",["$","code","code-1",{"children":"render"}],") + positioning below"]}],["$","td","td-2",{"children":"Portal, positioner and popup in one."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"DropdownMenuItem"}]}],["$","td","td-1",{"children":["Base UI ",["$","code","code-0",{"children":"Menu.Item"}]," props + ",["$","code","code-1",{"children":"inset?: boolean"}]]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"inset"}]," adds ",["$","code","code-1",{"children":"pl-8"}],". Use ",["$","code","code-2",{"children":"onClick"}]," for the action."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"StyledDropdownMenuTrigger"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"children"}],", ",["$","code","code-1",{"children":"className?"}],", ",["$","code","code-2",{"children":"hideChevron?"}]," (",["$","code","code-3",{"children":"false"}],"), ",["$","code","code-4",{"children":"disabled?"}]," (",["$","code","code-5",{"children":"false"}],")"]}],["$","td","td-2",{"children":"Full-width bordered field trigger with a chevron that rotates while open. No other props pass through."}]]}]]}]]}],"\n",["$","p","p-1",{"children":[["$","code","code-0",{"children":"DropdownMenuContent"}]," positioning:"]}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],"$L3a","$L3b"]}]}],"$L3c"]}],"\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42"]}]}]
+36:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/simple-bottom-sheet","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L43",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleBottomSheet"}]]}],["$","$L1c",null,{"href":"/components/tooltip","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L43",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Tooltip"}]]}]]}]
+37:["$","$L44",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"parts-and-props","text":"Parts and props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+3a:["$","th","th-1",{"children":"Type"}]
+3b:["$","th","th-2",{"children":"Default"}]
+3c:["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"side"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"top\" | \"right\" | \"bottom\" | \"left\""}]}],["$","td","td-2",{"children":"Base UI default"}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"DropdownMenuAlign"}]," (",["$","code","code-1",{"children":"Start"}],", ",["$","code","code-2",{"children":"Center"}],", ",["$","code","code-3",{"children":"End"}],")"]}],["$","td","td-2",{"children":"Base UI default"}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"sideOffset"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"8"}]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"alignOffset"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":"—"}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"collisionPadding"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":"—"}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"— (on the popup)"}]]}]]}]
+3d:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
+3e:["$","p","p-2",{"children":["Popup: ",["$","code","code-0",{"children":"rounded-2xl"}],", ",["$","code","code-1",{"children":"bg-modal"}],", border, ",["$","code","code-2",{"children":"p-2"}],", ",["$","code","code-3",{"children":"gap-1"}],", ",["$","code","code-4",{"children":"min-w-32"}],"; scales\nand fades in. Item: ",["$","code","code-5",{"children":"label-xs"}],", ",["$","code","code-6",{"children":"rounded-lg"}],"; ",["$","code","code-7",{"children":"data-highlighted"}]," tints the\nbackground; ",["$","code","code-8",{"children":"data-disabled"}]," drops to 50% and blocks pointer events."]}]
+3f:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+40:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Positioner is ",["$","code","code-0",{"children":"z-130"}],", above ",["$","code","code-1",{"children":"Dialog"}]," (",["$","code","code-2",{"children":"z-121"}],"), so menus work in dialogs."]}],"\n",["$","li","li-1",{"children":["The popup has ",["$","code","code-0",{"children":"overflow-hidden"}],". For a long list pass ",["$","code","code-1",{"children":"max-h-* overflow-y-auto"}],"\nin ",["$","code","code-2",{"children":"className"}],"; the popup already has ",["$","code","code-3",{"children":"translateZ(0)"}]," and ",["$","code","code-4",{"children":"touch-pan-y"}]," so\niOS can scroll it."]}],"\n",["$","li","li-2",{"children":["Inside a Radix modal (e.g. ",["$","code","code-0",{"children":"BottomSheet"}],"), which sets ",["$","code","code-1",{"children":"pointer-events: none"}],"\non ",["$","code","code-2",{"children":"<body>"}],": the popup sets ",["$","code","code-3",{"children":"pointer-events-auto"}],", and while open sets\n",["$","code","code-4",{"children":"body.style.pointerEvents = \"auto\""}],". On close it restores the previous value\nonly if ",["$","code","code-5",{"children":"<body>"}]," still shows the ",["$","code","code-6",{"children":"auto"}]," it set. When the sheet and its open\nmenu close together (an item that also closes the sheet), Radix restores\n",["$","code","code-7",{"children":"<body>"}]," first; writing the old ",["$","code","code-8",{"children":"none"}]," back after that would leave the whole\npage unclickable. ",["$","code","code-9",{"children":"DropdownMenu.test.tsx"}]," covers both orders.\nIf ",["$","code","code-10",{"children":"<body>"}]," has ",["$","code","code-11",{"children":"data-scroll-locked"}],", wheel events inside the popup are\nforwarded to the nearest scrollable ancestor by hand."]}],"\n",["$","li","li-3",{"children":["The popup's tokens (",["$","code","code-0",{"children":"bg-modal"}],", ",["$","code","code-1",{"children":"text-normal"}],", ",["$","code","code-2",{"children":"border-subdued/8"}],") are the\napp-tier palette, not the DS ",["$","code","code-3",{"children":"bg-card"}]," one. Restyle via ",["$","code","code-4",{"children":"className"}],", as\n",["$","code","code-5",{"children":"PathVersionPill"}]," does."]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"DropdownMenuSide"}]," is not exported; pass the string literal."]}],"\n"]}]
+41:["$","h2","h2-4",{"id":"related","children":"Related"}]
+42:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/select-menu","children":"SelectMenu"}]," · ",["$","$L1c","a-1",{"href":"/components/dialog","children":"Dialog"}]," · ",["$","$L1c","a-2",{"href":"/components/tooltip","children":"Tooltip"}]," · ",["$","$L1c","a-3",{"href":"/components/icon-button","children":"IconButton"}]," · ",["$","$L1c","a-4",{"href":"/components/button","children":"Button"}]]}]
+2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+45:I[4232,[],"IconMark"]
+29:null
+2f:[["$","title","0",{"children":"DropdownMenu · Component Library"}],["$","meta","1",{"name":"description","content":"Anchored action menu built on @base-ui/react/menu: a root, a trigger, a portaled popup and items."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L45","3",{}]]
