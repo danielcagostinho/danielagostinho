@@ -1,53 +1,84 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
-22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-23:I[514,["7378","$10","494","$22"],"PageTransition"]
-2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-33:"ViewportBoundary"
-34:I[40445,[],"$33"]
-35:"MetadataBoundary"
-36:I[40445,[],"$35"]
-37:"$Sreact.suspense"
-38:I[4232,[],"IconMark"]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-1e:X
-27:X
-27:C
-2c:T53d,import { useState } from "react";
-import { SimpleButton } from "@/components/ui";
-import { RadioGroup } from "@/components/ui/RadioGroup";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
+16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+17:I[78000,["7315","$4","494","$16"],"PageTransition"]
+1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+29:"ViewportBoundary"
+2a:I[12233,[],"$29"]
+2b:"MetadataBoundary"
+2c:I[12233,[],"$2b"]
+2d:"$Sreact.suspense"
+2e:I[73244,[],"IconMark"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+12:X
+1b:X
+1b:C
+20:T43a,import { useState } from "react";
+import { SimpleCard, RadioGroup } from "@/components/ui";
+
+type Speed = "slow" | "standard" | "fast";
+
+export default function RadioGroupGasSpeed() {
+  const [speed, setSpeed] = useState<Speed>("standard");
+
+  return (
+    <SimpleCard className="mx-auto w-full max-w-sm gap-4 px-5">
+      <span id="gas-speed-label" className="body font-semibold text-foreground">
+        Transaction speed
+      </span>
+      <RadioGroup
+        aria-labelledby="gas-speed-label"
+        value={speed}
+        onValueChange={setSpeed}
+        options={[
+          {
+            value: "slow",
+            label: "Slow",
+            description: "About 5 minutes",
+            trailing: "$0.42",
+          },
+          {
+            value: "standard",
+            label: "Standard",
+            description: "About 30 seconds",
+            trailing: "$0.88",
+          },
+          {
+            value: "fast",
+            label: "Fast",
+            description: "Next block",
+            trailing: "$1.94",
+          },
+        ]}
+      />
+    </SimpleCard>
+  );
+}21:T614,import { useState } from "react";
+import { SimpleButton, RadioGroup } from "@/components/ui";
 
 type Strategy = "conservative" | "balanced" | "aggressive";
 
-const APY: Record<Strategy, string> = { conservative: "5.20%", balanced: "9.85%", aggressive: "18.40%" };
+const APY: Record<Strategy, string> = {
+  conservative: "5.20%",
+  balanced: "9.85%",
+  aggressive: "18.40%",
+};
 
 export default function RadioGroupCards() {
   const [strategy, setStrategy] = useState<Strategy>("balanced");
@@ -60,25 +91,47 @@ export default function RadioGroupCards() {
         value={strategy}
         onValueChange={setStrategy}
         options={[
-          { value: "conservative", label: "Conservative", description: "Stablecoin lending across blue-chip markets.", trailing: <span className="text-(--tone-up)">{APY.conservative}</span> },
-          { value: "balanced", label: "Balanced", description: "Lending plus delta-neutral ETH basis trades.", trailing: <span className="text-(--tone-up)">{APY.balanced}</span> },
-          { value: "aggressive", label: "Aggressive", description: "Leveraged loops. Liquidation risk in sharp moves.", trailing: <span className="text-(--tone-up)">{APY.aggressive}</span> },
+          {
+            value: "conservative",
+            label: "Conservative",
+            description: "Stablecoin lending across blue-chip markets.",
+            trailing: (
+              <span className="text-(--tone-up)">{APY.conservative}</span>
+            ),
+          },
+          {
+            value: "balanced",
+            label: "Balanced",
+            description: "Lending plus delta-neutral ETH basis trades.",
+            trailing: <span className="text-(--tone-up)">{APY.balanced}</span>,
+          },
+          {
+            value: "aggressive",
+            label: "Aggressive",
+            description: "Leveraged loops. Liquidation risk in sharp moves.",
+            trailing: (
+              <span className="text-(--tone-up)">{APY.aggressive}</span>
+            ),
+          },
         ]}
       />
-      <SimpleButton className="w-full">Continue at {APY[strategy]} APY</SimpleButton>
+      <SimpleButton className="w-full">
+        Continue at {APY[strategy]} APY
+      </SimpleButton>
     </div>
   );
-}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"RadioGroup"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"One-of-many choice on @base-ui/react/radio-group + radio, driven by an options array: a plain list with descriptions, or selectable cards."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","GasSpeed",{"demo":{"id":"GasSpeed","key":"RadioGroup/GasSpeed","title":"List with descriptions","description":"The default `list` variant: a radio, label, optional description and trailing value.","code":"import { useState } from \"react\";\nimport { SimpleCard } from \"@/components/ui\";\nimport { RadioGroup } from \"@/components/ui/RadioGroup\";\n\ntype Speed = \"slow\" | \"standard\" | \"fast\";\n\nexport default function RadioGroupGasSpeed() {\n  const [speed, setSpeed] = useState<Speed>(\"standard\");\n\n  return (\n    <SimpleCard className=\"mx-auto w-full max-w-sm gap-4 px-5\">\n      <span id=\"gas-speed-label\" className=\"body font-semibold text-foreground\">Transaction speed</span>\n      <RadioGroup\n        aria-labelledby=\"gas-speed-label\"\n        value={speed}\n        onValueChange={setSpeed}\n        options={[\n          { value: \"slow\", label: \"Slow\", description: \"About 5 minutes\", trailing: \"$0.42\" },\n          { value: \"standard\", label: \"Standard\", description: \"About 30 seconds\", trailing: \"$0.88\" },\n          { value: \"fast\", label: \"Fast\", description: \"Next block\", trailing: \"$1.94\" },\n        ]}\n      />\n    </SimpleCard>\n  );\n}"}}],["$","$L2b","Cards",{"demo":{"id":"Cards","key":"RadioGroup/Cards","title":"Card options","description":"`variant=\"card\"` turns each option into a selectable tile; the checked tile gets a primary ring.","code":"$2c"}}],"$L2d"]]}],"$L2e","$L2f"]}],"$L30"]}],null,"$L31"]}],"p":"$@32","v":null,"s":"$1e"}}]]
-28:[["children",{"s":{"n":"slug","t":"d","k":"radio-group","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
-25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
-1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L34",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L36",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$37",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"RadioGroup · Component Library"}],["$","meta","1",{"name":"description","content":"One-of-many choice on @base-ui/react/radio-group + radio, driven by an options array: a plain list with descriptions, or selectable cards."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L38","3",{}]]}]}],null]}],null]}],"p":"$@39","v":null,"s":"$1e"}},"u":"$@3a","b":"7QVPQQzDscKLzmYUWw5i6"}
-3c:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-4c:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-4d:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-4e:I[40445,[],"OutletBoundary"]
-3b:T49f,import { useState } from "react";
-import { RadioGroup } from "@/components/ui/RadioGroup";
+}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"RadioGroup"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Choose exactly one option from a visible group."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","GasSpeed",{"demo":{"id":"GasSpeed","key":"RadioGroup/GasSpeed","title":"List with descriptions","description":"The default `list` variant: a radio, label, optional description and trailing value.","code":"$20"}}],["$","$L1f","Cards",{"demo":{"id":"Cards","key":"RadioGroup/Cards","title":"Card options","description":"`variant=\"card\"` turns each option into a selectable tile; the checked tile gets a primary ring.","code":"$21"}}],"$L22"]]}],"$L23","$L24"]}],"$L25"]}],["$L26"],"$L27"]}],"p":"$@28","v":null,"s":"$12"}}]]
+1c:[["children",{"s":{"n":"slug","t":"d","k":"radio-group","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
+19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
+13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"RadioGroup · Component Library"}],["$","meta","1",{"name":"description","content":"Choose exactly one option from a visible group."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2e","3",{}]]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$12"}},"u":"$@30","b":"DyzcWXkAy2FWEMcqkWrLu"}
+32:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+42:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+43:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+44:I[12233,[],"OutletBoundary"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+31:T494,import { useState } from "react";
+import { RadioGroup } from "@/components/ui";
 
 type OrderType = "market" | "limit" | "stop";
 type Chain = "base" | "arbitrum" | "solana";
@@ -114,33 +167,34 @@ export default function RadioGroupHorizontal() {
       />
     </div>
   );
-}2d:["$","$L2b","Horizontal",{"demo":{"id":"Horizontal","key":"RadioGroup/Horizontal","title":"Horizontal and grid","description":"`orientation=\"horizontal\"` for short inline choices; `columns` lays card options out in a grid. Options can be disabled one by one.","code":"$3b"}}]
-2e:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — picking one option where each needs a sentence of\nexplanation or a value beside it (transaction speed with fees, a vault\nstrategy with its APY, a destination chain).\n",["$","strong","strong-1",{"children":"When not to"}]," — two or three short labels in a compact row (use\n",["$","code","code-0",{"children":"SegmentedControl"}],"); a long list or one that needs search (use ",["$","code","code-1",{"children":"SelectMenu"}],");\nindependent yes/no choices (use ",["$","code","code-2",{"children":"Checkbox"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3c","pre-0,code-0",{"code":"import { RadioGroup } from \"@/components/ui/RadioGroup\";\n\n<RadioGroup\n  ariaLabel=\"Transaction speed\"\n  value={speed}\n  onValueChange={setSpeed}\n  options={[\n    { value: \"slow\", label: \"Slow\", description: \"About 5 minutes\", trailing: \"$0.42\" },\n    { value: \"fast\", label: \"Fast\", description: \"Next block\", trailing: \"$1.94\" },\n  ]}\n/>\n\n<RadioGroup\n  ariaLabel=\"Destination chain\"\n  variant=\"card\"\n  columns={3}\n  value={chain}\n  onValueChange={setChain}\n  options={chains}\n/>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":"Closed prop set; nothing else passes through."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"options"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOption<T>[]"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"See below."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"value"}]," / ",["$","code","code-1",{"children":"defaultValue"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T extends string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Controlled / uncontrolled."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onValueChange"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(value: T) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Typed to the option values, so ",["$","code","code-0",{"children":"setState"}]," fits."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"ariaLabel"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Names the ",["$","code","code-0",{"children":"radiogroup"}],". Pass this or ",["$","code","code-1",{"children":"aria-labelledby"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"aria-labelledby"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Id of a visible heading that names the group."}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"list\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"List"}]," or ",["$","code","code-1",{"children":"Card"}],"."]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"orientation"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOrientation"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"vertical\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Vertical"}]," stacks; ",["$","code","code-1",{"children":"Horizontal"}]," wraps in a row (list) or splits into equal columns (card)."]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"columns"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"1 | 2 | 3"}]}],"$L3d","$L3e"]}],"$L3f","$L40","$L41","$L42"]}]]}],"\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b"]}]}]
-2f:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/checkbox","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L4c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Checkbox"}]]}],["$","$L1c",null,{"href":"/components/switch","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L4c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Switch"}]]}]]}]
-30:["$","$L4d",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-31:["$","$L4e",null,{"children":["$","$37",null,{"name":"Next.MetadataOutlet","children":"$@4f"}]}]
-1e:300
-3d:["$","td","td-2",{"children":"—"}]
-3e:["$","td","td-3",{"children":["Card variant only: a grid that collapses to one column below ",["$","code","code-0",{"children":"sm"}],". Overrides ",["$","code","code-1",{"children":"orientation"}],"."]}]
-3f:["$","tr","tr-8",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"name"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Form field name."}]]}]
-40:["$","tr","tr-9",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"disabled"}]," / ",["$","code","code-1",{"children":"readOnly"}]," / ",["$","code","code-2",{"children":"required"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":"Whole group."}]]}]
-41:["$","tr","tr-10",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Classes on the group root."}]]}]
-42:["$","tr","tr-11",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"itemClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Classes on every option ",["$","code","code-0",{"children":"<label>"}],"."]}]]}]
-43:["$","p","p-2",{"children":[["$","code","code-0",{"children":"RadioGroupOption<T>"}],":"]}]
-44:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Field"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"value"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T"}]}],["$","td","td-2",{"children":"Unique within the group."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"Main text. Medium weight in cards."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"description"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Muted second line, linked via ",["$","code","code-0",{"children":"aria-describedby"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"trailing"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Right-aligned, ",["$","code","code-0",{"children":"tabular-nums"}]," (a fee, an APY). Colour it yourself, e.g. ",["$","code","code-1",{"children":"text-(--tone-up)"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"disabled"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"Disables just this option."}]]}]]}]]}]
-45:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
-46:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Variant"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"list"}]}],["$","td","td-1",{"children":"18px circle, label and description beside it. No chrome around the row."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"card"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"rounded-xl bg-surface-1"}]," tile with a ",["$","code","code-1",{"children":"--line-2"}]," inset ring. Checked: ",["$","code","code-2",{"children":"bg-surface-2"}]," and a primary ring. Hover: ",["$","code","code-3",{"children":"bg-surface-2"}],"."]}]]}]]}]]}]
-47:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"State"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Checked radio"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"bg-primary"}]," circle with a dark centre dot that scales in."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Disabled"}],["$","td","td-1",{"children":["Option at 50% opacity, ",["$","code","code-0",{"children":"cursor-not-allowed"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Focus"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"list"}],": ring on the circle. ",["$","code","code-1",{"children":"card"}],": ring on the whole tile."]}]]}]]}]]}]
-48:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
-49:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Each option is a ",["$","code","code-0",{"children":"<label>"}]," around a Base UI ",["$","code","code-1",{"children":"Radio.Root"}],", so the whole row\nor tile is clickable. The radio is labelled by the option's label text\n(",["$","code","code-2",{"children":"aria-labelledby"}],"), so the trailing value is not read as part of its name."]}],"\n",["$","li","li-1",{"children":"Arrow keys move the selection; Tab enters and leaves the group (Base UI's\nroving focus)."}],"\n",["$","li","li-2",{"children":["Card checked and focus styles are ",["$","code","code-0",{"children":"has-*"}]," variants on the ",["$","code","code-1",{"children":"<label>"}],"\n(matching the radio's ",["$","code","code-2",{"children":"data-checked"}]," attribute and ",["$","code","code-3",{"children":":focus-visible"}],"), so the\ntile reads the Base UI state of the radio inside."]}],"\n",["$","li","li-3",{"children":["The circle has a ",["$","code","code-0",{"children":"::before"}]," hit-area extension of 10px (RULES §5)."]}],"\n"]}]
-4a:["$","h2","h2-4",{"id":"related","children":"Related"}]
-4b:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/segmented-control","children":"SegmentedControl"}]," · ",["$","$L1c","a-1",{"href":"/components/checkbox","children":"Checkbox"}]," · ",["$","$L1c","a-2",{"href":"/components/select-menu","children":"SelectMenu"}]," · ",["$","$L1c","a-3",{"href":"/components/switch","children":"Switch"}]]}]
-4f:null
-3a:true
-1e:C
-29:"$undefined"
-26:"$undefined"
-24:"$undefined"
+}22:["$","$L1f","Horizontal",{"demo":{"id":"Horizontal","key":"RadioGroup/Horizontal","title":"Horizontal and grid","description":"`orientation=\"horizontal\"` for short inline choices; `columns` lays card options out in a grid. Options can be disabled one by one.","code":"$31"}}]
+23:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — picking one option where each needs a sentence of\nexplanation or a value beside it (transaction speed with fees, a vault\nstrategy with its APY, a destination chain).\n",["$","strong","strong-1",{"children":"When not to"}]," — two or three short labels in a compact row (use\n",["$","code","code-0",{"children":"SegmentedControl"}],"); a long list or one that needs search (use ",["$","code","code-1",{"children":"SelectMenu"}],");\nindependent yes/no choices (use ",["$","code","code-2",{"children":"Checkbox"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L32","pre-0,code-0",{"code":"import { RadioGroup } from \"@/components/ui/RadioGroup\";\n\n<RadioGroup\n  ariaLabel=\"Transaction speed\"\n  value={speed}\n  onValueChange={setSpeed}\n  options={[\n    { value: \"slow\", label: \"Slow\", description: \"About 5 minutes\", trailing: \"$0.42\" },\n    { value: \"fast\", label: \"Fast\", description: \"Next block\", trailing: \"$1.94\" },\n  ]}\n/>\n\n<RadioGroup\n  ariaLabel=\"Destination chain\"\n  variant=\"card\"\n  columns={3}\n  value={chain}\n  onValueChange={setChain}\n  options={chains}\n/>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":"Closed prop set; nothing else passes through."}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"options"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOption<T>[]"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"See below."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"value"}]," / ",["$","code","code-1",{"children":"defaultValue"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T extends string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Controlled / uncontrolled."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onValueChange"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(value: T) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Typed to the option values, so ",["$","code","code-0",{"children":"setState"}]," fits."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"ariaLabel"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Names the ",["$","code","code-0",{"children":"radiogroup"}],". Pass this or ",["$","code","code-1",{"children":"aria-labelledby"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"aria-labelledby"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Id of a visible heading that names the group."}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"list\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"List"}]," or ",["$","code","code-1",{"children":"Card"}],"."]}]]}],["$","tr","tr-6",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"orientation"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"RadioGroupOrientation"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"vertical\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Vertical"}]," stacks; ",["$","code","code-1",{"children":"Horizontal"}]," wraps in a row (list) or splits into equal columns (card)."]}]]}],["$","tr","tr-7",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"columns"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"1 | 2 | 3"}]}],"$L33","$L34"]}],"$L35","$L36","$L37","$L38"]}]]}],"\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41"]}]}]
+24:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/checkbox","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L42",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Checkbox"}]]}],["$","$L10",null,{"href":"/components/switch","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L42",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Switch"}]]}]]}]
+25:["$","$L43",null,{"items":[{"id":"demo-GasSpeed","text":"List with descriptions"},{"id":"demo-Cards","text":"Card options"},{"id":"demo-Horizontal","text":"Horizontal and grid"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+26:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+27:["$","$L44",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@45"}]}]
+12:300
+33:["$","td","td-2",{"children":"—"}]
+34:["$","td","td-3",{"children":["Card variant only: a grid that collapses to one column below ",["$","code","code-0",{"children":"sm"}],". Overrides ",["$","code","code-1",{"children":"orientation"}],"."]}]
+35:["$","tr","tr-8",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"name"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Form field name."}]]}]
+36:["$","tr","tr-9",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"disabled"}]," / ",["$","code","code-1",{"children":"readOnly"}]," / ",["$","code","code-2",{"children":"required"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":"Whole group."}]]}]
+37:["$","tr","tr-10",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Classes on the group root."}]]}]
+38:["$","tr","tr-11",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"itemClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Classes on every option ",["$","code","code-0",{"children":"<label>"}],"."]}]]}]
+39:["$","p","p-2",{"children":[["$","code","code-0",{"children":"RadioGroupOption<T>"}],":"]}]
+3a:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Field"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"value"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"T"}]}],["$","td","td-2",{"children":"Unique within the group."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"Main text. Medium weight in cards."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"description"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Muted second line, linked via ",["$","code","code-0",{"children":"aria-describedby"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"trailing"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":["Right-aligned, ",["$","code","code-0",{"children":"tabular-nums"}]," (a fee, an APY). Colour it yourself, e.g. ",["$","code","code-1",{"children":"text-(--tone-up)"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"disabled"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"Disables just this option."}]]}]]}]]}]
+3b:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
+3c:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Variant"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"list"}]}],["$","td","td-1",{"children":"18px circle, label and description beside it. No chrome around the row."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"card"}]}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"rounded-xl bg-surface-1"}]," tile with a ",["$","code","code-1",{"children":"--line-2"}]," inset ring. Checked: ",["$","code","code-2",{"children":"bg-surface-2"}]," and a primary ring. Hover: ",["$","code","code-3",{"children":"bg-surface-2"}],"."]}]]}]]}]]}]
+3d:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"State"}],["$","th","th-1",{"children":"Look"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Checked radio"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"bg-primary"}]," circle with a dark centre dot that scales in."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":"Disabled"}],["$","td","td-1",{"children":["Option at 50% opacity, ",["$","code","code-0",{"children":"cursor-not-allowed"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":"Focus"}],["$","td","td-1",{"children":[["$","code","code-0",{"children":"list"}],": ring on the circle. ",["$","code","code-1",{"children":"card"}],": ring on the whole tile."]}]]}]]}]]}]
+3e:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
+3f:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Each option is a ",["$","code","code-0",{"children":"<label>"}]," around a Base UI ",["$","code","code-1",{"children":"Radio.Root"}],", so the whole row\nor tile is clickable. The radio is labelled by the option's label text\n(",["$","code","code-2",{"children":"aria-labelledby"}],"), so the trailing value is not read as part of its name."]}],"\n",["$","li","li-1",{"children":"Arrow keys move the selection; Tab enters and leaves the group (Base UI's\nroving focus)."}],"\n",["$","li","li-2",{"children":["Card checked and focus styles are ",["$","code","code-0",{"children":"has-*"}]," variants on the ",["$","code","code-1",{"children":"<label>"}],"\n(matching the radio's ",["$","code","code-2",{"children":"data-checked"}]," attribute and ",["$","code","code-3",{"children":":focus-visible"}],"), so the\ntile reads the Base UI state of the radio inside."]}],"\n",["$","li","li-3",{"children":["The circle has a ",["$","code","code-0",{"children":"::before"}]," hit-area extension of 10px (RULES §5)."]}],"\n"]}]
+40:["$","h2","h2-4",{"id":"related","children":"Related"}]
+41:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/segmented-control","children":"SegmentedControl"}]," · ",["$","$L10","a-1",{"href":"/components/checkbox","children":"Checkbox"}]," · ",["$","$L10","a-2",{"href":"/components/select-menu","children":"SelectMenu"}]," · ",["$","$L10","a-3",{"href":"/components/switch","children":"Switch"}]]}]
+45:null
+30:true
+12:C
 1d:"$undefined"
-39:"$undefined"
-32:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+11:"$undefined"
+2f:"$undefined"
+28:"$undefined"

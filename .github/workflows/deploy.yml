@@ -28,7 +28,10 @@ jobs:
           test -s dist/library/index.html
           test -s dist/components/button/index.html
           test -d dist/_next/static
-          grep -q 'folio studio' dist/index.html
+          grep -q 'id="work"' dist/index.html
+          grep -q 'id="experience"' dist/index.html
+          test -s dist/projects/wayfinder-logomark.svg
+          test -s dist/projects/parallel-wordmark.svg
           diff CNAME dist/CNAME
 
       - name: Upload artifact

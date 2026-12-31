@@ -1,48 +1,42 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
-22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-23:I[514,["7378","$10","494","$22"],"PageTransition"]
-2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-33:"ViewportBoundary"
-34:I[40445,[],"$33"]
-35:"MetadataBoundary"
-36:I[40445,[],"$35"]
-37:"$Sreact.suspense"
-38:I[4232,[],"IconMark"]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-1e:X
-27:X
-27:C
-2c:T77f,import { useEffect, useState } from "react";
-import { SimpleButton, SimpleCard, SimpleSkeleton, SimpleTokenIcon, ButtonVariant } from "@/components/ui";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
+16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+17:I[78000,["7315","$4","494","$16"],"PageTransition"]
+1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+28:"ViewportBoundary"
+29:I[12233,[],"$28"]
+2a:"MetadataBoundary"
+2b:I[12233,[],"$2a"]
+2c:"$Sreact.suspense"
+2d:I[73244,[],"IconMark"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+12:X
+1b:X
+1b:C
+20:T885,import { useEffect, useState } from "react";
+import {
+  SimpleButton,
+  SimpleCard,
+  SimpleSkeleton,
+  SimpleTokenIcon,
+  ButtonVariant,
+} from "@/components/ui";
 import { IconSize } from "@/types/sizes";
 import { HOLDINGS } from "./data";
 
@@ -60,7 +54,10 @@ export default function SimpleSkeletonTokenList() {
       <SimpleCard size="sm" className="gap-0 px-2 py-2">
         {HOLDINGS.map((h) =>
           loading ? (
-            <div key={h.token.symbol} className="flex items-center gap-3 px-2 py-2.5">
+            <div
+              key={h.token.symbol}
+              className="flex items-center gap-3 px-2 py-2.5"
+            >
               <SimpleSkeleton className="size-8 rounded-full" />
               <div className="flex flex-1 flex-col gap-1.5">
                 <SimpleSkeleton className="h-3.5 w-16 rounded-md" />
@@ -69,49 +66,67 @@ export default function SimpleSkeletonTokenList() {
               <SimpleSkeleton className="h-3.5 w-16 rounded-md" />
             </div>
           ) : (
-            <div key={h.token.symbol} className="flex items-center gap-3 px-2 py-2.5">
-              <SimpleTokenIcon token={h.token} size={IconSize.Large} showTooltip={false} />
+            <div
+              key={h.token.symbol}
+              className="flex items-center gap-3 px-2 py-2.5"
+            >
+              <SimpleTokenIcon
+                token={h.token}
+                size={IconSize.Large}
+                showTooltip={false}
+              />
               <div className="flex flex-1 flex-col">
                 <span className="body text-foreground">{h.token.symbol}</span>
-                <span className="text-caption text-muted-foreground tabular-nums">{h.amount}</span>
+                <span className="text-caption text-muted-foreground tabular-nums">
+                  {h.amount}
+                </span>
               </div>
-              <span className="body text-foreground tabular-nums">{h.value}</span>
+              <span className="body text-foreground tabular-nums">
+                {h.value}
+              </span>
             </div>
           ),
         )}
       </SimpleCard>
-      <SimpleButton variant={ButtonVariant.Ghost} className="self-center" onClick={() => setLoading(true)} disabled={loading}>
+      <SimpleButton
+        variant={ButtonVariant.Ghost}
+        className="self-center"
+        onClick={() => setLoading(true)}
+        disabled={loading}
+      >
         Reload
       </SimpleButton>
     </div>
   );
-}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Feedback"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleSkeleton"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"The /simple fork of the @/components/ui Skeleton — a shimmering placeholder box. A plain div that applies the skeleton (or skeleton-modal) utility class and merges in your own sizing."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","TokenList",{"demo":{"id":"TokenList","key":"SimpleSkeleton/TokenList","title":"Holdings list","description":"Placeholder rows mirror the loaded rows: icon circle, two text lines, right-aligned value.","code":"$2c"}}],"$L2d"]]}],"$L2e","$L2f"]}],"$L30"]}],null,"$L31"]}],"p":"$@32","v":null,"s":"$1e"}}]]
-28:[["children",{"s":{"n":"slug","t":"d","k":"simple-skeleton","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
-25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
-1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L34",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L36",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$37",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleSkeleton · Component Library"}],["$","meta","1",{"name":"description","content":"The /simple fork of the @/components/ui Skeleton — a shimmering placeholder box. A plain div that applies the skeleton (or skeleton-modal) utility class and merges in your own sizing."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L38","3",{}]]}]}],null]}],null]}],"p":"$@39","v":null,"s":"$1e"}},"u":"$@3a","b":"7QVPQQzDscKLzmYUWw5i6"}
-3b:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-42:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-43:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-44:I[40445,[],"OutletBoundary"]
-2d:["$","$L2b","Modal",{"demo":{"id":"Modal","key":"SimpleSkeleton/Modal","title":"On an overlay surface","description":"Inside sheets and dialogs, variant=\"modal\" keeps the placeholder readable against the popover fill.","code":"import { SimpleSkeleton } from \"@/components/ui\";\n\nexport default function SimpleSkeletonModal() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-sm flex-col gap-4 rounded-2xl bg-popover p-4 shadow-lg\">\n      <div className=\"flex items-center gap-3\">\n        <SimpleSkeleton variant=\"modal\" className=\"size-10 rounded-full\" />\n        <div className=\"flex flex-1 flex-col gap-1.5\">\n          <SimpleSkeleton variant=\"modal\" className=\"h-4 w-28 rounded-md\" />\n          <SimpleSkeleton variant=\"modal\" className=\"h-3 w-20 rounded-md\" />\n        </div>\n      </div>\n      <SimpleSkeleton variant=\"modal\" className=\"h-24 w-full rounded-lg\" />\n      <div className=\"grid grid-cols-3 gap-2\">\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n      </div>\n    </div>\n  );\n}"}}]
-2e:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — any loading placeholder in ",["$","code","code-0",{"children":"/simple"}]," and ",["$","code","code-1",{"children":"/pro"}],": text lines,\navatars, card blocks, list rows while data is in flight.\n",["$","strong","strong-1",{"children":"When not to"}]," — a spinner is more appropriate for an indeterminate action\n(not content shape); content that loads instantly (skeleton flash is noise)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3b","pre-0,code-0",{"code":"import { SimpleSkeleton } from \"@/components/ui\";\n\n// Size it with your own utilities:\n<SimpleSkeleton className=\"h-4 w-32 rounded-md\" />\n\n// Inside a modal/overlay surface — matched contrast:\n<SimpleSkeleton variant=\"modal\" className=\"h-20 w-full rounded-lg\" />\n\n// Can wrap content (e.g. to reserve exact shape):\n<SimpleSkeleton className=\"rounded-full\">\n  <Avatar className=\"opacity-0\" />\n</SimpleSkeleton>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["The component has no intrinsic dimensions — you must give it ",["$","code","code-0",{"children":"h-*"}]," / ",["$","code","code-1",{"children":"w-*"}],"\n(and usually ",["$","code","code-2",{"children":"rounded-*"}],") via ",["$","code","code-3",{"children":"className"}],"."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"SkeletonVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"default\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"\"default\""}]," → ",["$","code","code-1",{"children":"skeleton"}],"; ",["$","code","code-2",{"children":"\"modal\""}]," → ",["$","code","code-3",{"children":"skeleton-modal"}]," (a darker ",["$","code","code-4",{"children":"bg-black/20"}]," fill for overlay surfaces)."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged after the variant class via ",["$","code","code-0",{"children":"cn"}],"; carries all sizing/shape."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Optional; rendered inside the box (e.g. to hold layout)."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","th","th-1",{"children":"Class"}],["$","th","th-2",{"children":"Use"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"default"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"skeleton"}]}],["$","td","td-2",{"children":"Standard page/card surfaces."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"modal"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"skeleton-modal"}]}],["$","td","td-2",{"children":["Dialogs, sheets, and other elevated overlays where the default ",["$","code","code-0",{"children":"bg-surface"}]," fill would be too faint."]}]]}]]}]]}],"\n",["$","p","p-2",{"children":["No interactive states — the shimmer animation lives entirely in the global\n",["$","code","code-0",{"children":"skeleton"}]," / ",["$","code","code-1",{"children":"skeleton-modal"}]," CSS utilities."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n"]}],"\n","$L40","\n","$L41"]}]}]
-2f:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/skeleton","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L42",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Skeleton"}]]}],["$","$L1c",null,{"href":"/components/pulse-skeleton","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L42",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"PulseSkeleton"}]]}]]}]
-30:["$","$L43",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-31:["$","$L44",null,{"children":["$","$37",null,{"name":"Next.MetadataOutlet","children":"$@45"}]}]
-1e:300
-3c:["$","li","li-0",{"children":[["$","code","code-0",{"children":"SkeletonVariant"}]," is a ",["$","code","code-1",{"children":"const"}]," object (",["$","code","code-2",{"children":"Default"}]," / ",["$","code","code-3",{"children":"Modal"}],") with a matching\nunion type — the house pattern over a TS ",["$","code","code-4",{"children":"enum"}],"."]}]
-3d:["$","li","li-1",{"children":[["$","code","code-0",{"children":"VARIANT_CLASSES"}]," maps the variant to a single utility class; the animation,\ncolor, and shimmer are defined in that global CSS, not here."]}]
-3e:["$","li","li-2",{"children":["Thin by design: just ",["$","code","code-0",{"children":"<div className={cn(VARIANT_CLASSES[variant], className)}>"}],"\n— ",["$","code","code-1",{"children":"className"}]," wins on conflicts via tailwind-merge."]}]
-3f:["$","li","li-3",{"children":["Forked from ",["$","code","code-0",{"children":"@/components/ui"}]," Skeleton so ",["$","code","code-1",{"children":"/simple"}]," can restyle it against the\n",["$","code","code-2",{"children":"/simple"}]," token layer without touching ",["$","code","code-3",{"children":"/app"}],"."]}]
-40:["$","h2","h2-4",{"id":"related","children":"Related"}]
-41:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/simple-button","children":"SimpleButton"}]," · ",["$","$L1c","a-1",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
-45:null
-3a:true
-1e:C
-29:"$undefined"
-26:"$undefined"
-24:"$undefined"
+}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Feedback"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleSkeleton"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Match a loading placeholder to the product’s surface styles."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","TokenList",{"demo":{"id":"TokenList","key":"SimpleSkeleton/TokenList","title":"Holdings list","description":"Placeholder rows mirror the loaded rows: icon circle, two text lines, right-aligned value.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
+1c:[["children",{"s":{"n":"slug","t":"d","k":"simple-skeleton","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
+19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
+13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleSkeleton · Component Library"}],["$","meta","1",{"name":"description","content":"Match a loading placeholder to the product’s surface styles."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
+30:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+37:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+38:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+39:I[12233,[],"OutletBoundary"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+21:["$","$L1f","Modal",{"demo":{"id":"Modal","key":"SimpleSkeleton/Modal","title":"On an overlay surface","description":"Inside sheets and dialogs, variant=\"modal\" keeps the placeholder readable against the popover fill.","code":"import { SimpleSkeleton } from \"@/components/ui\";\n\nexport default function SimpleSkeletonModal() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-sm flex-col gap-4 rounded-2xl bg-popover p-4 shadow-lg\">\n      <div className=\"flex items-center gap-3\">\n        <SimpleSkeleton variant=\"modal\" className=\"size-10 rounded-full\" />\n        <div className=\"flex flex-1 flex-col gap-1.5\">\n          <SimpleSkeleton variant=\"modal\" className=\"h-4 w-28 rounded-md\" />\n          <SimpleSkeleton variant=\"modal\" className=\"h-3 w-20 rounded-md\" />\n        </div>\n      </div>\n      <SimpleSkeleton variant=\"modal\" className=\"h-24 w-full rounded-lg\" />\n      <div className=\"grid grid-cols-3 gap-2\">\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n        <SimpleSkeleton variant=\"modal\" className=\"h-14 rounded-xl\" />\n      </div>\n    </div>\n  );\n}"}}]
+22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — any loading placeholder in ",["$","code","code-0",{"children":"/simple"}]," and ",["$","code","code-1",{"children":"/pro"}],": text lines,\navatars, card blocks, list rows while data is in flight.\n",["$","strong","strong-1",{"children":"When not to"}]," — a spinner is more appropriate for an indeterminate action\n(not content shape); content that loads instantly (skeleton flash is noise)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L30","pre-0,code-0",{"code":"import { SimpleSkeleton } from \"@/components/ui\";\n\n// Size it with your own utilities:\n<SimpleSkeleton className=\"h-4 w-32 rounded-md\" />\n\n// Inside a modal/overlay surface — matched contrast:\n<SimpleSkeleton variant=\"modal\" className=\"h-20 w-full rounded-lg\" />\n\n// Can wrap content (e.g. to reserve exact shape):\n<SimpleSkeleton className=\"rounded-full\">\n  <Avatar className=\"opacity-0\" />\n</SimpleSkeleton>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["The component has no intrinsic dimensions — you must give it ",["$","code","code-0",{"children":"h-*"}]," / ",["$","code","code-1",{"children":"w-*"}],"\n(and usually ",["$","code","code-2",{"children":"rounded-*"}],") via ",["$","code","code-3",{"children":"className"}],"."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"SkeletonVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"default\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"\"default\""}]," → ",["$","code","code-1",{"children":"skeleton"}],"; ",["$","code","code-2",{"children":"\"modal\""}]," → ",["$","code","code-3",{"children":"skeleton-modal"}]," (a darker ",["$","code","code-4",{"children":"bg-black/20"}]," fill for overlay surfaces)."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged after the variant class via ",["$","code","code-0",{"children":"cn"}],"; carries all sizing/shape."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Optional; rendered inside the box (e.g. to hold layout)."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","th","th-1",{"children":"Class"}],["$","th","th-2",{"children":"Use"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"default"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"skeleton"}]}],["$","td","td-2",{"children":"Standard page/card surfaces."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"modal"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"skeleton-modal"}]}],["$","td","td-2",{"children":["Dialogs, sheets, and other elevated overlays where the default ",["$","code","code-0",{"children":"bg-surface"}]," fill would be too faint."]}]]}]]}]]}],"\n",["$","p","p-2",{"children":["No interactive states — the shimmer animation lives entirely in the global\n",["$","code","code-0",{"children":"skeleton"}]," / ",["$","code","code-1",{"children":"skeleton-modal"}]," CSS utilities."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n","$L31","\n","$L32","\n","$L33","\n","$L34","\n"]}],"\n","$L35","\n","$L36"]}]}]
+23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/skeleton","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L37",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Skeleton"}]]}],["$","$L10",null,{"href":"/components/pulse-skeleton","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L37",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"PulseSkeleton"}]]}]]}]
+24:["$","$L38",null,{"items":[{"id":"demo-TokenList","text":"Holdings list"},{"id":"demo-Modal","text":"On an overlay surface"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+26:["$","$L39",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
+12:300
+31:["$","li","li-0",{"children":[["$","code","code-0",{"children":"SkeletonVariant"}]," is a ",["$","code","code-1",{"children":"const"}]," object (",["$","code","code-2",{"children":"Default"}]," / ",["$","code","code-3",{"children":"Modal"}],") with a matching\nunion type — the house pattern over a TS ",["$","code","code-4",{"children":"enum"}],"."]}]
+32:["$","li","li-1",{"children":[["$","code","code-0",{"children":"VARIANT_CLASSES"}]," maps the variant to a single utility class; the animation,\ncolor, and shimmer are defined in that global CSS, not here."]}]
+33:["$","li","li-2",{"children":["Thin by design: just ",["$","code","code-0",{"children":"<div className={cn(VARIANT_CLASSES[variant], className)}>"}],"\n— ",["$","code","code-1",{"children":"className"}]," wins on conflicts via tailwind-merge."]}]
+34:["$","li","li-3",{"children":["Forked from ",["$","code","code-0",{"children":"@/components/ui"}]," Skeleton so ",["$","code","code-1",{"children":"/simple"}]," can restyle it against the\n",["$","code","code-2",{"children":"/simple"}]," token layer without touching ",["$","code","code-3",{"children":"/app"}],"."]}]
+35:["$","h2","h2-4",{"id":"related","children":"Related"}]
+36:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/simple-button","children":"SimpleButton"}]," · ",["$","$L10","a-1",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
+3a:null
+2f:true
+12:C
 1d:"$undefined"
-39:"$undefined"
-32:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+11:"$undefined"
+2e:"$undefined"
+27:"$undefined"

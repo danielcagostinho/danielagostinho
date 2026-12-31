@@ -1,64 +1,55 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/1687-205f47eb8d9258c9.js"
-1b:"static/chunks/app/(docs)/docs/page-09ae002101a94c84.js"
-1c:I[72993,["8017","$e","2993","$f","1687","$1a","1785","$1b"],""]
-1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
-20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-21:I[514,["7378","$10","494","$20"],"PageTransition"]
-31:"ViewportBoundary"
-32:I[40445,[],"$31"]
-34:"MetadataBoundary"
-35:I[40445,[],"$34"]
-36:"$Sreact.suspense"
-38:I[79628,[],"default",1]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-23:X
-24:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Getting started"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Introduction"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":["A production design system for a dense, numbers-first financial product. ",84," components, ",69," with engineering docs, one token layer."]}]}]]}],["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"what-this-is","children":"What this is"}],"\n",["$","p","p-0",{"children":"This is the component library behind a production app for running onchain strategies. It powers the consumer app, the pro trading workspace and the marketing site from one set of tokens and primitives."}],"\n",["$","p","p-1",{"children":["This site is a ",["$","strong","strong-0",{"children":"read-only showcase"}],". The components are the production source, lifted out of the app unchanged; the few that depend on app services (auth, routing, chain metadata) run against small local stand-ins so every example works offline."]}],"\n",["$","h2","h2-1",{"id":"stack","children":"Stack"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"React 19"}]," with the React Compiler for automatic memoization"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Tailwind CSS v4"}],", with every token declared in CSS and mapped through ",["$","code","code-0",{"children":"@theme inline"}]]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Base UI"}]," and ",["$","strong","strong-1",{"children":"Radix"}]," for accessible headless behaviour (dialogs, menus, tooltips)"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"class-variance-authority"}]," for typed variants, merged through a project-aware ",["$","code","code-0",{"children":"tailwind-merge"}]]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Framer Motion"}]," for the few choreographed entrances, gated on ","$L25"]}],"\n"]}],"\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c","\n","$L2d","\n","$L2e"]}]]}],"$L2f"]}],null,"$L30"]}],"p":false,"v":null}}]]
-22:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
-1d:[["children",{"s":"(docs)","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
-0:{"P":null,"c":["","docs",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L32",null,{"children":"$L33"}],["$","$L35",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$36",null,{"name":"Next.Metadata","children":"$L37"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$38",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
-39:I[70126,["8017","$e","2993","$f","1687","$1a","1785","$1b"],"CodeView"]
-3a:I[369,["8017","$e","2993","$f","1687","$1a","1785","$1b"],"Toc"]
-3b:I[40445,[],"OutletBoundary"]
-23:C
-25:["$","code","code-0",{"children":"prefers-reduced-motion"}]
-26:["$","h2","h2-2",{"id":"how-a-component-is-organised","children":"How a component is organised"}]
-27:["$","p","p-2",{"children":"Each component lives in its own folder with its source, a colocated Markdown doc and a re-export. The doc is the single source of truth for when to use it, its props, and the implementation details a future maintainer needs. The component pages on this site render those docs directly."}]
-28:["$","$L39","pre-0,code-0",{"code":"components/ui/\n  Button/\n    Button.tsx     ← the component\n    Button.md      ← its doc, rendered on this site\n    index.ts       ← re-export\n  _lib/            ← helpers shared by several components\n  index.ts         ← the one barrel: @/components/ui","lang":"tsx","className":"my-4"}]
-29:["$","h2","h2-3",{"id":"usage","children":"Usage"}]
-2a:["$","$L39","pre-1,code-0",{"code":"import { SimpleButton, SimpleCard, StatRow } from \"@/components/ui\";\n\nexport function BalanceCard() {\n  return (\n    <SimpleCard>\n      <StatRow label=\"Balance\" value=\"$12,480.22\" />\n      <SimpleButton>Deposit</SimpleButton>\n    </SimpleCard>\n  );\n}","lang":"tsx","className":"my-4"}]
-2b:["$","h2","h2-4",{"id":"two-tiers","children":"Two tiers"}]
-2c:["$","p","p-3",{"children":"The library grew alongside the product, so it has two tiers that share tokens:"}]
-2d:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Base primitives"}]," (",["$","code","code-0",{"children":"Button"}],", ",["$","code","code-1",{"children":"Card"}],", ",["$","code","code-2",{"children":"Tabs"}],", ",["$","code","code-3",{"children":"Tooltip"}],", …) are the marketing and shared-surface layer."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Simple components"}]," (",["$","code","code-0",{"children":"SimpleButton"}],", ",["$","code","code-1",{"children":"SimpleCard"}],", ",["$","code","code-2",{"children":"SimpleBottomSheet"}],", …) are the consumer-app layer, tuned for touch, density and the app's motion physics. Most are thin presets over a base primitive."]}],"\n"]}]
-2e:["$","p","p-4",{"children":["Component docs refer to the product's surfaces by route: ",["$","strong","strong-0",{"children":["$","code","code-0",{"children":"/simple"}]}]," is the consumer app, ",["$","strong","strong-1",{"children":["$","code","code-0",{"children":"/pro"}]}]," is the trading workspace, and the marketing site lives outside both."]}]
-2f:["$","$L3a",null,{"items":[{"id":"what-this-is","text":"What this is"},{"id":"stack","text":"Stack"},{"id":"how-a-component-is-organised","text":"How a component is organised"},{"id":"usage","text":"Usage"},{"id":"two-tiers","text":"Two tiers"}]}]
-30:["$","$L3b",null,{"children":["$","$36",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
-33:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-3d:I[4232,[],"IconMark"]
-37:[["$","title","0",{"children":"Introduction · Component Library"}],["$","meta","1",{"name":"description","content":"A production design system for a numbers-first onchain finance app: live examples, source and engineering docs."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L3d","3",{}]]
-3c:null
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/8101-1d6cbe322806fa98.js"
+f:"static/chunks/app/(docs)/docs/page-60a7f38420eb8ec6.js"
+10:I[60989,["2658","$2","989","$3","8101","$e","1785","$f"],""]
+12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
+14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+15:I[78000,["7315","$4","494","$14"],"PageTransition"]
+28:"ViewportBoundary"
+29:I[12233,[],"$28"]
+2b:"MetadataBoundary"
+2c:I[12233,[],"$2b"]
+2d:"$Sreact.suspense"
+2f:I[79608,[],"default",1]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+17:X
+18:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Getting started"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Introduction"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":["The Wayfinder UI collection includes ",84," components,"," ",69," with engineering notes."]}]}]]}],["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"what-this-is","children":"What this is"}],"\n",["$","p","p-0",{"children":"At Wayfinder, our team used the same design tokens across the consumer app, the professional workspace and the marketing site. I built this interactive reference to show how those shared components behave."}],"\n",["$","p","p-1",{"children":"I isolated the UI from the services it depends on. Local stand-ins handle sign-in, routing and network metadata. All balances and activity are examples. No wallet connection or account is required."}],"\n",["$","h2","h2-1",{"id":"my-role","children":"My role"}],"\n",["$","p","p-2",{"children":"On the product team, I led a migration that moved business logic out of page components and into feature modules. For example, an asset page and an order form used separate copies of the same balance request. I moved the request and cache key into one TanStack Query definition. The two screens could then share a cache entry without keeping two implementations in sync."}],"\n",["$","p","p-3",{"children":["This playground focuses on the reusable UI layer. The chart on the ",["$","$L10","a-0",{"href":"/library/","children":"homepage"}]," shows that separation on a smaller scale. The panel owns the date range and derives both the total and the bars from the same rows. The individual components only need their values and callbacks."]}],"\n",["$","h2","h2-2",{"id":"inside-the-playground","children":"Inside the playground"}],"\n","$L19","\n","$L1a","\n","$L1b","\n","$L1c","\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25"]}]]}],"$L26"]}],null,"$L27"]}],"p":false,"v":null}}]]
+16:[["children",{"s":"docs","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
+11:[["children",{"s":"(docs)","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
+0:{"P":null,"c":["","docs",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":"$L2a"}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":"$L2e"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$2f",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
+30:I[79079,["2658","$2","989","$3","8101","$e","1785","$f"],"CodeView"]
+31:I[25028,["2658","$2","989","$3","8101","$e","1785","$f"],"Toc"]
+32:I[12233,[],"OutletBoundary"]
+17:C
+19:["$","p","p-4",{"children":"A build script reads the example files and the Markdown beside the components. It generates a registry that pairs each preview with its own source. When I edit an example, the code tab changes with it."}]
+1a:["$","p","p-5",{"children":["Try ",["$","$L10","a-0",{"href":"/components/mount-on-first-open","children":"MountOnFirstOpen"}]," to see how a draft survives closing a panel, or ",["$","$L10","a-1",{"href":"/components/animated-number","children":"AnimatedNumber"}]," to see how digits move independently."]}]
+1b:["$","h2","h2-3",{"id":"stack","children":"Stack"}]
+1c:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"React 19"}]," with the React Compiler for automatic memoization"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Tailwind CSS v4"}],", with every token declared in CSS and mapped through ",["$","code","code-0",{"children":"@theme inline"}]]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Base UI"}]," and ",["$","strong","strong-1",{"children":"Radix"}]," for accessible headless behaviour (dialogs, menus, tooltips)"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"class-variance-authority"}]," for typed variants, merged through a project-aware ",["$","code","code-0",{"children":"tailwind-merge"}]]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Framer Motion"}]," for the few choreographed entrances, gated on ",["$","code","code-0",{"children":"prefers-reduced-motion"}]]}],"\n"]}]
+1d:["$","h2","h2-4",{"id":"component-structure","children":"Component structure"}]
+1e:["$","p","p-6",{"children":"The component folders contain the source and exports. Many also include a Markdown guide. The doc is the single source of truth for when to use it, its props, and the implementation details a future maintainer needs. The component pages on this site render those docs directly."}]
+1f:["$","$L30","pre-0,code-0",{"code":"components/ui/\n  Button/\n    Button.tsx     ← the component\n    Button.md      ← its doc, rendered on this site\n    index.ts       ← re-export\n  _lib/            ← helpers shared by several components\n  index.ts         ← the one barrel: @/components/ui","lang":"tsx","className":"my-4"}]
+20:["$","h2","h2-5",{"id":"usage","children":"Usage"}]
+21:["$","$L30","pre-1,code-0",{"code":"import { SimpleButton, SimpleCard, StatRow } from \"@/components/ui\";\n\nexport function BalanceCard() {\n  return (\n    <SimpleCard>\n      <StatRow stats={[{ label: \"Balance\", value: \"$12,480.22\" }]} />\n      <SimpleButton>Deposit</SimpleButton>\n    </SimpleCard>\n  );\n}","lang":"tsx","className":"my-4"}]
+22:["$","h2","h2-6",{"id":"two-tiers","children":"Two tiers"}]
+23:["$","p","p-7",{"children":"The library grew alongside the product, so it has two tiers that share tokens:"}]
+24:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Base primitives"}]," (",["$","code","code-0",{"children":"Button"}],", ",["$","code","code-1",{"children":"Card"}],", ",["$","code","code-2",{"children":"Tabs"}],", ",["$","code","code-3",{"children":"Tooltip"}],", …) are the marketing and shared-surface layer."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Simple components"}]," (",["$","code","code-0",{"children":"SimpleButton"}],", ",["$","code","code-1",{"children":"SimpleCard"}],", ",["$","code","code-2",{"children":"SimpleBottomSheet"}],", …) are the consumer-app layer, tuned for touch, density and the app's motion physics. Most are thin presets over a base primitive."]}],"\n"]}]
+25:["$","p","p-8",{"children":["Component docs refer to the product's surfaces by route: ",["$","strong","strong-0",{"children":["$","code","code-0",{"children":"/simple"}]}]," is the consumer app, ",["$","strong","strong-1",{"children":["$","code","code-0",{"children":"/pro"}]}]," is the trading workspace, and the marketing site lives outside both."]}]
+26:["$","$L31",null,{"items":[{"id":"what-this-is","text":"What this is"},{"id":"my-role","text":"My role"},{"id":"inside-the-playground","text":"Inside the playground"},{"id":"stack","text":"Stack"},{"id":"component-structure","text":"Component structure"},{"id":"usage","text":"Usage"},{"id":"two-tiers","text":"Two tiers"}]}]
+27:["$","$L32",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+2a:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+34:I[73244,[],"IconMark"]
+2e:[["$","title","0",{"children":"Introduction · Component Library"}],["$","meta","1",{"name":"description","content":"A production design system for a numbers-first onchain finance app: live examples, source and engineering docs."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L34","3",{}]]
+33:null

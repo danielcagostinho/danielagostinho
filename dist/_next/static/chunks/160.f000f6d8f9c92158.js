@@ -1,0 +1,6 @@
+"use strict";(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[160],{40160:(e,a,r)=>{r.r(a),r.d(a,{default:()=>u,description:()=>o,order:()=>l,title:()=>s});var n=r(49470),i=r(37406),t=r(76565);let s="Wrapping and max height",o="maxHeight sm caps the block and makes it a scrollable, labelled region; wrapWord breaks on words.",l=3,c=`Checked funding across venues: ETH-PERP pays 0.011% hourly on Hyperliquid versus 0.006% on the next venue.
+Spot ETH on Arbitrum is available at 3,253.51 USDC with 0.04 USD in fees.
+Plan: buy 0.42 ETH spot, short 0.42 ETH-PERP at 5x, keep 30% of collateral idle as a liquidation buffer.
+Expected carry at current funding: about 9.6% annualised before fees.
+Re-check funding every 4 hours; unwind if it flips negative for two consecutive checks.
+Rebalance if the perp margin ratio drops below 40%.`;function u(){let e,a=(0,i.c)(1);return a[0]===Symbol.for("react.memo_cache_sentinel")?(e=(0,n.jsx)("div",{className:"mx-auto w-full max-w-sm",children:(0,n.jsx)(t.z7,{wrap:"wrapWord",maxHeight:"sm",regionLabel:"Agent reasoning",children:c})}),a[0]=e):e=a[0],e}}}]);

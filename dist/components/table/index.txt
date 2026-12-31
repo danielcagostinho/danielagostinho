@@ -1,54 +1,44 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
-20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-21:I[514,["7378","$10","494","$20"],"PageTransition"]
-27:I[40445,[],"OutletBoundary"]
-28:"$Sreact.suspense"
-2a:"ViewportBoundary"
-2b:I[40445,[],"$2a"]
-2d:"MetadataBoundary"
-2e:I[40445,[],"$2d"]
-30:I[79628,[],"default",1]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-23:X
-25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
-24:[["children",{"s":{"n":"slug","t":"d","k":"table","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
-22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
-1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
-0:{"P":null,"c":["","components","table",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
-31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-23:C
-32:Tae1,import { useState } from "react";
-import { SegmentedControl, SimpleTokenIcon } from "@/components/ui";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
+14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+15:I[78000,["7315","$4","494","$14"],"PageTransition"]
+1b:I[12233,[],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[12233,[],"$1e"]
+21:"MetadataBoundary"
+22:I[12233,[],"$21"]
+24:I[79608,[],"default",1]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+17:X
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
+18:[["children",{"s":{"n":"slug","t":"d","k":"table","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
+16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
+11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
+0:{"P":null,"c":["","components","table",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
+25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+17:C
+26:Tb2c,import { useState } from "react";
 import {
+  SegmentedControl,
+  SimpleTokenIcon,
   Table,
   TableBody,
   TableCell,
@@ -57,7 +47,7 @@ import {
   TableHeader,
   TableRow,
   type TableDensity,
-} from "@/components/ui/Table";
+} from "@/components/ui";
 import { IconSize } from "@/types/sizes";
 import { HOLDINGS, signedPct, toneClass, usd } from "./data";
 
@@ -98,13 +88,17 @@ export default function TableHoldings() {
                   <div className="flex flex-col">
                     <span className="font-medium">{h.token.symbol}</span>
                     {density === "default" && (
-                      <span className="label-xs text-muted-foreground">{h.name}</span>
+                      <span className="label-xs text-muted-foreground">
+                        {h.name}
+                      </span>
                     )}
                   </div>
                 </div>
               </TableCell>
               <TableCell numeric className="text-muted-foreground">
-                {h.balance.toLocaleString("en-US", { maximumFractionDigits: 4 })}
+                {h.balance.toLocaleString("en-US", {
+                  maximumFractionDigits: 4,
+                })}
               </TableCell>
               <TableCell numeric>{usd(h.price)}</TableCell>
               <TableCell numeric className="font-medium">
@@ -120,17 +114,19 @@ export default function TableHoldings() {
           <TableRow>
             <TableCell colSpan={3}>Total</TableCell>
             <TableCell numeric>{usd(total)}</TableCell>
-            <TableCell numeric className="text-(--tone-up)">+1.12%</TableCell>
+            <TableCell numeric className="text-(--tone-up)">
+              +1.12%
+            </TableCell>
           </TableRow>
         </TableFooter>
       </Table>
     </div>
   );
-}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Table"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Composable semantic table parts (<table>, <thead>, <tr>, <th>, <td>) styled for dense, numbers-first data: right-aligned tabular numerals, hover rows, optional sticky header and sideways scroll on narrow widths."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Holdings",{"demo":{"id":"Holdings","key":"Table/Holdings","title":"Token holdings","description":"Numeric columns right-align with tabular-nums; gains and losses use the tone tokens. Narrow the window and the table scrolls sideways.","code":"$32"}}],"$L33","$L34","$L35"]]}],"$L36","$L37"]}],"$L38"]}]
-3c:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-50:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-51:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-39:T975,import { useMemo, useState } from "react";
+}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Table"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Build a semantic table with shared row and cell styles."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Holdings",{"demo":{"id":"Holdings","key":"Table/Holdings","title":"Token holdings","description":"Numeric columns right-align with tabular-nums; gains and losses use the tone tokens. Narrow the window and the table scrolls sideways.","code":"$26"}}],"$L27","$L28","$L29"]]}],"$L2a","$L2b"]}],"$L2c"]}]
+30:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+44:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+45:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+2d:Ta0f,import { useMemo, useState } from "react";
 import {
   Table,
   TableBody,
@@ -140,19 +136,22 @@ import {
   TableHeader,
   TableRow,
   type TableSort,
-} from "@/components/ui/Table";
+} from "@/components/ui";
 import { compactUsd, signedPct, toneClass, VAULTS, type Vault } from "./data";
 
 type SortKey = "name" | "apy" | "tvl" | "change30d";
 
 export default function TableSortable() {
   const [sortKey, setSortKey] = useState<SortKey>("apy");
-  const [direction, setDirection] = useState<Exclude<TableSort, "none">>("descending");
+  const [direction, setDirection] =
+    useState<Exclude<TableSort, "none">>("descending");
 
   const rows = useMemo(() => {
     const sign = direction === "ascending" ? 1 : -1;
     return [...VAULTS].sort((a: Vault, b: Vault) =>
-      sortKey === "name" ? sign * a.name.localeCompare(b.name) : sign * (a[sortKey] - b[sortKey]),
+      sortKey === "name"
+        ? sign * a.name.localeCompare(b.name)
+        : sign * (a[sortKey] - b[sortKey]),
     );
   }, [sortKey, direction]);
 
@@ -174,9 +173,15 @@ export default function TableSortable() {
         <TableHeader>
           <TableRow>
             <TableHead {...sortProps("name")}>Vault</TableHead>
-            <TableHead numeric {...sortProps("apy")}>APY</TableHead>
-            <TableHead numeric {...sortProps("tvl")}>TVL</TableHead>
-            <TableHead numeric {...sortProps("change30d")}>30d</TableHead>
+            <TableHead numeric {...sortProps("apy")}>
+              APY
+            </TableHead>
+            <TableHead numeric {...sortProps("tvl")}>
+              TVL
+            </TableHead>
+            <TableHead numeric {...sortProps("change30d")}>
+              30d
+            </TableHead>
           </TableRow>
         </TableHeader>
         <TableBody>
@@ -184,7 +189,9 @@ export default function TableSortable() {
             <TableRow key={v.id}>
               <TableCell>
                 <span className="font-medium">{v.name}</span>
-                <span className="label-xs ml-2 text-muted-foreground">{v.asset}</span>
+                <span className="label-xs ml-2 text-muted-foreground">
+                  {v.asset}
+                </span>
               </TableCell>
               <TableCell numeric className="font-medium text-primary">
                 {v.apy.toFixed(2)}%
@@ -196,33 +203,66 @@ export default function TableSortable() {
             </TableRow>
           ))}
         </TableBody>
-        <TableCaption>APY is the trailing 7-day annualized net yield.</TableCaption>
+        <TableCaption>
+          APY is the trailing 7-day annualized net yield.
+        </TableCaption>
       </Table>
     </div>
   );
-}33:["$","$L31","Sortable",{"demo":{"id":"Sortable","key":"Table/Sortable","title":"Sortable columns","description":"Pass sort + onSort to a TableHead: it renders a button and sets aria-sort. The header sticks inside a max-height container.","code":"$39"}}]
-3a:Tf9f,import { useState } from "react";
-import { Button, Checkbox, SimpleTokenIcon } from "@/components/ui";
+}27:["$","$L25","Sortable",{"demo":{"id":"Sortable","key":"Table/Sortable","title":"Sortable columns","description":"Pass sort + onSort to a TableHead: it renders a button and sets aria-sort. The header sticks inside a max-height container.","code":"$2d"}}]
+2e:T11cd,import { useState } from "react";
 import {
+  Button,
+  Checkbox,
+  SimpleTokenIcon,
   Table,
   TableBody,
   TableCell,
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/ui/Table";
-import { TOKENS, WALLETS } from "@/site/fixtures";
+} from "@/components/ui";
+import { TOKENS, WALLETS } from "../../fixtures";
 import { IconSize } from "@/types/sizes";
 import { usd } from "./data";
 
 const POSITIONS = [
-  { id: "p1", vault: "ETH basis trade", token: TOKENS.eth, wallet: WALLETS[0], value: 6_240.18, rewards: 41.07 },
-  { id: "p2", vault: "USDC lending loop", token: TOKENS.usdc, wallet: WALLETS[0], value: 12_500, rewards: 88.52 },
-  { id: "p3", vault: "SOL liquid staking", token: TOKENS.sol, wallet: WALLETS[1], value: 3_918.4, rewards: 12.9 },
-  { id: "p4", vault: "HYPE funding harvest", token: TOKENS.hype, wallet: WALLETS[2], value: 1_402.75, rewards: 26.31 },
+  {
+    id: "p1",
+    vault: "ETH basis trade",
+    token: TOKENS.eth,
+    wallet: WALLETS[0],
+    value: 6_240.18,
+    rewards: 41.07,
+  },
+  {
+    id: "p2",
+    vault: "USDC lending loop",
+    token: TOKENS.usdc,
+    wallet: WALLETS[0],
+    value: 12_500,
+    rewards: 88.52,
+  },
+  {
+    id: "p3",
+    vault: "SOL liquid staking",
+    token: TOKENS.sol,
+    wallet: WALLETS[1],
+    value: 3_918.4,
+    rewards: 12.9,
+  },
+  {
+    id: "p4",
+    vault: "HYPE funding harvest",
+    token: TOKENS.hype,
+    wallet: WALLETS[2],
+    value: 1_402.75,
+    rewards: 26.31,
+  },
 ];
 
-const short = (address: string) => `${address.slice(0, 6)}…${address.slice(-4)}`;
+const short = (address: string) =>
+  `${address.slice(0, 6)}…${address.slice(-4)}`;
 
 export default function TableSelectable() {
   const [selected, setSelected] = useState<Set<string>>(() => new Set(["p2"]));
@@ -237,7 +277,9 @@ export default function TableSelectable() {
     });
 
   const allSelected = selected.size === POSITIONS.length;
-  const claimable = POSITIONS.filter((p) => selected.has(p.id) && !claimed.has(p.id));
+  const claimable = POSITIONS.filter(
+    (p) => selected.has(p.id) && !claimed.has(p.id),
+  );
   const claimTotal = claimable.reduce((sum, p) => sum + p.rewards, 0);
 
   return (
@@ -250,7 +292,13 @@ export default function TableSelectable() {
                 aria-label="Select all positions"
                 checked={allSelected}
                 indeterminate={selected.size > 0 && !allSelected}
-                onCheckedChange={() => setSelected(allSelected ? new Set() : new Set(POSITIONS.map((p) => p.id)))}
+                onCheckedChange={() =>
+                  setSelected(
+                    allSelected
+                      ? new Set()
+                      : new Set(POSITIONS.map((p) => p.id)),
+                  )
+                }
               />
             </TableHead>
             <TableHead>Vault</TableHead>
@@ -261,7 +309,12 @@ export default function TableSelectable() {
         </TableHeader>
         <TableBody>
           {POSITIONS.map((p) => (
-            <TableRow key={p.id} interactive selected={selected.has(p.id)} onClick={() => toggle(p.id)}>
+            <TableRow
+              key={p.id}
+              interactive
+              selected={selected.has(p.id)}
+              onClick={() => toggle(p.id)}
+            >
               <TableCell>
                 <span onClick={(e) => e.stopPropagation()} className="flex">
                   <Checkbox
@@ -273,13 +326,26 @@ export default function TableSelectable() {
               </TableCell>
               <TableCell>
                 <div className="flex items-center gap-2.5">
-                  <SimpleTokenIcon token={p.token} size={IconSize.Small} showTooltip={false} />
+                  <SimpleTokenIcon
+                    token={p.token}
+                    size={IconSize.Small}
+                    showTooltip={false}
+                  />
                   <span className="font-medium">{p.vault}</span>
                 </div>
               </TableCell>
-              <TableCell className="font-mono text-muted-foreground">{short(p.wallet)}</TableCell>
+              <TableCell className="font-mono text-muted-foreground">
+                {short(p.wallet)}
+              </TableCell>
               <TableCell numeric>{usd(p.value)}</TableCell>
-              <TableCell numeric className={claimed.has(p.id) ? "text-muted-foreground" : "text-(--tone-up)"}>
+              <TableCell
+                numeric
+                className={
+                  claimed.has(p.id)
+                    ? "text-muted-foreground"
+                    : "text-(--tone-up)"
+                }
+              >
                 {claimed.has(p.id) ? "Claimed" : `+${usd(p.rewards)}`}
               </TableCell>
             </TableRow>
@@ -293,17 +359,23 @@ export default function TableSelectable() {
         <Button
           size="sm"
           disabled={claimable.length === 0}
-          onClick={() => setClaimed((prev) => new Set([...prev, ...claimable.map((p) => p.id)]))}
+          onClick={() =>
+            setClaimed(
+              (prev) => new Set([...prev, ...claimable.map((p) => p.id)]),
+            )
+          }
         >
           Claim rewards
         </Button>
       </div>
     </div>
   );
-}34:["$","$L31","Selectable",{"demo":{"id":"Selectable","key":"Table/Selectable","title":"Selectable rows","description":"A checkbox per row carries the semantics; clicking anywhere on the row toggles it too.","code":"$3a"}}]
-3b:Tbcb,import { useState } from "react";
-import { PulseSkeleton, SegmentedControl, SimpleTokenIcon } from "@/components/ui";
+}28:["$","$L25","Selectable",{"demo":{"id":"Selectable","key":"Table/Selectable","title":"Selectable rows","description":"A checkbox per row carries the semantics; clicking anywhere on the row toggles it too.","code":"$2e"}}]
+2f:Tbf0,import { useState } from "react";
 import {
+  PulseSkeleton,
+  SegmentedControl,
+  SimpleTokenIcon,
   Table,
   TableBody,
   TableCell,
@@ -311,7 +383,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/ui/Table";
+} from "@/components/ui";
 import { IconSize } from "@/types/sizes";
 import { HOLDINGS, usd } from "./data";
 
@@ -364,7 +436,9 @@ export default function TableStates() {
           {view === "empty" && (
             <TableEmpty colSpan={3}>
               <p className="font-medium text-foreground">No holdings yet</p>
-              <p className="mt-1">Deposit to a vault and your positions show up here.</p>
+              <p className="mt-1">
+                Deposit to a vault and your positions show up here.
+              </p>
             </TableEmpty>
           )}
           {view === "loaded" &&
@@ -377,7 +451,9 @@ export default function TableStates() {
                   </div>
                 </TableCell>
                 <TableCell numeric className="text-muted-foreground">
-                  {h.balance.toLocaleString("en-US", { maximumFractionDigits: 4 })}
+                  {h.balance.toLocaleString("en-US", {
+                    maximumFractionDigits: 4,
+                  })}
                 </TableCell>
                 <TableCell numeric className="font-medium">
                   {usd(h.balance * h.price)}
@@ -388,30 +464,30 @@ export default function TableStates() {
       </Table>
     </div>
   );
-}35:["$","$L31","States",{"demo":{"id":"States","key":"Table/States","title":"Loading and empty","description":"Skeleton rows keep the column layout while data loads; TableEmpty spans every column.","code":"$3b"}}]
-36:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — tabular data people compare across rows: holdings, vaults,\npositions, transactions, leaderboards. Anything with three or more columns\nwhere alignment matters.\n",["$","strong","strong-1",{"children":"When not to"}]," — a single label/value list (use ",["$","code","code-0",{"children":"KeyValueRow"}],"); a card grid\nor a list whose rows wrap onto several lines on mobile (render a list)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3c","pre-0,code-0",{"code":"import {\n  Table,\n  TableBody,\n  TableCell,\n  TableFooter,\n  TableHead,\n  TableHeader,\n  TableRow,\n} from \"@/components/ui/Table\";\n\n<Table>\n  <TableHeader>\n    <TableRow>\n      <TableHead>Asset</TableHead>\n      <TableHead numeric>Value</TableHead>\n      <TableHead numeric sort={sort} onSort={toggleSort}>24h</TableHead>\n    </TableRow>\n  </TableHeader>\n  <TableBody>\n    {rows.map((row) => (\n      <TableRow key={row.id}>\n        <TableCell>{row.symbol}</TableCell>\n        <TableCell numeric>{row.value}</TableCell>\n        <TableCell numeric className=\"text-(--tone-up)\">{row.change}</TableCell>\n      </TableRow>\n    ))}\n  </TableBody>\n  <TableFooter>\n    <TableRow>\n      <TableCell>Total</TableCell>\n      <TableCell numeric colSpan={2}>{total}</TableCell>\n    </TableRow>\n  </TableFooter>\n</Table>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":"Every part also accepts the native props of the element it renders."}],"\n",["$","h3","h3-0",{"id":"table-table-inside-a-scroll-container-div","children":["Table (",["$","code","code-0",{"children":"<table>"}]," inside a scroll container ",["$","code","code-1",{"children":"<div>"}],")"]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"framed\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Framed"}]," = ",["$","code","code-1",{"children":"rounded-2xl bg-card/60"}]," with an inset ",["$","code","code-2",{"children":"ring-border"}],". ",["$","code","code-3",{"children":"Plain"}]," = no chrome, for tables already inside a ",["$","code","code-4",{"children":"Card"}],"."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"density"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableDensity"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"default\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Default"}]," rows are ",["$","code","code-1",{"children":"h-12"}],", ",["$","code","code-2",{"children":"Compact"}]," rows ",["$","code","code-3",{"children":"h-9"}]," with tighter padding."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"stickyHeader"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"<thead>"}]," sticks to the top of the container with an opaque ",["$","code","code-1",{"children":"bg-card"}],". Needs a height limit on the container (",["$","code","code-2",{"children":"containerClassName=\"max-h-80\""}],")."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"containerClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Classes on the scroll container (height limits, margins)."}]]}],"$L3d"]}]]}],"\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43","\n","$L44","\n","$L45","\n","$L46","\n","$L47","\n","$L48","\n","$L49","\n","$L4a","\n","$L4b","\n","$L4c","\n","$L4d","\n","$L4e","\n","$L4f"]}]}]
-37:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/code-block","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L50",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"CodeBlock"}]]}],["$","$L1c",null,{"href":"/components/accordion","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L50",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Accordion"}]]}]]}]
-38:["$","$L51",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants","text":"Variants"},{"id":"states","text":"States"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-3d:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Classes on the ",["$","code","code-0",{"children":"<table>"}],"."]}]]}]
-3e:["$","h3","h3-1",{"id":"tablehead-th-scopecol","children":["TableHead (",["$","code","code-0",{"children":"<th scope=\"col\">"}],")"]}]
-3f:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"numeric"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":"Right-aligns the header to sit over numeric cells."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableAlign"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"left"}]," (",["$","code","code-1",{"children":"right"}]," if ",["$","code","code-2",{"children":"numeric"}],")"]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Left"}],", ",["$","code","code-1",{"children":"Center"}],", ",["$","code","code-2",{"children":"Right"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"sort"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"ascending\" | \"descending\" | \"none\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"none\""}]}],["$","td","td-3",{"children":["Current sort of this column. Written to ",["$","code","code-0",{"children":"aria-sort"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onSort"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"() => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Makes the header sortable: renders a ",["$","code","code-0",{"children":"<button>"}]," with an arrow icon and sets ",["$","code","code-1",{"children":"aria-sort"}],". You own the sort state and the sorting."]}]]}]]}]]}]
-40:["$","h3","h3-2",{"id":"tablecell-td","children":["TableCell (",["$","code","code-0",{"children":"<td>"}],")"]}]
-41:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"numeric"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":["Right-aligned and ",["$","code","code-0",{"children":"tabular-nums"}],". Use for every number column."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableAlign"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"left"}]," (",["$","code","code-1",{"children":"right"}]," if ",["$","code","code-2",{"children":"numeric"}],")"]}],["$","td","td-3",{}]]}]]}]]}]
-42:["$","h3","h3-3",{"id":"tablerow-tr","children":["TableRow (",["$","code","code-0",{"children":"<tr>"}],")"]}]
-43:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"selected"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"data-selected"}]," + ",["$","code","code-1",{"children":"bg-surface-2"}],". Pair with a checkbox for the semantics."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"interactive"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"cursor-pointer"}]," and a focus-visible inset ring (when you make the row focusable)."]}]]}]]}]]}]
-44:["$","h3","h3-4",{"id":"tableempty","children":"TableEmpty"}]
-45:["$","p","p-2",{"children":["A full-width row for \"no results\". ",["$","code","code-0",{"children":"colSpan"}]," (required) is the column count;\nchildren are the message. Render it inside ",["$","code","code-1",{"children":"TableBody"}],"."]}]
-46:["$","h3","h3-5",{"id":"tableheader-tablebody-tablefooter-tablecaption","children":"TableHeader, TableBody, TableFooter, TableCaption"}]
-47:["$","p","p-3",{"children":["Plain ",["$","code","code-0",{"children":"<thead>"}],", ",["$","code","code-1",{"children":"<tbody>"}],", ",["$","code","code-2",{"children":"<tfoot>"}],", ",["$","code","code-3",{"children":"<caption>"}],". The footer gets\n",["$","code","code-4",{"children":"bg-surface-1"}],", a top border and ",["$","code","code-5",{"children":"font-medium"}],", for totals. The caption sits\nunder the table (",["$","code","code-6",{"children":"caption-bottom"}],") in ",["$","code","code-7",{"children":"label-xs"}]," muted text."]}]
-48:["$","h2","h2-2",{"id":"variants","children":"Variants"}]
-49:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Framed"}]," (default) — standalone table on a page or panel."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Plain"}]," — inside a ",["$","code","code-0",{"children":"Card"}]," or ",["$","code","code-1",{"children":"PanelCard"}]," that already draws the chrome."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Compact density"}]," — data-heavy screens, side panels, tables of more than\n~15 rows."]}],"\n"]}]
-4a:["$","h2","h2-3",{"id":"states","children":"States"}]
-4b:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Hover"}]," — body rows only, ",["$","code","code-0",{"children":"bg-surface-1"}],", 150ms color transition."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Selected"}]," — ",["$","code","code-0",{"children":"selected"}]," on the row, ",["$","code","code-1",{"children":"bg-surface-2"}],"."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Sorted"}]," — the active header turns ",["$","code","code-0",{"children":"text-foreground"}]," with an up/down\narrow; unsorted sortable headers show a faint ↕ on hover or focus."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Loading"}]," — keep the real header and render 3–5 rows of\n",["$","code","code-0",{"children":"PulseSkeleton"}]," in the cells (right-align the numeric ones with\n",["$","code","code-1",{"children":"ml-auto"}],"). Set ",["$","code","code-2",{"children":"aria-busy"}]," on the ",["$","code","code-3",{"children":"Table"}],"."]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Empty"}]," — ",["$","code","code-0",{"children":"TableEmpty"}]," with a one-line title and a one-line hint."]}],"\n"]}]
-4c:["$","h2","h2-4",{"id":"implementation-notes","children":"Implementation notes"}]
-4d:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":["The ",["$","code","code-0",{"children":"<table>"}]," is wrapped in an ",["$","code","code-1",{"children":"overflow-x-auto"}]," container, so a wide table\nscrolls sideways inside its own box on narrow screens. Cells are\n",["$","code","code-2",{"children":"whitespace-nowrap"}],"; wrap a cell's content yourself if it must wrap."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"border-separate border-spacing-0"}]," with per-cell bottom borders, so the\nsticky header keeps its border while scrolling. The last body row has no\nbottom border."]}],"\n",["$","li","li-2",{"children":["Density and sticky header are read from ",["$","code","code-0",{"children":"data-density"}]," /\n",["$","code","code-1",{"children":"data-sticky-header"}]," on the ",["$","code","code-2",{"children":"<table>"}]," through the ",["$","code","code-3",{"children":"group/table"}]," variant, so\nno React context is needed and the parts stay server-renderable."]}],"\n",["$","li","li-3",{"children":"Sticky positioning works against the scroll container, not the page. Give\nthe container a max height when the table should scroll vertically."}],"\n",["$","li","li-4",{"children":["Selection: put a native checkbox with an ",["$","code","code-0",{"children":"aria-label"}]," in the first cell.\nIf the whole row toggles on click, stop propagation on the checkbox's\n",["$","code","code-1",{"children":"onClick"}]," so a click on it doesn't toggle twice. Don't make the row itself\ntabbable when it already contains a focusable control."]}],"\n",["$","li","li-5",{"children":["Clickable rows that navigate: prefer a link in the primary cell. If the\nrow is the only target, add ",["$","code","code-0",{"children":"interactive"}],", ",["$","code","code-1",{"children":"tabIndex={0}"}]," and handle\n",["$","code","code-2",{"children":"Enter"}],"/",["$","code","code-3",{"children":"Space"}]," in ",["$","code","code-4",{"children":"onKeyDown"}],"."]}],"\n",["$","li","li-6",{"children":["Tone colors: ",["$","code","code-0",{"children":"text-(--tone-up)"}]," for gains, ",["$","code","code-1",{"children":"text-(--tone-down)"}]," for losses,\n",["$","code","code-2",{"children":"text-muted-foreground"}]," for zero."]}],"\n"]}]
-4e:["$","h2","h2-5",{"id":"related","children":"Related"}]
-4f:["$","p","p-4",{"children":[["$","$L1c","a-0",{"href":"/components/key-value-row","children":"KeyValueRow"}]," · ",["$","$L1c","a-1",{"href":"/components/card","children":"Card"}]," · ",["$","$L1c","a-2",{"href":"/components/pulse-skeleton","children":"PulseSkeleton"}]," · ",["$","$L1c","a-3",{"href":"/components/skeleton","children":"Skeleton"}]," · ",["$","$L1c","a-4",{"href":"/components/segmented-control","children":"SegmentedControl"}]," · ",["$","$L1c","a-5",{"href":"/components/simple-token-icon","children":"SimpleTokenIcon"}]]}]
-2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-52:I[4232,[],"IconMark"]
-29:null
-2f:[["$","title","0",{"children":"Table · Component Library"}],["$","meta","1",{"name":"description","content":"Composable semantic table parts (<table>, <thead>, <tr>, <th>, <td>) styled for dense, numbers-first data: right-aligned tabular numerals, hover rows, optional sticky header and sideways scroll on narrow widths."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L52","3",{}]]
+}29:["$","$L25","States",{"demo":{"id":"States","key":"Table/States","title":"Loading and empty","description":"Skeleton rows keep the column layout while data loads; TableEmpty spans every column.","code":"$2f"}}]
+2a:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — tabular data people compare across rows: holdings, vaults,\npositions, transactions, leaderboards. Anything with three or more columns\nwhere alignment matters.\n",["$","strong","strong-1",{"children":"When not to"}]," — a single label/value list (use ",["$","code","code-0",{"children":"KeyValueRow"}],"); a card grid\nor a list whose rows wrap onto several lines on mobile (render a list)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L30","pre-0,code-0",{"code":"import {\n  Table,\n  TableBody,\n  TableCell,\n  TableFooter,\n  TableHead,\n  TableHeader,\n  TableRow,\n} from \"@/components/ui/Table\";\n\n<Table>\n  <TableHeader>\n    <TableRow>\n      <TableHead>Asset</TableHead>\n      <TableHead numeric>Value</TableHead>\n      <TableHead numeric sort={sort} onSort={toggleSort}>24h</TableHead>\n    </TableRow>\n  </TableHeader>\n  <TableBody>\n    {rows.map((row) => (\n      <TableRow key={row.id}>\n        <TableCell>{row.symbol}</TableCell>\n        <TableCell numeric>{row.value}</TableCell>\n        <TableCell numeric className=\"text-(--tone-up)\">{row.change}</TableCell>\n      </TableRow>\n    ))}\n  </TableBody>\n  <TableFooter>\n    <TableRow>\n      <TableCell>Total</TableCell>\n      <TableCell numeric colSpan={2}>{total}</TableCell>\n    </TableRow>\n  </TableFooter>\n</Table>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":"Every part also accepts the native props of the element it renders."}],"\n",["$","h3","h3-0",{"id":"table-table-inside-a-scroll-container-div","children":["Table (",["$","code","code-0",{"children":"<table>"}]," inside a scroll container ",["$","code","code-1",{"children":"<div>"}],")"]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableVariant"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"framed\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Framed"}]," = ",["$","code","code-1",{"children":"rounded-2xl bg-card/60"}]," with an inset ",["$","code","code-2",{"children":"ring-border"}],". ",["$","code","code-3",{"children":"Plain"}]," = no chrome, for tables already inside a ",["$","code","code-4",{"children":"Card"}],"."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"density"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableDensity"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"default\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Default"}]," rows are ",["$","code","code-1",{"children":"h-12"}],", ",["$","code","code-2",{"children":"Compact"}]," rows ",["$","code","code-3",{"children":"h-9"}]," with tighter padding."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"stickyHeader"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"<thead>"}]," sticks to the top of the container with an opaque ",["$","code","code-1",{"children":"bg-card"}],". Needs a height limit on the container (",["$","code","code-2",{"children":"containerClassName=\"max-h-80\""}],")."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"containerClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Classes on the scroll container (height limits, margins)."}]]}],"$L31"]}]]}],"\n","$L32","\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e","\n","$L3f","\n","$L40","\n","$L41","\n","$L42","\n","$L43"]}]}]
+2b:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/code-block","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L44",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"CodeBlock"}]]}],["$","$L10",null,{"href":"/components/accordion","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L44",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Accordion"}]]}]]}]
+2c:["$","$L45",null,{"items":[{"id":"demo-Holdings","text":"Token holdings"},{"id":"demo-Sortable","text":"Sortable columns"},{"id":"demo-Selectable","text":"Selectable rows"},{"id":"demo-States","text":"Loading and empty"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants","text":"Variants"},{"id":"states","text":"States"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+31:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Classes on the ",["$","code","code-0",{"children":"<table>"}],"."]}]]}]
+32:["$","h3","h3-1",{"id":"tablehead-th-scopecol","children":["TableHead (",["$","code","code-0",{"children":"<th scope=\"col\">"}],")"]}]
+33:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"numeric"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":"Right-aligns the header to sit over numeric cells."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableAlign"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"left"}]," (",["$","code","code-1",{"children":"right"}]," if ",["$","code","code-2",{"children":"numeric"}],")"]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"Left"}],", ",["$","code","code-1",{"children":"Center"}],", ",["$","code","code-2",{"children":"Right"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"sort"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"ascending\" | \"descending\" | \"none\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"none\""}]}],["$","td","td-3",{"children":["Current sort of this column. Written to ",["$","code","code-0",{"children":"aria-sort"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onSort"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"() => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Makes the header sortable: renders a ",["$","code","code-0",{"children":"<button>"}]," with an arrow icon and sets ",["$","code","code-1",{"children":"aria-sort"}],". You own the sort state and the sorting."]}]]}]]}]]}]
+34:["$","h3","h3-2",{"id":"tablecell-td","children":["TableCell (",["$","code","code-0",{"children":"<td>"}],")"]}]
+35:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"numeric"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":["Right-aligned and ",["$","code","code-0",{"children":"tabular-nums"}],". Use for every number column."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"TableAlign"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"left"}]," (",["$","code","code-1",{"children":"right"}]," if ",["$","code","code-2",{"children":"numeric"}],")"]}],["$","td","td-3",{}]]}]]}]]}]
+36:["$","h3","h3-3",{"id":"tablerow-tr","children":["TableRow (",["$","code","code-0",{"children":"<tr>"}],")"]}]
+37:["$","table","table-3",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"selected"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"data-selected"}]," + ",["$","code","code-1",{"children":"bg-surface-2"}],". Pair with a checkbox for the semantics."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"interactive"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"cursor-pointer"}]," and a focus-visible inset ring (when you make the row focusable)."]}]]}]]}]]}]
+38:["$","h3","h3-4",{"id":"tableempty","children":"TableEmpty"}]
+39:["$","p","p-2",{"children":["A full-width row for \"no results\". ",["$","code","code-0",{"children":"colSpan"}]," (required) is the column count;\nchildren are the message. Render it inside ",["$","code","code-1",{"children":"TableBody"}],"."]}]
+3a:["$","h3","h3-5",{"id":"tableheader-tablebody-tablefooter-tablecaption","children":"TableHeader, TableBody, TableFooter, TableCaption"}]
+3b:["$","p","p-3",{"children":["Plain ",["$","code","code-0",{"children":"<thead>"}],", ",["$","code","code-1",{"children":"<tbody>"}],", ",["$","code","code-2",{"children":"<tfoot>"}],", ",["$","code","code-3",{"children":"<caption>"}],". The footer gets\n",["$","code","code-4",{"children":"bg-surface-1"}],", a top border and ",["$","code","code-5",{"children":"font-medium"}],", for totals. The caption sits\nunder the table (",["$","code","code-6",{"children":"caption-bottom"}],") in ",["$","code","code-7",{"children":"label-xs"}]," muted text."]}]
+3c:["$","h2","h2-2",{"id":"variants","children":"Variants"}]
+3d:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Framed"}]," (default) — standalone table on a page or panel."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Plain"}]," — inside a ",["$","code","code-0",{"children":"Card"}]," or ",["$","code","code-1",{"children":"PanelCard"}]," that already draws the chrome."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Compact density"}]," — data-heavy screens, side panels, tables of more than\n~15 rows."]}],"\n"]}]
+3e:["$","h2","h2-3",{"id":"states","children":"States"}]
+3f:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Hover"}]," — body rows only, ",["$","code","code-0",{"children":"bg-surface-1"}],", 150ms color transition."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Selected"}]," — ",["$","code","code-0",{"children":"selected"}]," on the row, ",["$","code","code-1",{"children":"bg-surface-2"}],"."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Sorted"}]," — the active header turns ",["$","code","code-0",{"children":"text-foreground"}]," with an up/down\narrow; unsorted sortable headers show a faint ↕ on hover or focus."]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"Loading"}]," — keep the real header and render 3–5 rows of\n",["$","code","code-0",{"children":"PulseSkeleton"}]," in the cells (right-align the numeric ones with\n",["$","code","code-1",{"children":"ml-auto"}],"). Set ",["$","code","code-2",{"children":"aria-busy"}]," on the ",["$","code","code-3",{"children":"Table"}],"."]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Empty"}]," — ",["$","code","code-0",{"children":"TableEmpty"}]," with a one-line title and a one-line hint."]}],"\n"]}]
+40:["$","h2","h2-4",{"id":"implementation-notes","children":"Implementation notes"}]
+41:["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":["The ",["$","code","code-0",{"children":"<table>"}]," is wrapped in an ",["$","code","code-1",{"children":"overflow-x-auto"}]," container, so a wide table\nscrolls sideways inside its own box on narrow screens. Cells are\n",["$","code","code-2",{"children":"whitespace-nowrap"}],"; wrap a cell's content yourself if it must wrap."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"border-separate border-spacing-0"}]," with per-cell bottom borders, so the\nsticky header keeps its border while scrolling. The last body row has no\nbottom border."]}],"\n",["$","li","li-2",{"children":["Density and sticky header are read from ",["$","code","code-0",{"children":"data-density"}]," /\n",["$","code","code-1",{"children":"data-sticky-header"}]," on the ",["$","code","code-2",{"children":"<table>"}]," through the ",["$","code","code-3",{"children":"group/table"}]," variant, so\nno React context is needed and the parts stay server-renderable."]}],"\n",["$","li","li-3",{"children":"Sticky positioning works against the scroll container, not the page. Give\nthe container a max height when the table should scroll vertically."}],"\n",["$","li","li-4",{"children":["Selection: put a native checkbox with an ",["$","code","code-0",{"children":"aria-label"}]," in the first cell.\nIf the whole row toggles on click, stop propagation on the checkbox's\n",["$","code","code-1",{"children":"onClick"}]," so a click on it doesn't toggle twice. Don't make the row itself\ntabbable when it already contains a focusable control."]}],"\n",["$","li","li-5",{"children":["Clickable rows that navigate: prefer a link in the primary cell. If the\nrow is the only target, add ",["$","code","code-0",{"children":"interactive"}],", ",["$","code","code-1",{"children":"tabIndex={0}"}]," and handle\n",["$","code","code-2",{"children":"Enter"}],"/",["$","code","code-3",{"children":"Space"}]," in ",["$","code","code-4",{"children":"onKeyDown"}],"."]}],"\n",["$","li","li-6",{"children":["Tone colors: ",["$","code","code-0",{"children":"text-(--tone-up)"}]," for gains, ",["$","code","code-1",{"children":"text-(--tone-down)"}]," for losses,\n",["$","code","code-2",{"children":"text-muted-foreground"}]," for zero."]}],"\n"]}]
+42:["$","h2","h2-5",{"id":"related","children":"Related"}]
+43:["$","p","p-4",{"children":[["$","$L10","a-0",{"href":"/components/key-value-row","children":"KeyValueRow"}]," · ",["$","$L10","a-1",{"href":"/components/card","children":"Card"}]," · ",["$","$L10","a-2",{"href":"/components/pulse-skeleton","children":"PulseSkeleton"}]," · ",["$","$L10","a-3",{"href":"/components/skeleton","children":"Skeleton"}]," · ",["$","$L10","a-4",{"href":"/components/segmented-control","children":"SegmentedControl"}]," · ",["$","$L10","a-5",{"href":"/components/simple-token-icon","children":"SimpleTokenIcon"}]]}]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+46:I[73244,[],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"Table · Component Library"}],["$","meta","1",{"name":"description","content":"Build a semantic table with shared row and cell styles."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L46","3",{}]]

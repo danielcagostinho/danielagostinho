@@ -1,47 +1,35 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
-22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-23:I[514,["7378","$10","494","$22"],"PageTransition"]
-2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-32:"ViewportBoundary"
-33:I[40445,[],"$32"]
-34:"MetadataBoundary"
-35:I[40445,[],"$34"]
-36:"$Sreact.suspense"
-37:I[4232,[],"IconMark"]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-1e:X
-27:X
-27:C
-2c:T612,import { useState } from "react";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
+16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+17:I[78000,["7315","$4","494","$16"],"PageTransition"]
+1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+27:"ViewportBoundary"
+28:I[12233,[],"$27"]
+29:"MetadataBoundary"
+2a:I[12233,[],"$29"]
+2b:"$Sreact.suspense"
+2c:I[73244,[],"IconMark"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+12:X
+1b:X
+1b:C
+20:T6b0,import { useState } from "react";
 import { PanelCard } from "@/components/ui";
 import { cn } from "@/lib/utils";
 
@@ -54,7 +42,11 @@ const SPEEDS = [
 export default function PanelCardInteractive() {
   const [selected, setSelected] = useState("standard");
   return (
-    <div role="radiogroup" aria-label="Transaction speed" className="mx-auto flex w-full max-w-sm flex-col gap-2">
+    <div
+      role="radiogroup"
+      aria-label="Transaction speed"
+      className="mx-auto flex w-full max-w-sm flex-col gap-2"
+    >
       {SPEEDS.map((speed) => {
         const active = selected === speed.id;
         return (
@@ -71,40 +63,49 @@ export default function PanelCardInteractive() {
                 setSelected(speed.id);
               }
             }}
-            className={cn("flex items-center justify-between", active && "bg-surface-2 ring-primary/50")}
+            className={cn(
+              "flex items-center justify-between",
+              active && "bg-surface-2 ring-primary/50",
+            )}
           >
             <div className="flex flex-col">
-              <span className="body font-semibold text-foreground">{speed.label}</span>
-              <span className="text-caption text-muted-foreground">{speed.eta}</span>
+              <span className="body font-semibold text-foreground">
+                {speed.label}
+              </span>
+              <span className="text-caption text-muted-foreground">
+                {speed.eta}
+              </span>
             </div>
-            <span className="body text-foreground tabular-nums">{speed.fee}</span>
+            <span className="body text-foreground tabular-nums">
+              {speed.fee}
+            </span>
           </PanelCard>
         );
       })}
     </div>
   );
-}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"PanelCard"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","Tones",{"demo":{"id":"Tones","key":"PanelCard/Tones","title":"Tones","description":"From a filled, ringed panel down to a bare ghost container.","code":"import { PanelCard } from \"@/components/ui\";\n\nconst TONES = [\"default\", \"inset\", \"outline\", \"ghost\"] as const;\n\nexport default function PanelCardTones() {\n  return (\n    <div className=\"mx-auto grid w-full max-w-lg grid-cols-2 gap-3\">\n      {TONES.map((tone) => (\n        <PanelCard key={tone} tone={tone} className=\"flex flex-col gap-1\">\n          <span className=\"text-caption text-muted-foreground\">{tone}</span>\n          <span className=\"body font-semibold text-foreground tabular-nums\">$4,210.55</span>\n        </PanelCard>\n      ))}\n    </div>\n  );\n}"}}],["$","$L2b","Padding",{"demo":{"id":"Padding","key":"PanelCard/Padding","title":"Padding","description":"`none`, `sm`, `md` (default) and `lg`.","code":"import { PanelCard } from \"@/components/ui\";\n\nconst PADDINGS = [\"none\", \"sm\", \"md\", \"lg\"] as const;\n\nexport default function PanelCardPadding() {\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-3\">\n      {PADDINGS.map((padding) => (\n        <PanelCard key={padding} padding={padding}>\n          <span className=\"body block rounded-md bg-surface-3 px-2 py-1 text-foreground\">{padding}</span>\n        </PanelCard>\n      ))}\n    </div>\n  );\n}"}}],["$","$L2b","Interactive",{"demo":{"id":"Interactive","key":"PanelCard/Interactive","title":"Interactive","description":"Adds the hover fill; you still supply the role, tab stop and keys.","code":"$2c"}}]]]}],"$L2d","$L2e"]}],"$L2f"]}],null,"$L30"]}],"p":"$@31","v":null,"s":"$1e"}}]]
-28:[["children",{"s":{"n":"slug","t":"d","k":"panel-card","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
-25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
-1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L33",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L35",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$36",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PanelCard · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L37","2",{}]]}]}],null]}],null]}],"p":"$@38","v":null,"s":"$1e"}},"u":"$@39","b":"7QVPQQzDscKLzmYUWw5i6"}
-3a:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-3d:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-3e:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-3f:I[40445,[],"OutletBoundary"]
-2d:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared structural surface for dense content clusters, settings sections, and lightweight containers that need a consistent background and padding model."}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"A section needs a shared surface treatment."}],"\n",["$","li","li-1",{"children":"Multiple features are independently building the same rounded panel style."}],"\n",["$","li","li-2",{"children":"You need a lightweight interactive container that still looks like part of the shared app language."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"The wrapper is route-private and only exists for one page composition."}],"\n",["$","li","li-1",{"children":["The component needs domain-specific layout and content semantics that would make ",["$","code","code-0",{"children":"Card"}]," a thin wrapper around custom markup."]}],"\n",["$","li","li-2",{"children":"The interactive surface needs full button or link semantics. In that case, compose with a button or link primitive directly."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"tone"}],": ",["$","code","code-1",{"children":"default"}],", ",["$","code","code-2",{"children":"inset"}],", ",["$","code","code-3",{"children":"outline"}],", ",["$","code","code-4",{"children":"ghost"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"interactive"}],": ",["$","code","code-1",{"children":"true | false"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"padding"}],": ",["$","code","code-1",{"children":"none"}],", ",["$","code","code-2",{"children":"sm"}],", ",["$","code","code-3",{"children":"md"}],", ",["$","code","code-4",{"children":"lg"}]]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"interactive"}]," only changes styling. Add the correct semantics yourself if the card is truly clickable."]}],"\n",["$","li","li-1",{"children":"Do not rely on a card alone to communicate urgency or destructive behavior."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Keep ",["$","code","code-0",{"children":"Card"}]," structural. Domain copy, stats, and alerts should live inside, not in the primitive API."]}],"\n",["$","li","li-1",{"children":"If a new consumer needs a shared card tone, add a variant instead of cloning the surface classes."}],"\n",["$","li","li-2",{"children":"Avoid wrapping a single shared primitive in another shared primitive unless a second real consumer appears."}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L3a","pre-0,code-0",{"code":"<Card>\n  <div className=\"flex flex-col gap-2\">...</div>\n</Card>\n\n<Card tone=\"default\" interactive role=\"button\" tabIndex={0}>\n  ...\n</Card>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n",["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Feature-specific card wrappers promoted after only one use."}],"\n",["$","li","li-1",{"children":"Interactive cards without explicit keyboard semantics."}],"\n",["$","li","li-2",{"children":["Copy-pasted ",["$","code","code-0",{"children":"bg"}]," and ",["$","code","code-1",{"children":"ring"}]," classes that already exist here."]}],"\n"]}],"\n",["$","h2","h2-8",{"id":"references","children":"References"}],"\n",["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":["Story: ",["$","code","code-0",{"children":"apps/web/src/components/ui/PanelCard/PanelCard.stories.tsx"}]]}],"\n","$L3b","\n","$L3c","\n"]}]]}]}]
-2e:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/simple-card","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3d",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleCard"}]]}],["$","$L1c",null,{"href":"/components/stack-card","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3d",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"StackCard"}]]}]]}]
-2f:["$","$L3e",null,{"items":[{"id":"examples","text":"Examples"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"},{"id":"references","text":"References"}]}]
-30:["$","$L3f",null,{"children":["$","$36",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
-1e:300
-3b:["$","li","li-1",{"children":["Source: ",["$","code","code-0",{"children":"apps/web/src/components/ui/PanelCard/PanelCard.tsx"}]]}]
-3c:["$","li","li-2",{"children":["Library index: ",["$","code","code-0",{"children":"apps/web/src/components/UI_COMPONENT_LIBRARY.md"}]]}]
-40:null
-39:true
-1e:C
-29:"$undefined"
-26:"$undefined"
-24:"$undefined"
+}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"PanelCard"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Separate a panel of related information from surrounding content."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Tones",{"demo":{"id":"Tones","key":"PanelCard/Tones","title":"Tones","description":"From a filled, ringed panel down to a bare ghost container.","code":"import { PanelCard } from \"@/components/ui\";\n\nconst TONES = [\"default\", \"inset\", \"outline\", \"ghost\"] as const;\n\nexport default function PanelCardTones() {\n  return (\n    <div className=\"mx-auto grid w-full max-w-lg grid-cols-2 gap-3\">\n      {TONES.map((tone) => (\n        <PanelCard key={tone} tone={tone} className=\"flex flex-col gap-1\">\n          <span className=\"text-caption text-muted-foreground\">{tone}</span>\n          <span className=\"body font-semibold text-foreground tabular-nums\">\n            $4,210.55\n          </span>\n        </PanelCard>\n      ))}\n    </div>\n  );\n}"}}],["$","$L1f","Padding",{"demo":{"id":"Padding","key":"PanelCard/Padding","title":"Padding","description":"`none`, `sm`, `md` (default) and `lg`.","code":"import { PanelCard } from \"@/components/ui\";\n\nconst PADDINGS = [\"none\", \"sm\", \"md\", \"lg\"] as const;\n\nexport default function PanelCardPadding() {\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-3\">\n      {PADDINGS.map((padding) => (\n        <PanelCard key={padding} padding={padding}>\n          <span className=\"body block rounded-md bg-surface-3 px-2 py-1 text-foreground\">\n            {padding}\n          </span>\n        </PanelCard>\n      ))}\n    </div>\n  );\n}"}}],["$","$L1f","Interactive",{"demo":{"id":"Interactive","key":"PanelCard/Interactive","title":"Interactive","description":"Adds the hover fill; you still supply the role, tab stop and keys.","code":"$20"}}]]]}],"$L21","$L22"]}],"$L23"]}],["$L24"],"$L25"]}],"p":"$@26","v":null,"s":"$12"}}]]
+1c:[["children",{"s":{"n":"slug","t":"d","k":"panel-card","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
+19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
+13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PanelCard · Component Library"}],["$","meta","1",{"name":"description","content":"Separate a panel of related information from surrounding content."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2c","3",{}]]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$12"}},"u":"$@2e","b":"DyzcWXkAy2FWEMcqkWrLu"}
+2f:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+30:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+31:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+32:I[12233,[],"OutletBoundary"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+21:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared structural surface for dense content clusters, settings sections, and lightweight containers that need a consistent background and padding model."}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"A section needs a shared surface treatment."}],"\n",["$","li","li-1",{"children":"Multiple features are independently building the same rounded panel style."}],"\n",["$","li","li-2",{"children":"You need a lightweight interactive container that still looks like part of the shared app language."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"The wrapper is route-private and only exists for one page composition."}],"\n",["$","li","li-1",{"children":["The component needs domain-specific layout and content semantics that would make ",["$","code","code-0",{"children":"Card"}]," a thin wrapper around custom markup."]}],"\n",["$","li","li-2",{"children":"The interactive surface needs full button or link semantics. In that case, compose with a button or link primitive directly."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"tone"}],": ",["$","code","code-1",{"children":"default"}],", ",["$","code","code-2",{"children":"inset"}],", ",["$","code","code-3",{"children":"outline"}],", ",["$","code","code-4",{"children":"ghost"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"interactive"}],": ",["$","code","code-1",{"children":"true | false"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"padding"}],": ",["$","code","code-1",{"children":"none"}],", ",["$","code","code-2",{"children":"sm"}],", ",["$","code","code-3",{"children":"md"}],", ",["$","code","code-4",{"children":"lg"}]]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"interactive"}]," only changes styling. Add the correct semantics yourself if the card is truly clickable."]}],"\n",["$","li","li-1",{"children":"Do not rely on a card alone to communicate urgency or destructive behavior."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Keep ",["$","code","code-0",{"children":"Card"}]," structural. Domain copy, stats, and alerts should live inside, not in the primitive API."]}],"\n",["$","li","li-1",{"children":"If a new consumer needs a shared card tone, add a variant instead of cloning the surface classes."}],"\n",["$","li","li-2",{"children":"Avoid wrapping a single shared primitive in another shared primitive unless a second real consumer appears."}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L2f","pre-0,code-0",{"code":"<Card>\n  <div className=\"flex flex-col gap-2\">...</div>\n</Card>\n\n<Card tone=\"default\" interactive role=\"button\" tabIndex={0}>\n  ...\n</Card>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n",["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":"Feature-specific card wrappers promoted after only one use."}],"\n",["$","li","li-1",{"children":"Interactive cards without explicit keyboard semantics."}],"\n",["$","li","li-2",{"children":["Copy-pasted ",["$","code","code-0",{"children":"bg"}]," and ",["$","code","code-1",{"children":"ring"}]," classes that already exist here."]}],"\n"]}]]}]}]
+22:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/simple-card","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L30",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleCard"}]]}],["$","$L10",null,{"href":"/components/stack-card","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L30",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"StackCard"}]]}]]}]
+23:["$","$L31",null,{"items":[{"id":"demo-Tones","text":"Tones"},{"id":"demo-Padding","text":"Padding"},{"id":"demo-Interactive","text":"Interactive"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"}]}]
+24:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+25:["$","$L32",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
+12:300
+33:null
+2e:true
+12:C
 1d:"$undefined"
-38:"$undefined"
-31:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+11:"$undefined"
+2d:"$undefined"
+26:"$undefined"

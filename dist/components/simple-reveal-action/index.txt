@@ -1,52 +1,41 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
-20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-21:I[514,["7378","$10","494","$20"],"PageTransition"]
-27:I[40445,[],"OutletBoundary"]
-28:"$Sreact.suspense"
-2a:"ViewportBoundary"
-2b:I[40445,[],"$2a"]
-2d:"MetadataBoundary"
-2e:I[40445,[],"$2d"]
-30:I[79628,[],"default",1]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-23:X
-25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
-24:[["children",{"s":{"n":"slug","t":"d","k":"simple-reveal-action","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
-22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
-1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
-0:{"P":null,"c":["","components","simple-reveal-action",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
-31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-23:C
-32:T656,import { X } from "lucide-react";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
+14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+15:I[78000,["7315","$4","494","$14"],"PageTransition"]
+1b:I[12233,[],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[12233,[],"$1e"]
+21:"MetadataBoundary"
+22:I[12233,[],"$21"]
+24:I[79608,[],"default",1]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+17:X
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
+18:[["children",{"s":{"n":"slug","t":"d","k":"simple-reveal-action","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
+16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
+11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
+0:{"P":null,"c":["","components","simple-reveal-action",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
+25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+17:C
+26:T6e6,import { X } from "lucide-react";
 import { useState } from "react";
 import { SimpleRevealAction, SimpleTokenIcon } from "@/components/ui";
 import { TOKENS, WATCHLIST } from "./data";
@@ -56,15 +45,26 @@ export default function SimpleRevealActionWatchlist() {
   return (
     <div className="mx-auto flex w-full max-w-sm flex-col rounded-xl bg-card p-2">
       {items.map((item) => (
-        <div key={item.symbol} className="group relative rounded-lg transition-colors duration-150 hover:bg-surface-2">
+        <div
+          key={item.symbol}
+          className="group relative rounded-lg transition-colors duration-150 hover:bg-surface-2"
+        >
           <div className="flex items-center gap-3 px-3 py-2 pr-14">
             <SimpleTokenIcon token={TOKENS[item.token]} showTooltip={false} />
-            <span className="flex-1 text-sm font-medium text-foreground">{item.symbol}</span>
-            <span className="text-sm text-foreground tabular-nums">{item.price}</span>
+            <span className="flex-1 text-sm font-medium text-foreground">
+              {item.symbol}
+            </span>
+            <span className="text-sm text-foreground tabular-nums">
+              {item.price}
+            </span>
           </div>
           <SimpleRevealAction
             label={`Remove ${item.symbol} from watchlist`}
-            onClick={() => setItems((list) => list.filter((entry) => entry.symbol !== item.symbol))}
+            onClick={() =>
+              setItems((list) =>
+                list.filter((entry) => entry.symbol !== item.symbol),
+              )
+            }
             className="bg-tone-down text-(--tone-down-foreground) shadow-md hover:brightness-110 focus-visible:ring-tone-down/60"
           >
             <X strokeWidth={2} className="size-4" aria-hidden />
@@ -82,7 +82,7 @@ export default function SimpleRevealActionWatchlist() {
       ) : null}
     </div>
   );
-}33:T74d,import { Pencil, Star } from "lucide-react";
+}27:T7db,import { Pencil, Star } from "lucide-react";
 import { useState } from "react";
 import { SimpleRevealAction } from "@/components/ui";
 
@@ -93,21 +93,33 @@ export default function SimpleRevealActionTones() {
     <div className="mx-auto flex w-full max-w-sm flex-col rounded-xl bg-card p-2">
       <div className="group relative rounded-lg transition-colors duration-150 hover:bg-surface-2">
         <div className="flex flex-col px-3 py-2 pr-14">
-          <span className="text-sm font-medium text-foreground">Delta-neutral HYPE</span>
-          <span className="text-xs text-muted-foreground">{starred ? "Starred path" : "Not starred"}</span>
+          <span className="text-sm font-medium text-foreground">
+            Delta-neutral HYPE
+          </span>
+          <span className="text-xs text-muted-foreground">
+            {starred ? "Starred path" : "Not starred"}
+          </span>
         </div>
         <SimpleRevealAction
           label={starred ? "Unstar path" : "Star path"}
           onClick={() => setStarred((value) => !value)}
           className="bg-surface-3 text-(--pro-gold) hover:bg-surface-4 focus-visible:ring-primary/60"
         >
-          <Star strokeWidth={1.75} className={starred ? "size-4 fill-current" : "size-4"} aria-hidden />
+          <Star
+            strokeWidth={1.75}
+            className={starred ? "size-4 fill-current" : "size-4"}
+            aria-hidden
+          />
         </SimpleRevealAction>
       </div>
       <div className="group relative rounded-lg transition-colors duration-150 hover:bg-surface-2">
         <div className="flex flex-col px-3 py-2 pr-14">
-          <span className="text-sm font-medium text-foreground">Stablecoin carry</span>
-          <span className="text-xs text-muted-foreground tabular-nums">Renamed {renames} times</span>
+          <span className="text-sm font-medium text-foreground">
+            Stablecoin carry
+          </span>
+          <span className="text-xs text-muted-foreground tabular-nums">
+            Renamed {renames} times
+          </span>
         </div>
         <SimpleRevealAction
           label="Rename path"
@@ -119,19 +131,19 @@ export default function SimpleRevealActionTones() {
       </div>
     </div>
   );
-}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Actions"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleRevealAction"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"The /simple edge-reveal action — a square icon button pinned to a row's right edge that slides in on row hover or keyboard focus. The chrome and physics live here so every reveal moves identically."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Watchlist",{"demo":{"id":"Watchlist","key":"SimpleRevealAction/Watchlist","title":"Watchlist rows","description":"Hover a row, or tab to it, and the remove action slides in. The host row must be group relative.","code":"$32"}}],["$","$L31","Tones",{"demo":{"id":"Tones","key":"SimpleRevealAction/Tones","title":"Caller-supplied tones","description":"The chrome and motion are fixed; fill, ink and ring come from className.","code":"$33"}}]]]}],"$L34","$L35"]}],"$L36"]}]
-37:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-3d:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-3e:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-34:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a per-row secondary action (delete, edit, copy) that should\nstay hidden until the row is hovered or focused. ",["$","strong","strong-1",{"children":"When not to"}]," — an always-\nvisible action (use ",["$","code","code-0",{"children":"SimpleIconButton"}]," / ",["$","code","code-1",{"children":"SimpleButton"}],"); an action not scoped\nto a row."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L37","pre-0,code-0",{"code":"import { SimpleRevealAction } from \"@/components/ui\";\n\n// The host row MUST be `group relative`.\n<div className=\"group relative …\">\n  <span>{token.name}</span>\n  <SimpleRevealAction\n    label=\"Remove token\"\n    onClick={() => remove(token.id)}\n    className=\"bg-destructive/10 text-destructive ring-1 ring-destructive/30\"\n  >\n    <TrashIcon />\n  </SimpleRevealAction>\n</div>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Fixed prop set (does ",["$","strong","strong-0",{"children":"not"}]," spread native button attributes)."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Required ",["$","code","code-0",{"children":"aria-label"}]," — the button has no visible text."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onClick"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"() => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Click handler."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Tone only: fill, ink, hover treatment, ring color. Merged last via ",["$","code","code-0",{"children":"cn"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"The icon."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-2",{"children":["No built-in variants — tone is entirely caller-supplied via ",["$","code","code-0",{"children":"className"}],". States:\nhidden by default (",["$","code","code-1",{"children":"opacity-0"}],", ",["$","code","code-2",{"children":"translate-x-3"}],"); on ",["$","code","code-3",{"children":"group-hover"}]," ",["$","strong","strong-0",{"children":"or"}],"\n",["$","code","code-4",{"children":"focus-visible"}]," it animates to ",["$","code","code-5",{"children":"translate-x-0 opacity-100"}],". ",["$","code","code-6",{"children":"focus-visible"}]," also\nshows a ",["$","code","code-7",{"children":"ring-2"}],"."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Reveal is driven by the ",["$","strong","strong-0",{"children":"row"}],", not the button: the host must be a ",["$","code","code-0",{"children":"group"}],"\n(for ",["$","code","code-1",{"children":"group-hover:*"}],") and ",["$","code","code-2",{"children":"relative"}]," (the button is ",["$","code","code-3",{"children":"absolute top-1/2 right-3"}],",\ncentered with ",["$","code","code-4",{"children":"-translate-y-1/2"}],"). Forgetting either breaks the choreography."]}],"\n",["$","li","li-1",{"children":["Motion is the reveal tier: ",["$","code","code-0",{"children":"transition-[opacity,translate,background-color,filter]"}],"\nat ",["$","code","code-1",{"children":"200ms ease-out"}],". See ","$L38"," \"Motion\"."]}],"\n","$L39","\n","$L3a","\n"]}],"\n","$L3b","\n","$L3c"]}]}]
-35:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/simple-pill-trigger","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3d",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimplePillTrigger"}]]}],["$","$L1c",null,{"href":"/components/simple-stake-link","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3d",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleStakeLink"}]]}]]}]
-36:["$","$L3e",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-38:["$","code","code-2",{"children":"SIMPLE_FOUNDATION.md"}]
-39:["$","li","li-2",{"children":["Fixed ",["$","code","code-0",{"children":"size-8"}],", ",["$","code","code-1",{"children":"type=\"button\""}],"."]}]
-3a:["$","li","li-3",{"children":["Radius is a deliberate off-canon ",["$","code","code-0",{"children":"rounded-[6px]"}]," (design review), so the file\ndisables the ",["$","code","code-1",{"children":"tailwind-canonical-classes"}]," eslint rule on that line."]}]
-3b:["$","h2","h2-4",{"id":"related","children":"Related"}]
-3c:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/simple-button","children":"SimpleButton"}]," · ",["$","$L1c","a-1",{"href":"/components/simple-icon-button","children":"SimpleIconButton"}]," · ",["$","$L1c","a-2",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
-2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-3f:I[4232,[],"IconMark"]
-29:null
-2f:[["$","title","0",{"children":"SimpleRevealAction · Component Library"}],["$","meta","1",{"name":"description","content":"The /simple edge-reveal action — a square icon button pinned to a row's right edge that slides in on row hover or keyboard focus. The chrome and physics live here so every reveal moves identically."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L3f","3",{}]]
+}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Actions"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleRevealAction"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Reveal a contextual action at the edge of a row."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Watchlist",{"demo":{"id":"Watchlist","key":"SimpleRevealAction/Watchlist","title":"Watchlist rows","description":"Hover a row, or tab to it, and the remove action slides in. The host row must be group relative.","code":"$26"}}],["$","$L25","Tones",{"demo":{"id":"Tones","key":"SimpleRevealAction/Tones","title":"Caller-supplied tones","description":"The chrome and motion are fixed; fill, ink and ring come from className.","code":"$27"}}]]]}],"$L28","$L29"]}],"$L2a"]}]
+2b:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+31:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+32:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+28:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a per-row secondary action (delete, edit, copy) that should\nstay hidden until the row is hovered or focused. ",["$","strong","strong-1",{"children":"When not to"}]," — an always-\nvisible action (use ",["$","code","code-0",{"children":"SimpleIconButton"}]," / ",["$","code","code-1",{"children":"SimpleButton"}],"); an action not scoped\nto a row."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L2b","pre-0,code-0",{"code":"import { SimpleRevealAction } from \"@/components/ui\";\n\n// The host row MUST be `group relative`.\n<div className=\"group relative …\">\n  <span>{token.name}</span>\n  <SimpleRevealAction\n    label=\"Remove token\"\n    onClick={() => remove(token.id)}\n    className=\"bg-destructive/10 text-destructive ring-1 ring-destructive/30\"\n  >\n    <TrashIcon />\n  </SimpleRevealAction>\n</div>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Fixed prop set (does ",["$","strong","strong-0",{"children":"not"}]," spread native button attributes)."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Required ",["$","code","code-0",{"children":"aria-label"}]," — the button has no visible text."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onClick"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"() => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Click handler."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Tone only: fill, ink, hover treatment, ring color. Merged last via ",["$","code","code-0",{"children":"cn"}],"."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"The icon."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-2",{"children":["No built-in variants — tone is entirely caller-supplied via ",["$","code","code-0",{"children":"className"}],". States:\nhidden by default (",["$","code","code-1",{"children":"opacity-0"}],", ",["$","code","code-2",{"children":"translate-x-3"}],"); on ",["$","code","code-3",{"children":"group-hover"}]," ",["$","strong","strong-0",{"children":"or"}],"\n",["$","code","code-4",{"children":"focus-visible"}]," it animates to ",["$","code","code-5",{"children":"translate-x-0 opacity-100"}],". ",["$","code","code-6",{"children":"focus-visible"}]," also\nshows a ",["$","code","code-7",{"children":"ring-2"}],"."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Reveal is driven by the ",["$","strong","strong-0",{"children":"row"}],", not the button: the host must be a ",["$","code","code-0",{"children":"group"}],"\n(for ",["$","code","code-1",{"children":"group-hover:*"}],") and ",["$","code","code-2",{"children":"relative"}]," (the button is ",["$","code","code-3",{"children":"absolute top-1/2 right-3"}],",\ncentered with ",["$","code","code-4",{"children":"-translate-y-1/2"}],"). Forgetting either breaks the choreography."]}],"\n",["$","li","li-1",{"children":["Motion is the reveal tier: ",["$","code","code-0",{"children":"transition-[opacity,translate,background-color,filter]"}],"\nat ",["$","code","code-1",{"children":"200ms ease-out"}],". See ","$L2c"," \"Motion\"."]}],"\n","$L2d","\n","$L2e","\n"]}],"\n","$L2f","\n","$L30"]}]}]
+29:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/simple-pill-trigger","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L31",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimplePillTrigger"}]]}],["$","$L10",null,{"href":"/components/simple-stake-link","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L31",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleStakeLink"}]]}]]}]
+2a:["$","$L32",null,{"items":[{"id":"demo-Watchlist","text":"Watchlist rows"},{"id":"demo-Tones","text":"Caller-supplied tones"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+2c:["$","code","code-2",{"children":"SIMPLE_FOUNDATION.md"}]
+2d:["$","li","li-2",{"children":["Fixed ",["$","code","code-0",{"children":"size-8"}],", ",["$","code","code-1",{"children":"type=\"button\""}],"."]}]
+2e:["$","li","li-3",{"children":["Radius is a deliberate off-canon ",["$","code","code-0",{"children":"rounded-[6px]"}]," (design review), so the file\ndisables the ",["$","code","code-1",{"children":"tailwind-canonical-classes"}]," eslint rule on that line."]}]
+2f:["$","h2","h2-4",{"id":"related","children":"Related"}]
+30:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/simple-button","children":"SimpleButton"}]," · ",["$","$L10","a-1",{"href":"/components/simple-icon-button","children":"SimpleIconButton"}]," · ",["$","$L10","a-2",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+33:I[73244,[],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"SimpleRevealAction · Component Library"}],["$","meta","1",{"name":"description","content":"Reveal a contextual action at the edge of a row."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L33","3",{}]]

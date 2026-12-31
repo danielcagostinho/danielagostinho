@@ -1,49 +1,37 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
-22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-23:I[514,["7378","$10","494","$22"],"PageTransition"]
-2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-33:"ViewportBoundary"
-34:I[40445,[],"$33"]
-35:"MetadataBoundary"
-36:I[40445,[],"$35"]
-37:"$Sreact.suspense"
-38:I[4232,[],"IconMark"]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-1e:X
-27:X
-27:C
-2c:T620,import { useState } from "react";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
+16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+17:I[78000,["7315","$4","494","$16"],"PageTransition"]
+1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+28:"ViewportBoundary"
+29:I[12233,[],"$28"]
+2a:"MetadataBoundary"
+2b:I[12233,[],"$2a"]
+2c:"$Sreact.suspense"
+2d:I[73244,[],"IconMark"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+12:X
+1b:X
+1b:C
+20:T698,import { useState } from "react";
 import { ProgressiveBlurEdge, SimpleTokenIcon } from "@/components/ui";
-import { TOKENS } from "@/site/fixtures";
+import { TOKENS } from "../../fixtures";
 import { cn } from "@/lib/utils";
 
 const MOVERS = [
@@ -67,28 +55,39 @@ export default function ProgressiveBlurEdgeCarousel() {
         }}
       >
         {MOVERS.map((m) => (
-          <div key={m.token.symbol} className="flex w-32 shrink-0 flex-col gap-3 rounded-xl bg-surface-2 p-3">
+          <div
+            key={m.token.symbol}
+            className="flex w-32 shrink-0 flex-col gap-3 rounded-xl bg-surface-2 p-3"
+          >
             <SimpleTokenIcon token={m.token} showTooltip={false} />
             <div className="flex flex-col">
-              <span className="body font-semibold text-foreground">{m.token.symbol}</span>
-              <span className="text-caption text-muted-foreground tabular-nums">{m.change}</span>
+              <span className="body font-semibold text-foreground">
+                {m.token.symbol}
+              </span>
+              <span className="text-caption text-muted-foreground tabular-nums">
+                {m.change}
+              </span>
             </div>
           </div>
         ))}
       </div>
-      <ProgressiveBlurEdge edge="right" className={cn("transition-opacity duration-200", atEnd && "opacity-0")} />
+      <ProgressiveBlurEdge
+        edge="right"
+        className={cn("transition-opacity duration-200", atEnd && "opacity-0")}
+      />
     </div>
   );
-}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"ProgressiveBlurEdge"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"An iOS-style progressive blur for a bar edge: stacked backdrop-filter layers, each masked to a shrinking band, so content passing the bar melts from sharp to blurred instead of hitting a hard line — plus a background-tint gradient riding the same fade."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","Carousel",{"demo":{"id":"Carousel","key":"ProgressiveBlurEdge/Carousel","title":"Carousel edge","description":"`left` / `right` sit on the host's own edge. Scroll to the end and the fade clears.","code":"$2c"}}],"$L2d"]]}],"$L2e","$L2f"]}],"$L30"]}],null,"$L31"]}],"p":"$@32","v":null,"s":"$1e"}}]]
-28:[["children",{"s":{"n":"slug","t":"d","k":"progressive-blur-edge","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
-25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
-1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L34",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L36",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$37",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ProgressiveBlurEdge · Component Library"}],["$","meta","1",{"name":"description","content":"An iOS-style progressive blur for a bar edge: stacked backdrop-filter layers, each masked to a shrinking band, so content passing the bar melts from sharp to blurred instead of hitting a hard line — plus a background-tint gradient riding the same fade."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L38","3",{}]]}]}],null]}],null]}],"p":"$@39","v":null,"s":"$1e"}},"u":"$@3a","b":"7QVPQQzDscKLzmYUWw5i6"}
-3c:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-40:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-41:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-42:I[40445,[],"OutletBoundary"]
-3b:T6e2,import { Home, LineChart, Wallet } from "lucide-react";
+}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"ProgressiveBlurEdge"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Gradually blur content near the edge of a fixed bar."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Carousel",{"demo":{"id":"Carousel","key":"ProgressiveBlurEdge/Carousel","title":"Carousel edge","description":"`left` / `right` sit on the host's own edge. Scroll to the end and the fade clears.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
+1c:[["children",{"s":{"n":"slug","t":"d","k":"progressive-blur-edge","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
+19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
+13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ProgressiveBlurEdge · Component Library"}],["$","meta","1",{"name":"description","content":"Gradually blur content near the edge of a fixed bar."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
+31:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+35:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+36:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+37:I[12233,[],"OutletBoundary"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+30:T75c,import { Home, LineChart, Wallet } from "lucide-react";
 import { ProgressiveBlurEdge } from "@/components/ui";
 
 const ACTIVITY = Array.from({ length: 14 }, (_, i) => ({
@@ -108,9 +107,14 @@ export default function ProgressiveBlurEdgeBars() {
     <div className="relative mx-auto h-80 w-full max-w-xs overflow-hidden rounded-2xl bg-background ring-1 ring-border ring-inset">
       <div className="scrollbar-hide h-full overflow-y-auto px-4 pt-14 pb-16">
         {ACTIVITY.map((row) => (
-          <div key={row.id} className="flex items-center justify-between border-border border-b py-3">
+          <div
+            key={row.id}
+            className="flex items-center justify-between border-border border-b py-3"
+          >
             <span className="body text-foreground">{row.label}</span>
-            <span className="body text-muted-foreground tabular-nums">{row.amount}</span>
+            <span className="body text-muted-foreground tabular-nums">
+              {row.amount}
+            </span>
           </div>
         ))}
       </div>
@@ -120,7 +124,12 @@ export default function ProgressiveBlurEdgeBars() {
       </header>
       <nav className="absolute inset-x-0 bottom-0 flex h-14 items-center justify-around bg-background">
         {NAV.map(({ label, Icon }) => (
-          <button key={label} type="button" aria-label={label} className="flex size-10 cursor-pointer items-center justify-center rounded-full text-muted-foreground hover:text-foreground">
+          <button
+            key={label}
+            type="button"
+            aria-label={label}
+            className="flex size-10 cursor-pointer items-center justify-center rounded-full text-muted-foreground hover:text-foreground"
+          >
             <Icon className="size-5" aria-hidden />
           </button>
         ))}
@@ -128,21 +137,22 @@ export default function ProgressiveBlurEdgeBars() {
       </nav>
     </div>
   );
-}2d:["$","$L2b","Bars",{"demo":{"id":"Bars","key":"ProgressiveBlurEdge/Bars","title":"Top and bottom bars","description":"`top` hangs below a header, `bottom` rises above a nav bar. Scroll the list under them.","code":"$3b"}}]
-2e:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — softening the edge of a floating top/bottom bar so scrolled\ncontent fades under it, or fading out the leading/trailing edge of a horizontal\ncarousel.\n",["$","strong","strong-1",{"children":"When not to"}]," — you just need a flat scrim (use a single gradient ",["$","code","code-0",{"children":"div"}],"); the\nhost isn't ",["$","code","code-1",{"children":"relative"}],"-positioned (this element is ",["$","code","code-2",{"children":"absolute"}]," and anchors to it)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L3c","pre-0,code-0",{"code":"import { ProgressiveBlurEdge } from \"@/components/ui\";\n\n// Apron hanging *below* a floating top bar:\n<header className=\"relative\">\n  …bar content…\n  <ProgressiveBlurEdge edge=\"top\" />\n</header>\n\n// Fade-out on a carousel's own right edge:\n<div className=\"relative overflow-x-auto\">\n  …items…\n  <ProgressiveBlurEdge edge=\"right\" />\n</div>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"edge"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"top\" | \"bottom\" | \"left\" | \"right\""}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Which edge to fade; sets both placement and gradient direction."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged last via ",["$","code","code-0",{"children":"cn"}],"; use to tweak size (",["$","code","code-1",{"children":"h-*"}]," / ",["$","code","code-2",{"children":"w-*"}],") or z-index."]}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-1",{"children":["Purely static (no interactive state). ",["$","code","code-0",{"children":"edge"}]," selects placement + direction:"]}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"edge"}]}],["$","th","th-1",{"children":"Placement"}],["$","th","th-2",{"children":"Behavior"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"top"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-x-0 top-full h-12"}]}],["$","td","td-2",{"children":["Hangs the apron ",["$","em","em-0",{"children":"below"}]," a top bar."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"bottom"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-x-0 bottom-full h-12"}]}],["$","td","td-2",{"children":["Raises the apron ",["$","em","em-0",{"children":"above"}]," a bottom bar."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"left"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-y-0 left-0 w-14"}]}],["$","td","td-2",{"children":["Overlays the host's ",["$","em","em-0",{"children":"own"}]," left edge."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"right"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-y-0 right-0 w-14"}]}],["$","td","td-2",{"children":["Overlays the host's ",["$","em","em-0",{"children":"own"}]," right edge."]}]]}]]}]]}],"\n",["$","p","p-2",{"children":["Vertical edges (",["$","code","code-0",{"children":"top"}],"/",["$","code","code-1",{"children":"bottom"}],") hang ",["$","em","em-0",{"children":"outside"}]," the bar; horizontal edges\n(",["$","code","code-2",{"children":"left"}],"/",["$","code","code-3",{"children":"right"}],") sit ",["$","em","em-1",{"children":"on"}]," the host's edge — the asymmetry is intentional."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n","$L3d","\n","$L3e","\n","$L3f"]}]}]
-2f:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/horizontal-scroller","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L40",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"HorizontalScroller"}]]}],["$","$L1c",null,{"href":"/components/dialog","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L40",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Dialog"}]]}]]}]
-30:["$","$L41",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-31:["$","$L42",null,{"children":["$","$37",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
-1e:300
-3d:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Four stacked layers (",["$","code","code-0",{"children":"LAYERS"}],": blur 8/4/2/1px at mask stops 30/55/78/100%),\neach an absolutely-positioned ",["$","code","code-1",{"children":"div"}]," with a ",["$","code","code-2",{"children":"linear-gradient"}]," mask that reveals\na progressively larger band — producing the graduated blur rather than a step."]}],"\n",["$","li","li-1",{"children":["Both ",["$","code","code-0",{"children":"backdropFilter"}]," + ",["$","code","code-1",{"children":"WebkitBackdropFilter"}]," and ",["$","code","code-2",{"children":"maskImage"}]," +\n",["$","code","code-3",{"children":"WebkitMaskImage"}]," are set for Safari/WebKit."]}],"\n",["$","li","li-2",{"children":["A final ",["$","code","code-0",{"children":"opacity-70"}]," gradient from ",["$","code","code-1",{"children":"var(--background)"}]," to transparent adds the\ncolor tint, riding the same per-edge direction."]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"aria-hidden"}]," and ",["$","code","code-1",{"children":"pointer-events-none"}]," — decorative only, never blocks\nclicks or shows up to assistive tech. Base ",["$","code","code-2",{"children":"z-10"}],"; override via ",["$","code","code-3",{"children":"className"}],"."]}],"\n"]}]
-3e:["$","h2","h2-4",{"id":"related","children":"Related"}]
-3f:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/simple-bottom-sheet","children":"SimpleBottomSheet"}]," · ",["$","$L1c","a-1",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
-43:null
-3a:true
-1e:C
-29:"$undefined"
-26:"$undefined"
-24:"$undefined"
+}21:["$","$L1f","Bars",{"demo":{"id":"Bars","key":"ProgressiveBlurEdge/Bars","title":"Top and bottom bars","description":"`top` hangs below a header, `bottom` rises above a nav bar. Scroll the list under them.","code":"$30"}}]
+22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — softening the edge of a floating top/bottom bar so scrolled\ncontent fades under it, or fading out the leading/trailing edge of a horizontal\ncarousel.\n",["$","strong","strong-1",{"children":"When not to"}]," — you just need a flat scrim (use a single gradient ",["$","code","code-0",{"children":"div"}],"); the\nhost isn't ",["$","code","code-1",{"children":"relative"}],"-positioned (this element is ",["$","code","code-2",{"children":"absolute"}]," and anchors to it)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L31","pre-0,code-0",{"code":"import { ProgressiveBlurEdge } from \"@/components/ui\";\n\n// Apron hanging *below* a floating top bar:\n<header className=\"relative\">\n  …bar content…\n  <ProgressiveBlurEdge edge=\"top\" />\n</header>\n\n// Fade-out on a carousel's own right edge:\n<div className=\"relative overflow-x-auto\">\n  …items…\n  <ProgressiveBlurEdge edge=\"right\" />\n</div>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"edge"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"top\" | \"bottom\" | \"left\" | \"right\""}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Which edge to fade; sets both placement and gradient direction."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged last via ",["$","code","code-0",{"children":"cn"}],"; use to tweak size (",["$","code","code-1",{"children":"h-*"}]," / ",["$","code","code-2",{"children":"w-*"}],") or z-index."]}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-1",{"children":["Purely static (no interactive state). ",["$","code","code-0",{"children":"edge"}]," selects placement + direction:"]}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"edge"}]}],["$","th","th-1",{"children":"Placement"}],["$","th","th-2",{"children":"Behavior"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"top"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-x-0 top-full h-12"}]}],["$","td","td-2",{"children":["Hangs the apron ",["$","em","em-0",{"children":"below"}]," a top bar."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"bottom"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-x-0 bottom-full h-12"}]}],["$","td","td-2",{"children":["Raises the apron ",["$","em","em-0",{"children":"above"}]," a bottom bar."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"left"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-y-0 left-0 w-14"}]}],["$","td","td-2",{"children":["Overlays the host's ",["$","em","em-0",{"children":"own"}]," left edge."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"right"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"inset-y-0 right-0 w-14"}]}],["$","td","td-2",{"children":["Overlays the host's ",["$","em","em-0",{"children":"own"}]," right edge."]}]]}]]}]]}],"\n",["$","p","p-2",{"children":["Vertical edges (",["$","code","code-0",{"children":"top"}],"/",["$","code","code-1",{"children":"bottom"}],") hang ",["$","em","em-0",{"children":"outside"}]," the bar; horizontal edges\n(",["$","code","code-2",{"children":"left"}],"/",["$","code","code-3",{"children":"right"}],") sit ",["$","em","em-1",{"children":"on"}]," the host's edge — the asymmetry is intentional."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n","$L32","\n","$L33","\n","$L34"]}]}]
+23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/horizontal-scroller","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L35",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"HorizontalScroller"}]]}],["$","$L10",null,{"href":"/components/dialog","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L35",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Dialog"}]]}]]}]
+24:["$","$L36",null,{"items":[{"id":"demo-Carousel","text":"Carousel edge"},{"id":"demo-Bars","text":"Top and bottom bars"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+26:["$","$L37",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+12:300
+32:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Four stacked layers (",["$","code","code-0",{"children":"LAYERS"}],": blur 8/4/2/1px at mask stops 30/55/78/100%),\neach an absolutely-positioned ",["$","code","code-1",{"children":"div"}]," with a ",["$","code","code-2",{"children":"linear-gradient"}]," mask that reveals\na progressively larger band — producing the graduated blur rather than a step."]}],"\n",["$","li","li-1",{"children":["Both ",["$","code","code-0",{"children":"backdropFilter"}]," + ",["$","code","code-1",{"children":"WebkitBackdropFilter"}]," and ",["$","code","code-2",{"children":"maskImage"}]," +\n",["$","code","code-3",{"children":"WebkitMaskImage"}]," are set for Safari/WebKit."]}],"\n",["$","li","li-2",{"children":["A final ",["$","code","code-0",{"children":"opacity-70"}]," gradient from ",["$","code","code-1",{"children":"var(--background)"}]," to transparent adds the\ncolor tint, riding the same per-edge direction."]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"aria-hidden"}]," and ",["$","code","code-1",{"children":"pointer-events-none"}]," — decorative only, never blocks\nclicks or shows up to assistive tech. Base ",["$","code","code-2",{"children":"z-10"}],"; override via ",["$","code","code-3",{"children":"className"}],"."]}],"\n"]}]
+33:["$","h2","h2-4",{"id":"related","children":"Related"}]
+34:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/simple-bottom-sheet","children":"SimpleBottomSheet"}]," · ",["$","$L10","a-1",{"href":"/components/simple-card","children":"SimpleCard"}]]}]
+38:null
+2f:true
+12:C
 1d:"$undefined"
-39:"$undefined"
-32:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+11:"$undefined"
+2e:"$undefined"
+27:"$undefined"

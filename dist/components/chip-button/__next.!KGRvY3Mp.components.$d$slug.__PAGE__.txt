@@ -1,47 +1,35 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-20:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-21:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$20"],"Sidebar"]
-22:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-23:I[514,["7378","$10","494","$22"],"PageTransition"]
-2b:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-33:"ViewportBoundary"
-34:I[40445,[],"$33"]
-35:"MetadataBoundary"
-36:I[40445,[],"$35"]
-37:"$Sreact.suspense"
-38:I[4232,[],"IconMark"]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-1e:X
-27:X
-27:C
-2c:T5d8,import { useState } from "react";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
+16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+17:I[78000,["7315","$4","494","$16"],"PageTransition"]
+1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+28:"ViewportBoundary"
+29:I[12233,[],"$28"]
+2a:"MetadataBoundary"
+2b:I[12233,[],"$2a"]
+2c:"$Sreact.suspense"
+2d:I[73244,[],"IconMark"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+12:X
+1b:X
+1b:C
+20:T632,import { useState } from "react";
 import { ChipButton } from "@/components/ui";
 
 const TABS = [
@@ -55,7 +43,11 @@ export default function ChipButtonTabs() {
   const [range, setRange] = useState("1W");
   return (
     <div className="flex flex-col items-center gap-5">
-      <div role="tablist" aria-label="Explore" className="flex items-center gap-2">
+      <div
+        role="tablist"
+        aria-label="Explore"
+        className="flex items-center gap-2"
+      >
         {TABS.map(({ id, label, count }) => (
           <ChipButton
             key={id}
@@ -66,13 +58,19 @@ export default function ChipButtonTabs() {
             size="lg"
             className="gap-2"
             onClick={() => setTab(id)}
-            trailing={<span className="text-xs opacity-70 tabular-nums">{count}</span>}
+            trailing={
+              <span className="text-xs opacity-70 tabular-nums">{count}</span>
+            }
           >
             {label}
           </ChipButton>
         ))}
       </div>
-      <div role="tablist" aria-label="Range" className="flex items-center gap-1 rounded-full bg-surface-1 p-1">
+      <div
+        role="tablist"
+        aria-label="Range"
+        className="flex items-center gap-1 rounded-full bg-surface-1 p-1"
+      >
         {["1D", "1W", "1M", "1Y"].map((option) => (
           <ChipButton
             key={option}
@@ -88,30 +86,30 @@ export default function ChipButtonTabs() {
       </div>
     </div>
   );
-}2a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Actions"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"ChipButton"}],null]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L2b","Filters",{"demo":{"id":"Filters","key":"ChipButton/Filters","title":"Filter row","description":"A toggle per chip: expose the state with aria-pressed.","code":"import { useState } from \"react\";\nimport { ChipButton } from \"@/components/ui\";\n\nconst CATEGORIES = [\"All\", \"Stablecoins\", \"Lending\", \"Perps\", \"Liquid staking\"];\n\nexport default function ChipButtonFilters() {\n  const [active, setActive] = useState(\"All\");\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-2\">\n      {CATEGORIES.map((category) => (\n        <ChipButton\n          key={category}\n          aria-pressed={active === category}\n          selected={active === category}\n          onClick={() => setActive(category)}\n        >\n          {category}\n        </ChipButton>\n      ))}\n    </div>\n  );\n}"}}],["$","$L2b","Tabs",{"demo":{"id":"Tabs","key":"ChipButton/Tabs","title":"Tab chips with counts","description":"Use role=tab and aria-selected inside a tablist; trailing holds the count.","code":"$2c"}}],"$L2d"]]}],"$L2e","$L2f"]}],"$L30"]}],null,"$L31"]}],"p":"$@32","v":null,"s":"$1e"}}]]
-28:[["children",{"s":{"n":"slug","t":"d","k":"chip-button","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@29","v":"$27","s":"$1e"},"c":"$Q2a"}]]
-25:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}]}]]}],"p":"$@26","v":"$27","s":"$1e"},"c":"$Q28"}]]
-1f:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L21",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L23",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@24","v":null,"s":"$1e"},"c":"$Q25"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","template":["$","$L19",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@1d","v":null,"s":"$1e"},"c":"$Q1f"},"h":{"r":["$","$1","h",{"children":[null,["$","$L34",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L36",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$37",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ChipButton · Component Library"}],["$","link","1",{"rel":"icon","href":"/favicon.svg"}],["$","$L38","2",{}]]}]}],null]}],null]}],"p":"$@39","v":null,"s":"$1e"}},"u":"$@3a","b":"7QVPQQzDscKLzmYUWw5i6"}
-3b:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-3f:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-40:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-41:I[40445,[],"OutletBoundary"]
-2d:["$","$L2b","Sizes",{"demo":{"id":"Sizes","key":"ChipButton/Sizes","title":"Sizes and variants","code":"import { ChipButton } from \"@/components/ui\";\n\nexport default function ChipButtonSizes() {\n  return (\n    <div className=\"flex flex-col items-center gap-4\">\n      {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n        <div key={size} className=\"flex items-center gap-2\">\n          <ChipButton size={size} selected>Selected</ChipButton>\n          <ChipButton size={size}>Filter</ChipButton>\n          <ChipButton size={size} variant=\"soft\">Soft</ChipButton>\n        </div>\n      ))}\n    </div>\n  );\n}"}}]
-2e:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared app-tier interactive pill button for filters, tab-like chip rows, and compact rounded toggles."}],"\n",["$","p","p-1",{"children":["Use this before hand-rolling another clickable ",["$","code","code-0",{"children":"rounded-full"}]," button with selected/unselected state."]}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"The control is interactive and visually reads like a chip or pill."}],"\n",["$","li","li-1",{"children":"A small row of options filters or swaps local content."}],"\n",["$","li","li-2",{"children":"The button needs a stable selected state treatment."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The control is a primary CTA. Use ",["$","code","code-0",{"children":"Button"}],"."]}],"\n",["$","li","li-1",{"children":["The control is icon-only. Use ",["$","code","code-0",{"children":"IconButton"}],"."]}],"\n",["$","li","li-2",{"children":["The choices should behave like a dense segmented control where the shared container chrome matters. Use ",["$","code","code-0",{"children":"SegmentedControl"}],"."]}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"variant"}],": ",["$","code","code-1",{"children":"filter"}],", ",["$","code","code-2",{"children":"soft"}],", ",["$","code","code-3",{"children":"tab"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"selected"}],": toggles active/inactive visual state"]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"touchPanX"}],": opt into iOS-friendly horizontal scrolling for chip rows"]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"leading"}]," and ",["$","code","code-1",{"children":"trailing"}],": slot in counts, dots, or supporting labels"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Provide ",["$","code","code-0",{"children":"role=\"tab\""}]," and ",["$","code","code-1",{"children":"aria-selected"}]," when the chip participates in a tablist."]}],"\n",["$","li","li-1",{"children":["Otherwise prefer ",["$","code","code-0",{"children":"aria-pressed"}]," when the chip behaves like a toggle."]}],"\n",["$","li","li-2",{"children":"Keep text labels explicit; don't rely on color alone for selected state."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Reuse the shared selected-state variants instead of copying inline ",["$","code","code-0",{"children":"bg-primary/15 text-primary"}]," chip styles."]}],"\n",["$","li","li-1",{"children":["Keep ",["$","code","code-0",{"children":"className"}]," for light spacing/layout adjustments, not for re-implementing the whole primitive."]}],"\n",["$","li","li-2",{"children":["If a chip row needs shared container chrome, pair ",["$","code","code-0",{"children":"ChipButton"}]," with a parent wrapper rather than bloating the primitive."]}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L3b","pre-0,code-0",{"code":"<ChipButton selected>Trending</ChipButton>\n\n<ChipButton\n  role=\"tab\"\n  aria-selected={active}\n  selected={active}\n  variant=\"soft\"\n  size=\"lg\"\n  trailing={<span className=\"tabular-nums\">{count}</span>}\n>\n  Strategies\n</ChipButton>\n\n<ChipButton touchPanX selected={active}>\n  Crypto\n</ChipButton>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n","$L3c","\n","$L3d","\n","$L3e"]}]}]
-2f:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/link-button","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3f",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"LinkButton"}]]}],["$","$L1c",null,{"href":"/components/action-row-button","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3f",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"ActionRowButton"}]]}]]}]
-30:["$","$L40",null,{"items":[{"id":"examples","text":"Examples"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"},{"id":"references","text":"References"}]}]
-31:["$","$L41",null,{"children":["$","$37",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
-1e:300
-3c:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Raw ",["$","code","code-0",{"children":"<button>"}]," tags with copied rounded-full active/inactive chip classes."]}],"\n",["$","li","li-1",{"children":["Using ",["$","code","code-0",{"children":"ChipButton"}]," for modal footers or destructive CTAs."]}],"\n",["$","li","li-2",{"children":["Creating a route-private chip wrapper that only forwards a label and ",["$","code","code-0",{"children":"selected"}],"."]}],"\n"]}]
-3d:["$","h2","h2-8",{"id":"references","children":"References"}]
-3e:["$","ul","ul-6",{"children":["\n",["$","li","li-0",{"children":["Story: ",["$","code","code-0",{"children":"apps/web/src/components/ui/ChipButton/ChipButton.stories.tsx"}]]}],"\n",["$","li","li-1",{"children":["Source: ",["$","code","code-0",{"children":"apps/web/src/components/ui/ChipButton/ChipButton.tsx"}]]}],"\n",["$","li","li-2",{"children":["Library index: ",["$","code","code-0",{"children":"apps/web/src/components/UI_COMPONENT_LIBRARY.md"}]]}],"\n"]}]
-42:null
-3a:true
-1e:C
-29:"$undefined"
-26:"$undefined"
-24:"$undefined"
+}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Actions"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"ChipButton"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Offer a compact choice alongside related filters or actions."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Filters",{"demo":{"id":"Filters","key":"ChipButton/Filters","title":"Filter row","description":"A toggle per chip: expose the state with aria-pressed.","code":"import { useState } from \"react\";\nimport { ChipButton } from \"@/components/ui\";\n\nconst CATEGORIES = [\"All\", \"Stablecoins\", \"Lending\", \"Perps\", \"Liquid staking\"];\n\nexport default function ChipButtonFilters() {\n  const [active, setActive] = useState(\"All\");\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-2\">\n      {CATEGORIES.map((category) => (\n        <ChipButton\n          key={category}\n          aria-pressed={active === category}\n          selected={active === category}\n          onClick={() => setActive(category)}\n        >\n          {category}\n        </ChipButton>\n      ))}\n    </div>\n  );\n}"}}],["$","$L1f","Tabs",{"demo":{"id":"Tabs","key":"ChipButton/Tabs","title":"Tab chips with counts","description":"Use role=tab and aria-selected inside a tablist; trailing holds the count.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
+1c:[["children",{"s":{"n":"slug","t":"d","k":"chip-button","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
+19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
+13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ChipButton · Component Library"}],["$","meta","1",{"name":"description","content":"Offer a compact choice alongside related filters or actions."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
+30:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+32:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+33:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+34:I[12233,[],"OutletBoundary"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+21:["$","$L1f","Sizes",{"demo":{"id":"Sizes","key":"ChipButton/Sizes","title":"Sizes and variants","code":"import { ChipButton } from \"@/components/ui\";\n\nexport default function ChipButtonSizes() {\n  return (\n    <div className=\"flex flex-col items-center gap-4\">\n      {([\"sm\", \"md\", \"lg\"] as const).map((size) => (\n        <div key={size} className=\"flex items-center gap-2\">\n          <ChipButton size={size} selected>\n            Selected\n          </ChipButton>\n          <ChipButton size={size}>Filter</ChipButton>\n          <ChipButton size={size} variant=\"soft\">\n            Soft\n          </ChipButton>\n        </div>\n      ))}\n    </div>\n  );\n}"}}]
+22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared app-tier interactive pill button for filters, tab-like chip rows, and compact rounded toggles."}],"\n",["$","p","p-1",{"children":["Use this before hand-rolling another clickable ",["$","code","code-0",{"children":"rounded-full"}]," button with selected/unselected state."]}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"The control is interactive and visually reads like a chip or pill."}],"\n",["$","li","li-1",{"children":"A small row of options filters or swaps local content."}],"\n",["$","li","li-2",{"children":"The button needs a stable selected state treatment."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The control is a primary CTA. Use ",["$","code","code-0",{"children":"Button"}],"."]}],"\n",["$","li","li-1",{"children":["The control is icon-only. Use ",["$","code","code-0",{"children":"IconButton"}],"."]}],"\n",["$","li","li-2",{"children":["The choices should behave like a dense segmented control where the shared container chrome matters. Use ",["$","code","code-0",{"children":"SegmentedControl"}],"."]}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"variant"}],": ",["$","code","code-1",{"children":"filter"}],", ",["$","code","code-2",{"children":"soft"}],", ",["$","code","code-3",{"children":"tab"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"selected"}],": toggles active/inactive visual state"]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"touchPanX"}],": opt into iOS-friendly horizontal scrolling for chip rows"]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"leading"}]," and ",["$","code","code-1",{"children":"trailing"}],": slot in counts, dots, or supporting labels"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Provide ",["$","code","code-0",{"children":"role=\"tab\""}]," and ",["$","code","code-1",{"children":"aria-selected"}]," when the chip participates in a tablist."]}],"\n",["$","li","li-1",{"children":["Otherwise prefer ",["$","code","code-0",{"children":"aria-pressed"}]," when the chip behaves like a toggle."]}],"\n",["$","li","li-2",{"children":"Keep text labels explicit; don't rely on color alone for selected state."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Reuse the shared selected-state variants instead of copying inline ",["$","code","code-0",{"children":"bg-primary/15 text-primary"}]," chip styles."]}],"\n",["$","li","li-1",{"children":["Keep ",["$","code","code-0",{"children":"className"}]," for light spacing/layout adjustments, not for re-implementing the whole primitive."]}],"\n",["$","li","li-2",{"children":["If a chip row needs shared container chrome, pair ",["$","code","code-0",{"children":"ChipButton"}]," with a parent wrapper rather than bloating the primitive."]}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L30","pre-0,code-0",{"code":"<ChipButton selected>Trending</ChipButton>\n\n<ChipButton\n  role=\"tab\"\n  aria-selected={active}\n  selected={active}\n  variant=\"soft\"\n  size=\"lg\"\n  trailing={<span className=\"tabular-nums\">{count}</span>}\n>\n  Strategies\n</ChipButton>\n\n<ChipButton touchPanX selected={active}>\n  Crypto\n</ChipButton>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n","$L31"]}]}]
+23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/link-button","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L32",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"LinkButton"}]]}],["$","$L10",null,{"href":"/components/action-row-button","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L32",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"ActionRowButton"}]]}]]}]
+24:["$","$L33",null,{"items":[{"id":"demo-Filters","text":"Filter row"},{"id":"demo-Tabs","text":"Tab chips with counts"},{"id":"demo-Sizes","text":"Sizes and variants"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"}]}]
+25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+26:["$","$L34",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
+12:300
+31:["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Raw ",["$","code","code-0",{"children":"<button>"}]," tags with copied rounded-full active/inactive chip classes."]}],"\n",["$","li","li-1",{"children":["Using ",["$","code","code-0",{"children":"ChipButton"}]," for modal footers or destructive CTAs."]}],"\n",["$","li","li-2",{"children":["Creating a route-private chip wrapper that only forwards a label and ",["$","code","code-0",{"children":"selected"}],"."]}],"\n"]}]
+35:null
+2f:true
+12:C
 1d:"$undefined"
-39:"$undefined"
-32:"$undefined"
+1a:"$undefined"
+18:"$undefined"
+11:"$undefined"
+2e:"$undefined"
+27:"$undefined"

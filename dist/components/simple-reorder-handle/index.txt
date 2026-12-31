@@ -1,58 +1,53 @@
 1:"$Sreact.fragment"
-2:"static/chunks/7524-901bb374b38e6be3.js"
-3:"static/chunks/1485-29a06d163907e1a2.js"
-4:"static/chunks/5834-381a4bd33ce5679f.js"
-5:"static/chunks/4235-138267d5067dba28.js"
-6:"static/chunks/6887-f99b960b2a62e744.js"
-7:"static/chunks/9211-015219f49af33ba3.js"
-8:"static/chunks/2855-b32c428808dd049a.js"
-9:"static/chunks/737-40e59e518a19c25d.js"
-a:"static/chunks/3041-bb26b3ad3aa39ea4.js"
-b:"static/chunks/6301-7bcf4190aef6d7f2.js"
-c:"static/chunks/7784-73a191c4d7f2b3e7.js"
-d:"static/chunks/8203-725d14a8141015fb.js"
-e:"static/chunks/8017-fbbfd99b99196f38.js"
-f:"static/chunks/2993-44bf666925b3cb2e.js"
-10:"static/chunks/7378-a18913ad3243a6b7.js"
-11:"static/chunks/9839-6a7101b4ce661cd4.js"
-12:"static/chunks/1001-cb9edfc42ac85796.js"
-13:"static/chunks/2660-1c558dc144b20401.js"
-14:"static/chunks/3465-936502cafea96660.js"
-15:"static/chunks/app/layout-0a36a5b16f2d3e6a.js"
-16:I[85502,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"Providers"]
-17:I[30792,["7524","$2","1485","$3","5834","$4","4235","$5","6887","$6","9211","$7","2855","$8","737","$9","3041","$a","6301","$b","7784","$c","8203","$d","8017","$e","2993","$f","7378","$10","9839","$11","1001","$12","2660","$13","3465","$14","7177","$15"],"SiteHeader"]
-18:I[5776,[],""]
-19:I[41110,[],""]
-1a:"static/chunks/5518-ca4b1a3b7198ce42.js"
-1b:"static/chunks/app/(docs)/components/%5Bslug%5D/page-f7287c3712528de8.js"
-1c:I[72993,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],""]
-1e:"static/chunks/app/(docs)/layout-5210d438847386ba.js"
-1f:I[59079,["8017","$e","2993","$f","7378","$10","3465","$14","6882","$1e"],"Sidebar"]
-20:"static/chunks/app/(docs)/template-6ded5c0d17b071d9.js"
-21:I[514,["7378","$10","494","$20"],"PageTransition"]
-27:I[40445,[],"OutletBoundary"]
-28:"$Sreact.suspense"
-2a:"ViewportBoundary"
-2b:I[40445,[],"$2a"]
-2d:"MetadataBoundary"
-2e:I[40445,[],"$2d"]
-30:I[79628,[],"default",1]
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-23:X
-25:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L26",null,["$","$L27",null,{"children":["$","$28",null,{"name":"Next.MetadataOutlet","children":"$@29"}]}]]}],"p":false,"v":null}}]]
-24:[["children",{"s":{"n":"slug","t":"d","k":"simple-reorder-handle","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q25"}]]
-22:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$23"},"c":"$Q24"}]]
-1d:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L1f",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L21",null,{"children":["$","$L19",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q22"}]]
-0:{"P":null,"c":["","components","simple-reorder-handle",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/347a91a91070db73.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L16",null,{"children":[["$","$L17",null,{}],["$","$L18",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L19",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L1c",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":"$L2c"}],["$","$L2e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$28",null,{"name":"Next.Metadata","children":"$L2f"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$30",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"7QVPQQzDscKLzmYUWw5i6"}
-31:I[11191,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"DemoPreview"]
-23:C
-32:T8ed,import { Reorder, useDragControls } from "framer-motion";
+2:"static/chunks/2658-345d6b68e2061569.js"
+3:"static/chunks/989-66d90dfea8cc0ad1.js"
+4:"static/chunks/7315-e3eb10b1c46a5c02.js"
+5:"static/chunks/4733-f67437fa506b3366.js"
+6:"static/chunks/224-2033836391dc45ef.js"
+7:"static/chunks/3809-f30b9e8c82b3746f.js"
+8:"static/chunks/5913-9f67fe06c2ec58d9.js"
+9:"static/chunks/app/layout-ce32b7c0fd692833.js"
+a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
+b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
+c:I[19452,[],""]
+d:I[59178,[],""]
+e:"static/chunks/4532-f0ab9a4a387617b8.js"
+f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
+10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
+12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
+13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
+14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
+15:I[78000,["7315","$4","494","$14"],"PageTransition"]
+1b:I[12233,[],"OutletBoundary"]
+1c:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[12233,[],"$1e"]
+21:"MetadataBoundary"
+22:I[12233,[],"$21"]
+24:I[79608,[],"default",1]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+:HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
+17:X
+19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
+18:[["children",{"s":{"n":"slug","t":"d","k":"simple-reorder-handle","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
+16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
+11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
+0:{"P":null,"c":["","components","simple-reorder-handle",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
+25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
+17:C
+26:T993,import { Reorder, useDragControls } from "framer-motion";
 import { useState } from "react";
 import { SimpleReorderHandle, SimpleTokenIcon } from "@/components/ui";
 import { IconSize } from "@/types/sizes";
 import { moveBy, WATCHLIST, type WatchlistEntry } from "./data";
 
-function Row({ entry, onMove }: { entry: WatchlistEntry; onMove: (delta: -1 | 1) => void }) {
+function Row({
+  entry,
+  onMove,
+}: {
+  entry: WatchlistEntry;
+  onMove: (delta: -1 | 1) => void;
+}) {
   const controls = useDragControls();
   const [dragging, setDragging] = useState(false);
 
@@ -65,7 +60,11 @@ function Row({ entry, onMove }: { entry: WatchlistEntry; onMove: (delta: -1 | 1)
       transition={{ duration: 0.2, ease: "easeOut" }}
       onDragStart={() => setDragging(true)}
       onDragEnd={() => setDragging(false)}
-      className={dragging ? "relative z-10 bg-surface-2 shadow-(--shadow-card)" : "relative"}
+      className={
+        dragging
+          ? "relative z-10 bg-surface-2 shadow-(--shadow-card)"
+          : "relative"
+      }
     >
       <div className="flex items-center gap-2 py-2 pr-4 pl-2 transition-colors duration-150 hover:bg-surface-1">
         <SimpleReorderHandle
@@ -74,8 +73,12 @@ function Row({ entry, onMove }: { entry: WatchlistEntry; onMove: (delta: -1 | 1)
           onMove={onMove}
         />
         <SimpleTokenIcon token={entry.token} size={IconSize.Small} />
-        <span className="body flex-1 font-medium text-foreground">{entry.name}</span>
-        <span className="body text-muted-foreground tabular-nums">{entry.price}</span>
+        <span className="body flex-1 font-medium text-foreground">
+          {entry.name}
+        </span>
+        <span className="body text-muted-foreground tabular-nums">
+          {entry.price}
+        </span>
       </div>
     </Reorder.Item>
   );
@@ -87,7 +90,13 @@ export default function SimpleReorderHandleWatchlist() {
 
   return (
     <div className="mx-auto w-full max-w-sm overflow-hidden rounded-2xl bg-card py-2">
-      <Reorder.Group as="div" axis="y" values={order} onReorder={setOrder} className="flex flex-col">
+      <Reorder.Group
+        as="div"
+        axis="y"
+        values={order}
+        onReorder={setOrder}
+        className="flex flex-col"
+      >
         {order.map((entry) => (
           <Row
             key={entry.id}
@@ -96,7 +105,9 @@ export default function SimpleReorderHandleWatchlist() {
               const next = moveBy(order, entry, delta);
               if (next === order) return;
               setOrder(next);
-              setAnnouncement(`${entry.name} moved to position ${next.indexOf(entry) + 1} of ${next.length}.`);
+              setAnnouncement(
+                `${entry.name} moved to position ${next.indexOf(entry) + 1} of ${next.length}.`,
+              );
             }}
           />
         ))}
@@ -106,37 +117,48 @@ export default function SimpleReorderHandleWatchlist() {
       </span>
     </div>
   );
-}33:T41b,import { SimpleReorderHandle } from "@/components/ui";
+}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleReorderHandle"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Reorder a list by dragging or using the keyboard."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Watchlist",{"demo":{"id":"Watchlist","key":"SimpleReorderHandle/Watchlist","title":"Reorderable watchlist","description":"Drag a row by its grip, or focus a grip and press ArrowUp / ArrowDown. A live region announces each move.","code":"$26"}}],"$L27"]]}],"$L28","$L29"]}],"$L2a"]}]
+2c:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
+30:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
+31:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
+2b:T481,import { SimpleReorderHandle } from "@/components/ui";
 
 export default function SimpleReorderHandleStates() {
   return (
     <div className="mx-auto flex w-full max-w-sm flex-col overflow-hidden rounded-2xl bg-card py-2">
       <div className="relative z-10 flex items-center gap-2 bg-surface-2 py-2 pr-4 pl-2 shadow-(--shadow-card)">
-        <SimpleReorderHandle label="Reorder Ethereum" onDragStart={() => {}} onMove={() => {}} />
-        <span className="body flex-1 font-medium text-foreground">Ethereum (lifted)</span>
-        <span className="body text-muted-foreground tabular-nums">$3,412.18</span>
+        <SimpleReorderHandle
+          label="Reorder Ethereum"
+          onDragStart={() => {}}
+          onMove={() => {}}
+        />
+        <span className="body flex-1 font-medium text-foreground">
+          Ethereum (lifted)
+        </span>
+        <span className="body text-muted-foreground tabular-nums">
+          $3,412.18
+        </span>
       </div>
       {["Bitcoin", "Solana"].map((name, i) => (
         <div key={name} className="flex items-center gap-2 py-2 pr-4 pl-2">
           <span className="flex size-6 shrink-0 items-center justify-center text-caption text-muted-foreground tabular-nums">
             {i + 1}
           </span>
-          <span className="body flex-1 font-medium text-foreground">{name} (sorted by volume)</span>
+          <span className="body flex-1 font-medium text-foreground">
+            {name} (sorted by volume)
+          </span>
         </div>
       ))}
     </div>
   );
-}26:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold text-4xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleReorderHandle"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"The grip a reorderable row is dragged by, and its keyboard twin (focus + ArrowUp / ArrowDown)."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L31","Watchlist",{"demo":{"id":"Watchlist","key":"SimpleReorderHandle/Watchlist","title":"Reorderable watchlist","description":"Drag a row by its grip, or focus a grip and press ArrowUp / ArrowDown. A live region announces each move.","code":"$32"}}],["$","$L31","States",{"demo":{"id":"States","key":"SimpleReorderHandle/States","title":"Lifted and sorted rows","description":"The lift belongs to the row. When the app sorts the list, show the rank instead of the grip.","code":"$33"}}]]]}],"$L34","$L35"]}],"$L36"]}]
-37:I[70126,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"CodeView"]
-3b:I[88171,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"default"]
-3c:I[369,["8017","$e","2993","$f","7378","$10","5518","$1a","2262","$1b"],"Toc"]
-34:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a row inside a framer-motion ",["$","code","code-0",{"children":"Reorder.Group"}]," whose order\nthe user owns (the watchlist today). ",["$","strong","strong-1",{"children":"When not to"}]," — a list whose order\nis a sort the app computes; hide the handle there instead of disabling it."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L37","pre-0,code-0",{"code":"import { Reorder, useDragControls } from \"framer-motion\";\nimport { SimpleReorderHandle } from \"@/components/ui\";\n\nconst controls = useDragControls();\n<Reorder.Item value={id} dragListener={false} dragControls={controls}>\n  <SimpleReorderHandle\n    label={`Reorder ${name}`}\n    onDragStart={(event) => controls.start(event)}\n    onMove={(delta) => moveBy(id, delta, name)}\n  />\n  …row…\n</Reorder.Item>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["The watchlist wires this through ",["$","code","code-0",{"children":"watchlist/WatchlistReorderItem.tsx"}]," and\n",["$","code","code-1",{"children":"watchlist/useWatchlistDragOrder.ts"}]," (draft order, commit on drop, keyboard\nmoves saved after a 600ms pause, live-region announcement)."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Required ",["$","code","code-0",{"children":"aria-label"}]," (\"Reorder Bitcoin\")."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onDragStart"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(event: PointerEvent) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Pointer down on the grip. Call ",["$","code","code-0",{"children":"dragControls.start(event)"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onMove"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(delta: -1 | 1) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"ArrowUp is -1, ArrowDown is 1."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Layout only."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-2",{"children":["Idle (muted grip), hover (surface-3 fill, foreground ink), focus-visible\n(ring), pressed (Interact tier ",["$","code","code-0",{"children":"active:scale-[0.96]"}],", grabbing cursor). The\nlifted state of a dragged row belongs to the row, not the handle. All\nstates play in ",["$","code","code-1",{"children":"/app/shell/design"}]," → \"Reorder\"."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"touch-none"}]," sits on the grip only: touch drags start from the grip and\nthe rest of the row still scrolls the page. ",["$","code","code-1",{"children":"select-none"}]," stops a long\npress from selecting text."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"onPointerDown"}]," calls ",["$","code","code-1",{"children":"preventDefault"}]," so a mouse drag does not start a\ntext selection or focus ring flash."]}],"\n",["$","li","li-2",{"children":"After a keyboard move, React moves the row's DOM node; a layout effect\nputs focus back on the grip if the move dropped it."}],"\n","$L38","\n"]}],"\n","$L39","\n","$L3a"]}]}]
-35:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L1c",null,{"href":"/components/settings-controls","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3b",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SettingsControls"}]]}],["$","$L1c",null,{"href":"/components/checkbox","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3b",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Checkbox"}]]}]]}]
-36:["$","$L3c",null,{"items":[{"id":"examples","text":"Examples"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-38:["$","li","li-3",{"children":"The handle does not announce anything itself. The list owns one polite\nlive region so a move reads as \"Bitcoin moved to position 2 of 5.\""}]
-39:["$","h2","h2-4",{"id":"related","children":"Related"}]
-3a:["$","p","p-3",{"children":[["$","$L1c","a-0",{"href":"/components/simple-reveal-action","children":"SimpleRevealAction"}]," (the row's right-edge action), ",["$","$L1c","a-1",{"href":"/components/simple-icon-button","children":"SimpleIconButton"}]]}]
-2c:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-3d:I[4232,[],"IconMark"]
-29:null
-2f:[["$","title","0",{"children":"SimpleReorderHandle · Component Library"}],["$","meta","1",{"name":"description","content":"The grip a reorderable row is dragged by, and its keyboard twin (focus + ArrowUp / ArrowDown)."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L3d","3",{}]]
+}27:["$","$L25","States",{"demo":{"id":"States","key":"SimpleReorderHandle/States","title":"Lifted and sorted rows","description":"The lift belongs to the row. When the app sorts the list, show the rank instead of the grip.","code":"$2b"}}]
+28:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a row inside a framer-motion ",["$","code","code-0",{"children":"Reorder.Group"}]," whose order\nthe user owns (the watchlist today). ",["$","strong","strong-1",{"children":"When not to"}]," — a list whose order\nis a sort the app computes; hide the handle there instead of disabling it."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L2c","pre-0,code-0",{"code":"import { Reorder, useDragControls } from \"framer-motion\";\nimport { SimpleReorderHandle } from \"@/components/ui\";\n\nconst controls = useDragControls();\n<Reorder.Item value={id} dragListener={false} dragControls={controls}>\n  <SimpleReorderHandle\n    label={`Reorder ${name}`}\n    onDragStart={(event) => controls.start(event)}\n    onMove={(delta) => moveBy(id, delta, name)}\n  />\n  …row…\n</Reorder.Item>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["The watchlist wires this through ",["$","code","code-0",{"children":"watchlist/WatchlistReorderItem.tsx"}]," and\n",["$","code","code-1",{"children":"watchlist/useWatchlistDragOrder.ts"}]," (draft order, commit on drop, keyboard\nmoves saved after a 600ms pause, live-region announcement)."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"label"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Required ",["$","code","code-0",{"children":"aria-label"}]," (\"Reorder Bitcoin\")."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onDragStart"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(event: PointerEvent) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Pointer down on the grip. Call ",["$","code","code-0",{"children":"dragControls.start(event)"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onMove"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(delta: -1 | 1) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"ArrowUp is -1, ArrowDown is 1."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Layout only."}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-2",{"children":["Idle (muted grip), hover (surface-3 fill, foreground ink), focus-visible\n(ring), pressed (Interact tier ",["$","code","code-0",{"children":"active:scale-[0.96]"}],", grabbing cursor). The\nlifted state of a dragged row belongs to the row, not the handle. All\nstates play in ",["$","code","code-1",{"children":"/app/shell/design"}]," → \"Reorder\"."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"touch-none"}]," sits on the grip only: touch drags start from the grip and\nthe rest of the row still scrolls the page. ",["$","code","code-1",{"children":"select-none"}]," stops a long\npress from selecting text."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"onPointerDown"}]," calls ",["$","code","code-1",{"children":"preventDefault"}]," so a mouse drag does not start a\ntext selection or focus ring flash."]}],"\n",["$","li","li-2",{"children":"After a keyboard move, React moves the row's DOM node; a layout effect\nputs focus back on the grip if the move dropped it."}],"\n","$L2d","\n"]}],"\n","$L2e","\n","$L2f"]}]}]
+29:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/settings-controls","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L30",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SettingsControls"}]]}],["$","$L10",null,{"href":"/components/checkbox","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L30",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Checkbox"}]]}]]}]
+2a:["$","$L31",null,{"items":[{"id":"demo-Watchlist","text":"Reorderable watchlist"},{"id":"demo-States","text":"Lifted and sorted rows"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
+2d:["$","li","li-3",{"children":"The handle does not announce anything itself. The list owns one polite\nlive region so a move reads as \"Bitcoin moved to position 2 of 5.\""}]
+2e:["$","h2","h2-4",{"id":"related","children":"Related"}]
+2f:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/simple-reveal-action","children":"SimpleRevealAction"}]," (the row's right-edge action), ",["$","$L10","a-1",{"href":"/components/simple-icon-button","children":"SimpleIconButton"}]]}]
+20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+32:I[73244,[],"IconMark"]
+1d:null
+23:[["$","title","0",{"children":"SimpleReorderHandle · Component Library"}],["$","meta","1",{"name":"description","content":"Reorder a list by dragging or using the keyboard."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L32","3",{}]]

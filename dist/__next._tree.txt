@@ -1,5 +1,4 @@
-:HL["/_next/static/css/347a91a91070db73.css","style"]
-:HL["/_next/static/css/b8baa14c83c8cca5.css","style"]
-:HL["/daniel.jpg","image"]
+:HL["/_next/static/css/a7190e60f3516559.css","style"]
+:HL["/_next/static/css/4e20ebe726915152.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"7QVPQQzDscKLzmYUWw5i6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DyzcWXkAy2FWEMcqkWrLu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
