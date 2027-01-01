@@ -1,122 +1,53 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-28:"ViewportBoundary"
-29:I[12233,[],"$28"]
-2a:"MetadataBoundary"
-2b:I[12233,[],"$2a"]
-2c:"$Sreact.suspense"
-2d:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T82b,import { useState } from "react";
-import { Button, InputShell, LabeledField } from "@/components/ui";
-
-const ETH_PRICE = 3412.18;
-const BALANCE = 2500;
-
-export default function LabeledFieldTradeTicket() {
-  const [amount, setAmount] = useState("1000");
-  const value = Number(amount) || 0;
-  const tooMuch = value > BALANCE;
-
-  return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-4 rounded-2xl bg-card p-5">
-      <LabeledField
-        label="Pay"
-        footer={
-          <span
-            className={
-              tooMuch
-                ? "body-sm text-(--tone-down)"
-                : "body-sm text-muted-foreground tabular-nums"
-            }
-          >
-            {tooMuch
-              ? "Insufficient USDC balance"
-              : `Balance ${BALANCE.toLocaleString()} USDC`}
-          </span>
-        }
-      >
-        <InputShell
-          interactive
-          className={tooMuch ? "ring-2 ring-(--tone-down)/50" : undefined}
-        >
-          <input
-            aria-label="Pay amount in USDC"
-            inputMode="decimal"
-            placeholder="0.00"
-            className="body min-w-0 flex-1 bg-transparent text-foreground tabular-nums outline-none"
-            value={amount}
-            aria-invalid={tooMuch || undefined}
-            onChange={(e) => setAmount(e.target.value.replace(/[^0-9.]/g, ""))}
-          />
-          <span className="body text-muted-foreground">USDC</span>
-        </InputShell>
-      </LabeledField>
-      <LabeledField
-        label="Receive"
-        footer={
-          <span className="body-sm text-muted-foreground tabular-nums">
-            1 ETH = {ETH_PRICE.toLocaleString()} USDC
-          </span>
-        }
-      >
-        <InputShell>
-          <span className="body flex-1 text-foreground tabular-nums">
-            {(value / ETH_PRICE).toFixed(4)}
-          </span>
-          <span className="body text-muted-foreground">ETH</span>
-        </InputShell>
-      </LabeledField>
-      <Button className="w-full self-stretch" disabled={tooMuch || value === 0}>
-        Buy ETH
-      </Button>
-    </div>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"LabeledField"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Keep a label, its field and supporting text together."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","TradeTicket",{"demo":{"id":"TradeTicket","key":"LabeledField/TradeTicket","title":"Trade ticket","description":"Label above, control in the middle, supporting metadata in the `footer`.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"labeled-field","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LabeledField · Component Library"}],["$","meta","1",{"name":"description","content":"Keep a label, its field and supporting text together."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
-30:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-31:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-32:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-33:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:"ViewportBoundary"
+24:I[2233,[],"$23"]
+25:"MetadataBoundary"
+26:I[2233,[],"$25"]
+27:"$Sreact.suspense"
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/labeled-field-TradeTicket.webp","image"]
+:HL["/gallery/labeled-field-Sizes.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"LabeledField"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Keep a label, its field and supporting text together."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","TradeTicket",{"id":"demo-TradeTicket","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Trade ticket"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"LabeledField — Trade ticket preview","src":"/gallery/labeled-field-TradeTicket.webp"}]]}],["$","section","Sizes",{"id":"demo-Sizes","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Label size and gap"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"LabeledField — Label size and gap preview","src":"/gallery/labeled-field-Sizes.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/input-shell","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"InputShell"}]]}],["$","$Ld",null,{"href":"/components/segmented-control","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ","$L1d"]}],"$L1e"]}]]}]]}],"$L1f"]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"labeled-field","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"LabeledField · Component Library"}],["$","meta","1",{"name":"description","content":"Keep a label, its field and supporting text together."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"uSVP9zzjN6t9dEK7OLq41"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-21:["$","$L1f","Sizes",{"demo":{"id":"Sizes","key":"LabeledField/Sizes","title":"Label size and gap","description":"Small `size` drops the label to `label-xs` for dense tickets; `gap` sets the spacing.","code":"import { InputShell, LabeledField } from \"@/components/ui\";\n\nexport default function LabeledFieldSizes() {\n  return (\n    <div className=\"mx-auto grid w-full max-w-md grid-cols-2 gap-4\">\n      <LabeledField label=\"Leverage\" size=\"md\" gap=\"lg\">\n        <InputShell size=\"md\">\n          <span className=\"body flex-1 text-foreground tabular-nums\">5x</span>\n        </InputShell>\n      </LabeledField>\n      <LabeledField label=\"Liquidation price\" size=\"sm\" gap=\"sm\">\n        <InputShell size=\"md\">\n          <span className=\"body flex-1 text-foreground tabular-nums\">\n            $2,731.40\n          </span>\n        </InputShell>\n      </LabeledField>\n    </div>\n  );\n}"}}]
-22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared app-tier stack for a compact field label with one control or content block beneath it, plus an optional footer."}],"\n",["$","p","p-1",{"children":["Use this before recreating the same ",["$","code","code-0",{"children":"label -> control -> footer"}]," structure inside tickets and dense forms."]}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"A field needs a muted label above its main control."}],"\n",["$","li","li-1",{"children":"The content below the label is a single input shell, preview block, or static surface."}],"\n",["$","li","li-2",{"children":"An optional helper/footer row belongs directly under the field body."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The layout is just a one-line ",["$","code","code-0",{"children":"label / value"}]," summary row. Use ",["$","code","code-1",{"children":"KeyValueRow"}],"."]}],"\n",["$","li","li-1",{"children":"The field needs complex validation chrome, legends, or multiple stacked sub-fields."}],"\n",["$","li","li-2",{"children":"The label is visually hidden or handled by a more specialized primitive."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"label"}],": top label content"]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"footer"}],": optional content rendered after ",["$","code","code-1",{"children":"children"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"gap"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}]]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"labelClassName"}],": local label styling adjustments"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Keep this as a structural primitive. Domain-specific input behavior should stay in the caller."}],"\n",["$","li","li-1",{"children":["Prefer ",["$","code","code-0",{"children":"footer"}]," for supporting metadata instead of hand-rolling another wrapper."]}],"\n",["$","li","li-2",{"children":"If multiple fields always travel together with their own layout, keep that grouping route-private."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L30","pre-0,code-0",{"code":"<LabeledField label=\"Price\">\n  <PriceInput />\n</LabeledField>\n\n<LabeledField label=\"From\" footer={<BalanceRow />}>\n  <AmountInput />\n</LabeledField>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-6",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Repeating ",["$","code","code-0",{"children":"flex flex-col gap-1.5"}]," with the same muted label span across tickets."]}],"\n",["$","li","li-1",{"children":["Using ",["$","code","code-0",{"children":"LabeledField"}]," for full form sections with headers and descriptions."]}],"\n",["$","li","li-2",{"children":["Hiding unrelated layout concerns inside ",["$","code","code-0",{"children":"labelClassName"}],"."]}],"\n"]}]]}]}]
-23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/input-shell","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L31",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"InputShell"}]]}],["$","$L10",null,{"href":"/components/segmented-control","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L31",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SegmentedControl"}]]}]]}]
-24:["$","$L32",null,{"items":[{"id":"demo-TradeTicket","text":"Trade ticket"},{"id":"demo-Sizes","text":"Label size and gap"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"}]}]
-25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-26:["$","$L33",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
-12:300
-34:null
-2f:true
-12:C
-1d:"$undefined"
+1d:["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]
+1e:["$","span",null,{"className":"font-medium text-foreground","children":"SegmentedControl"}]
+1f:["$","$L2b",null,{"items":[{"id":"demo-TradeTicket","text":"Trade ticket"},{"id":"demo-Sizes","text":"Label size and gap"}]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+21:["$","$L2c",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+f:300
+2d:null
+2a:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2e:"$undefined"
-27:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+29:"$undefined"
+22:"$undefined"

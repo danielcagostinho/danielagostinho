@@ -1,94 +1,43 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
-14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-15:I[78000,["7315","$4","494","$14"],"PageTransition"]
-1b:I[12233,[],"OutletBoundary"]
-1c:"$Sreact.suspense"
-1e:"ViewportBoundary"
-1f:I[12233,[],"$1e"]
-21:"MetadataBoundary"
-22:I[12233,[],"$21"]
-24:I[79608,[],"default",1]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+f:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+10:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$f"],"Sidebar"]
+11:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+12:I[8000,["136","$4","494","$11"],"PageTransition"]
+18:I[2233,[],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[2233,[],"$1b"]
+1e:"MetadataBoundary"
+1f:I[2233,[],"$1e"]
+21:I[9608,[],"default",1]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-17:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
-18:[["children",{"s":{"n":"slug","t":"d","k":"simple-token-icon","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
-16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
-11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
-0:{"P":null,"c":["","components","simple-token-icon",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
-25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-17:C
-26:T599,import { SimpleTokenIcon } from "@/components/ui";
-import { TOKENS } from "./data";
-
-const ROWS = [
-  { token: TOKENS.usdc, chain: "Base", amount: "4,210.55", value: "$4,210.55" },
-  {
-    token: TOKENS.eth,
-    chain: "Arbitrum",
-    amount: "1.2840",
-    value: "$4,177.62",
-  },
-  { token: TOKENS.sol, chain: "Solana", amount: "18.40", value: "$3,312.00" },
-  {
-    token: { symbol: "PROMPT", chainId: TOKENS.usdc.chainId },
-    chain: "Base",
-    amount: "12,000",
-    value: "$1,104.00",
-  },
-];
-
-export default function SimpleTokenIconAssetRows() {
-  return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-1 rounded-2xl bg-card p-2">
-      {ROWS.map(({ token, chain, amount, value }) => (
-        <div
-          key={token.symbol}
-          className="flex items-center gap-3 rounded-lg px-3 py-2"
-        >
-          <SimpleTokenIcon token={token} showTooltip={false} />
-          <div className="flex min-w-0 flex-1 flex-col">
-            <span className="body text-foreground">{token.symbol}</span>
-            <span className="text-caption text-muted-foreground">{chain}</span>
-          </div>
-          <div className="flex flex-col items-end">
-            <span className="body text-foreground tabular-nums">{value}</span>
-            <span className="text-caption text-muted-foreground tabular-nums">
-              {amount}
-            </span>
-          </div>
-        </div>
-      ))}
-    </div>
-  );
-}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleTokenIcon"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Display an asset mark with optional context on hover."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","WithChain",{"demo":{"id":"WithChain","key":"SimpleTokenIcon/WithChain","title":"With chain badge","description":"A chainId notches the chain mark into the token circle; hover for \"USDC on Base\".","code":"import { SimpleTokenIcon } from \"@/components/ui\";\nimport { TOKENS } from \"./data\";\n\nexport default function SimpleTokenIconWithChain() {\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-4\">\n      <SimpleTokenIcon token={TOKENS.usdc} />\n      <SimpleTokenIcon token={TOKENS.eth} />\n      <SimpleTokenIcon token={TOKENS.sol} />\n      <SimpleTokenIcon token={TOKENS.hype} />\n      <SimpleTokenIcon token={TOKENS.avax} />\n    </div>\n  );\n}"}}],["$","$L25","Sizes",{"demo":{"id":"Sizes","key":"SimpleTokenIcon/Sizes","title":"Sizes","description":"Small (24px), Large (32px, default) and XL (40px); the badge scales with the icon.","code":"import { SimpleTokenIcon } from \"@/components/ui\";\nimport { IconSize } from \"@/types/sizes\";\nimport { TOKENS } from \"./data\";\n\nexport default function SimpleTokenIconSizes() {\n  return (\n    <div className=\"flex flex-col items-center gap-4\">\n      <div className=\"flex items-center gap-4\">\n        <SimpleTokenIcon token={TOKENS.eth} size={IconSize.Small} />\n        <SimpleTokenIcon token={TOKENS.eth} size={IconSize.Large} />\n        <SimpleTokenIcon token={TOKENS.eth} size={IconSize.XL} />\n      </div>\n      <div className=\"flex items-center gap-4\">\n        <SimpleTokenIcon token={TOKENS.btc} size={IconSize.Small} />\n        <SimpleTokenIcon token={TOKENS.btc} size={IconSize.Large} />\n        <SimpleTokenIcon token={TOKENS.btc} size={IconSize.XL} />\n      </div>\n    </div>\n  );\n}"}}],["$","$L25","AssetRows",{"demo":{"id":"AssetRows","key":"SimpleTokenIcon/AssetRows","title":"In asset rows","description":"Dense rows own their own hover, so the icon's tooltip is turned off. Tokens with no artwork get a monogram.","code":"$26"}}]]]}],"$L27","$L28"]}],"$L29"]}]
-2a:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-2e:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-2f:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-27:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — rendering a token or coin anywhere in ",["$","code","code-0",{"children":"/simple"}]," / ",["$","code","code-1",{"children":"/pro"}],":\nasset rows, the trade ticket header, activity rows, watchlists.\n",["$","strong","strong-1",{"children":"When not to"}]," — a wallet/identity avatar (use ",["$","code","code-2",{"children":"SimpleAvatar"}],"); a bare chain\nglyph with no token (use ",["$","code","code-3",{"children":"SimpleChainBadge"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L2a","pre-0,code-0",{"code":"import { SimpleTokenIcon } from \"@/components/ui\";\nimport { IconSize } from \"@/types/sizes\";\n\n// Token with no chain context — just the artwork + tooltip.\n<SimpleTokenIcon token={{ symbol: \"BTC\", imageUrl: btcUrl }} />\n\n// With a chain → renders the cutout chain badge, and the tooltip reads\n// \"USDC on Base\".\n<SimpleTokenIcon\n  token={{ symbol: \"USDC\", imageUrl: usdcUrl, chainId: 8453 }}\n  size={IconSize.Small}\n/>\n\n// Inside a dense row where the tooltip would fight the row's own:\n<SimpleTokenIcon token={token} showTooltip={false} />","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Also accepts every ",["$","code","code-0",{"children":"TokenImage"}]," prop except ",["$","code","code-1",{"children":"token"}]," and ",["$","code","code-2",{"children":"size"}]," (e.g.\n",["$","code","code-3",{"children":"className"}],"), passed straight through to the image."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"token"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"{ symbol?; imageUrl?: string | null; chainId?: number }"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["The thing to render. ",["$","code","code-0",{"children":"chainId"}]," drives whether a badge appears."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"size"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"IconSize"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"IconSize.Large"}]}],["$","td","td-3",{"children":"Drives both the image and the badge size."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"badgeClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Extra classes on the chain badge wrapper."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"showTooltip"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"true"}]}],["$","td","td-3",{"children":["Set ",["$","code","code-0",{"children":"false"}]," in dense rows / when a parent owns the tooltip."]}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":["No ",["$","code","code-0",{"children":"chainId"}]]}]," → bare ",["$","code","code-0",{"children":"TokenImage"}],", no badge."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["With ",["$","code","code-0",{"children":"chainId"}]]}]," → ",["$","code","code-0",{"children":"SimpleEllipseWithBadge"}]," composes the artwork with a\n",["$","code","code-1",{"children":"SimpleChainBadge"}],"; the tooltip gains the chain's abbreviated name."]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":["$","code","code-0",{"children":"showTooltip={false}"}]}]," → the icon content is returned without the ",["$","code","code-0",{"children":"Tooltip"}],"\nwrapper."]}],"\n"]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n","$L2b","\n","$L2c","\n","$L2d"]}]}]
-28:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/token-chip","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L2e",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"TokenChip"}]]}],["$","$L10",null,{"href":"/components/simple-chain-badge","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L2e",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleChainBadge"}]]}]]}]
-29:["$","$L2f",null,{"items":[{"id":"demo-WithChain","text":"With chain badge"},{"id":"demo-Sizes","text":"Sizes"},{"id":"demo-AssetRows","text":"In asset rows"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-2b:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Chain details come from ",["$","code","code-0",{"children":"getChainDetails(chainId)"}],"; an unknown chain id falls\nback to no badge and a token-only tooltip."]}],"\n",["$","li","li-1",{"children":["The tooltip uses the shared ",["$","code","code-0",{"children":"Tooltip"}]," (",["$","code","code-1",{"children":"side=\"top\""}],", ",["$","code","code-2",{"children":"TooltipSize.Sm"}],")."]}],"\n",["$","li","li-2",{"children":["This is a sibling-dependent primitive: it imports ",["$","code","code-0",{"children":"SimpleChainBadge"}]," and\n",["$","code","code-1",{"children":"SimpleEllipseWithBadge"}]," from the ",["$","code","code-2",{"children":"ui/"}]," root (",["$","code","code-3",{"children":"../"}],"), so those stay at the\n",["$","code","code-4",{"children":"ui/"}]," top level, not nested under this component's directory."]}],"\n"]}]
-2c:["$","h2","h2-4",{"id":"related","children":"Related"}]
-2d:["$","p","p-2",{"children":[["$","$L10","a-0",{"href":"/components/simple-chain-badge","children":"SimpleChainBadge"}]," · ",["$","$L10","a-1",{"href":"/components/simple-ellipse-with-badge","children":"SimpleEllipseWithBadge"}]," · ",["$","$L10","a-2",{"href":"/components/simple-avatar","children":"SimpleAvatar"}]]}]
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-30:I[73244,[],"IconMark"]
-1d:null
-23:[["$","title","0",{"children":"SimpleTokenIcon · Component Library"}],["$","meta","1",{"name":"description","content":"Display an asset mark with optional context on hover."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L30","3",{}]]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"simple-token-icon","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+e:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L10",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L12",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","components","simple-token-icon",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uSVP9zzjN6t9dEK7OLq41"}
+22:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+:HL["/gallery/simple-token-icon-WithChain.webp","image"]
+:HL["/gallery/simple-token-icon-Sizes.webp","image"]
+:HL["/gallery/simple-token-icon-AssetRows.webp","image"]
+14:C
+17:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleTokenIcon"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Display an asset mark with optional context on hover."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","WithChain",{"id":"demo-WithChain","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"With chain badge"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleTokenIcon — With chain badge preview","src":"/gallery/simple-token-icon-WithChain.webp"}]]}],["$","section","Sizes",{"id":"demo-Sizes","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Sizes"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleTokenIcon — Sizes preview","src":"/gallery/simple-token-icon-Sizes.webp"}]]}],["$","section","AssetRows",{"id":"demo-AssetRows","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"In asset rows"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleTokenIcon — In asset rows preview","src":"/gallery/simple-token-icon-AssetRows.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/token-chip","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"TokenChip"}]]}],["$","$Ld",null,{"href":"/components/simple-chain-badge","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleChainBadge"}]]}]]}]]}],["$","$L23",null,{"items":[{"id":"demo-WithChain","text":"With chain badge"},{"id":"demo-Sizes","text":"Sizes"},{"id":"demo-AssetRows","text":"In asset rows"}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[3244,[],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"SimpleTokenIcon · Component Library"}],["$","meta","1",{"name":"description","content":"Display an asset mark with optional context on hover."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L24","3",{}]]

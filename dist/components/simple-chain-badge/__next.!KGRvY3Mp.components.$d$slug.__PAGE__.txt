@@ -1,119 +1,53 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-28:"ViewportBoundary"
-29:I[12233,[],"$28"]
-2a:"MetadataBoundary"
-2b:I[12233,[],"$2a"]
-2c:"$Sreact.suspense"
-2d:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T40b,import { SimpleChainBadge } from "@/components/ui";
-import { ChainId } from "@/data/enums/ChainId";
-
-export default function SimpleChainBadgeVariants() {
-  return (
-    <div className="mx-auto grid w-fit grid-cols-[auto_auto_auto] items-center gap-x-6 gap-y-3">
-      <span />
-      <span className="text-caption text-muted-foreground">brand</span>
-      <span className="text-caption text-muted-foreground">subdued</span>
-      <span className="body text-foreground">Solana</span>
-      <SimpleChainBadge
-        chainId={ChainId.Solana}
-        className="size-6 rounded-md"
-      />
-      <SimpleChainBadge
-        chainId={ChainId.Solana}
-        variant="subdued"
-        className="size-6 rounded-md"
-      />
-      <span className="body text-foreground">Robinhood</span>
-      <SimpleChainBadge
-        chainId={ChainId.Robinhood}
-        className="size-6 rounded-md"
-      />
-      <SimpleChainBadge
-        chainId={ChainId.Robinhood}
-        variant="subdued"
-        className="size-6 rounded-md"
-      />
-    </div>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleChainBadge"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Identify a network with a consistently sized mark."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Brand",{"demo":{"id":"Brand","key":"SimpleChainBadge/Brand","title":"Chain marks","description":"Sized entirely by className. Solana and Robinhood use hand-tuned tiles; every other chain falls back to the registry icon.","code":"import { SimpleChainBadge } from \"@/components/ui\";\nimport { ChainId } from \"@/data/enums/ChainId\";\n\nconst CHAINS = [\n  { id: ChainId.EthereumMainnet, name: \"Ethereum\" },\n  { id: ChainId.Base, name: \"Base\" },\n  { id: ChainId.Arbitrum, name: \"Arbitrum\" },\n  { id: ChainId.Solana, name: \"Solana\" },\n  { id: ChainId.Robinhood, name: \"Robinhood\" },\n  { id: ChainId.HyperEvm, name: \"HyperEVM\" },\n  { id: ChainId.Avalanche, name: \"Avalanche\" },\n];\n\nexport default function SimpleChainBadgeBrand() {\n  return (\n    <div className=\"flex flex-wrap items-start justify-center gap-5\">\n      {CHAINS.map(({ id, name }) => (\n        <div key={id} className=\"flex w-16 flex-col items-center gap-2\">\n          <SimpleChainBadge\n            chainId={id}\n            className=\"size-8 overflow-hidden rounded-lg\"\n          />\n          <span className=\"text-caption text-muted-foreground\">{name}</span>\n        </div>\n      ))}\n    </div>\n  );\n}"}}],["$","$L1f","Variants",{"demo":{"id":"Variants","key":"SimpleChainBadge/Variants","title":"Brand and subdued","description":"subdued is the pre-muted tile beside a symbol in feed rows; only featured chains have a muted version.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"simple-chain-badge","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleChainBadge · Component Library"}],["$","meta","1",{"name":"description","content":"Identify a network with a consistently sized mark."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
-31:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-36:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-37:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-38:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+22:"ViewportBoundary"
+23:I[2233,[],"$22"]
+24:"MetadataBoundary"
+25:I[2233,[],"$24"]
+26:"$Sreact.suspense"
+27:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/simple-chain-badge-Brand.webp","image"]
+:HL["/gallery/simple-chain-badge-Variants.webp","image"]
+:HL["/gallery/simple-chain-badge-InChip.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleChainBadge"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Identify a network with a consistently sized mark."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Brand",{"id":"demo-Brand","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Chain marks"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleChainBadge — Chain marks preview","src":"/gallery/simple-chain-badge-Brand.webp"}]]}],["$","section","Variants",{"id":"demo-Variants","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Brand and subdued"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleChainBadge — Brand and subdued preview","src":"/gallery/simple-chain-badge-Variants.webp"}]]}],["$","section","InChip",{"id":"demo-InChip","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Beside a symbol"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleChainBadge — Beside a symbol preview","src":"/gallery/simple-chain-badge-InChip.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/simple-token-icon","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleTokenIcon"}]]}],"$L1d"]}]]}],"$L1e"]}],["$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"simple-chain-badge","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleChainBadge · Component Library"}],["$","meta","1",{"name":"description","content":"Identify a network with a consistently sized mark."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L27","3",{}]]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$f"}},"u":"$@29","b":"uSVP9zzjN6t9dEK7OLq41"}
+2a:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2b:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-30:T407,import { SimpleChainBadge } from "@/components/ui";
-import { ChainId } from "@/data/enums/ChainId";
-
-export default function SimpleChainBadgeInChip() {
-  return (
-    <div className="flex flex-wrap items-center justify-center gap-2">
-      <span className="body inline-flex items-center gap-1.5 rounded-full bg-surface-3 py-1 pr-3 pl-1.5 text-foreground">
-        <SimpleChainBadge
-          chainId={ChainId.Solana}
-          variant="subdued"
-          className="size-4 rounded"
-        />
-        Solana
-      </span>
-      <span className="body inline-flex items-center gap-1.5 rounded-full bg-surface-3 py-1 pr-3 pl-1.5 text-foreground">
-        <SimpleChainBadge chainId={ChainId.Base} className="size-4 rounded" />
-        Base
-      </span>
-      <span className="body inline-flex items-center gap-1.5 rounded-full bg-surface-3 py-1 pr-3 pl-1.5 text-foreground">
-        <SimpleChainBadge
-          chainId={ChainId.Arbitrum}
-          className="size-4 rounded"
-        />
-        Arbitrum
-      </span>
-    </div>
-  );
-}21:["$","$L1f","InChip",{"demo":{"id":"InChip","key":"SimpleChainBadge/InChip","title":"Beside a symbol","description":"The mark is aria-hidden, so the chain is always named in adjacent text.","code":"$30"}}]
-22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — rendering a chain glyph anywhere in ",["$","code","code-0",{"children":"/simple"}]," and ",["$","code","code-1",{"children":"/pro"}],":\ntoken-icon badges, chip glyphs, chain-card art, feed-row marks.\n",["$","strong","strong-1",{"children":"When not to"}]," — a wallet identity (use ",["$","code","code-2",{"children":"SimpleAvatar"}],"); a token logo (use\n",["$","code","code-3",{"children":"SimpleTokenIcon"}],"); when the chain name must be conveyed to assistive tech (this\nmark is ",["$","code","code-4",{"children":"aria-hidden"}]," — name the chain in adjacent text)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L31","pre-0,code-0",{"code":"import { SimpleChainBadge } from \"@/components/ui\";\nimport { ChainId } from \"@/data/enums/ChainId\";\n\n// Brand tile — token-icon badge, chain card.\n<SimpleChainBadge chainId={ChainId.Solana} className=\"size-5\" />\n\n// Subdued tile — the pre-muted mark beside a symbol in a feed row or chip.\n<SimpleChainBadge chainId={chain.id} variant=\"subdued\" className=\"size-4\" />","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["Size is set entirely via ",["$","code","code-0",{"children":"className"}]," — the component applies no intrinsic\ndimensions."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"chainId"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Chain to render. Matched against the featured ",["$","code","code-0",{"children":"MARKS"}]," map; otherwise falls back to the registry icon."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"variant"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"brand\" | \"subdued\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"brand\""}]}],["$","td","td-3",{"children":[["$","code","code-0",{"children":"brand"}]," = full-tone tile; ",["$","code","code-1",{"children":"subdued"}]," = pre-muted list tile."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Sizing + layout. Featured tiles also get ",["$","code","code-0",{"children":"object-cover"}],"."]}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":["$","code","code-0",{"children":"brand"}]}]," — the full-color chain tile. Featured chains (Solana, Robinhood)\nuse a dedicated ",["$","code","code-0",{"children":"*-chain.svg"}],"; others fall back to the registry ",["$","code","code-1",{"children":"IconComponent"}],"."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":["$","code","code-0",{"children":"subdued"}]}]," — a pre-muted ",["$","code","code-0",{"children":"*-list-badge.svg"}]," for feed rows and chips.\nFallback chains render the same registry icon as ",["$","code","code-1",{"children":"brand"}]," (there is no muted\nregistry variant)."]}],"\n"]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Featured marks are keyed by ",["$","code","code-0",{"children":"ChainId"}]," in a ",["$","code","code-1",{"children":"MARKS"}]," record of two tones; only\nSolana and Robinhood are currently featured. Add a chain by dropping its two\nSVGs in this component's colocated ",["$","code","code-2",{"children":"./assets/"}]," folder and registering both tones."]}],"\n","$L32","\n","$L33","\n"]}],"\n","$L34","\n","$L35"]}]}]
-23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/simple-token-icon","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L36",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleTokenIcon"}]]}],["$","$L10",null,{"href":"/components/simple-ellipse-with-badge","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L36",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleEllipseWithBadge"}]]}]]}]
-24:["$","$L37",null,{"items":[{"id":"demo-Brand","text":"Chain marks"},{"id":"demo-Variants","text":"Brand and subdued"},{"id":"demo-InChip","text":"Beside a symbol"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-26:["$","$L38",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@39"}]}]
-12:300
-32:["$","li","li-1",{"children":["SVGs are imported with the ",["$","code","code-0",{"children":"?url"}]," suffix and rendered as ",["$","code","code-1",{"children":"<img>"}]," with empty\n",["$","code","code-2",{"children":"alt"}]," + ",["$","code","code-3",{"children":"aria-hidden"}]," — purely decorative."]}]
-33:["$","li","li-2",{"children":["The fallback path calls ",["$","code","code-0",{"children":"getChainDetails(chainId)"}]," and renders its\n",["$","code","code-1",{"children":"IconComponent"}],", so any chain the shared registry knows still gets a glyph."]}]
-34:["$","h2","h2-4",{"id":"related","children":"Related"}]
-35:["$","p","p-2",{"children":[["$","$L10","a-0",{"href":"/components/simple-token-icon","children":"SimpleTokenIcon"}]," · ",["$","$L10","a-1",{"href":"/components/simple-avatar","children":"SimpleAvatar"}]," · ",["$","$L10","a-2",{"href":"/components/simple-ellipse-with-badge","children":"SimpleEllipseWithBadge"}]]}]
-39:null
-2f:true
-12:C
-1d:"$undefined"
+1d:["$","$Ld",null,{"href":"/components/simple-ellipse-with-badge","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleEllipseWithBadge"}]]}]
+1e:["$","$L2a",null,{"items":[{"id":"demo-Brand","text":"Chain marks"},{"id":"demo-Variants","text":"Brand and subdued"},{"id":"demo-InChip","text":"Beside a symbol"}]}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+20:["$","$L2b",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+f:300
+2c:null
+29:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2e:"$undefined"
-27:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+28:"$undefined"
+21:"$undefined"

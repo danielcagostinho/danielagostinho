@@ -1,85 +1,54 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-27:"ViewportBoundary"
-28:I[12233,[],"$27"]
-29:"MetadataBoundary"
-2a:I[12233,[],"$29"]
-2b:"$Sreact.suspense"
-2c:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T465,import { Kbd, KbdGroup } from "@/components/ui";
-
-export default function KbdShortcutList() {
-  return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-3 rounded-2xl bg-card p-5">
-      <div className="flex items-center justify-between">
-        <span className="body text-foreground">Navigate results</span>
-        <span className="inline-flex items-center gap-1.5">
-          <Kbd size="md">↑</Kbd>
-          <Kbd size="md">↓</Kbd>
-        </span>
-      </div>
-      <div className="flex items-center justify-between">
-        <span className="body text-foreground">Open trade ticket</span>
-        <Kbd size="md">T</Kbd>
-      </div>
-      <div className="flex items-center justify-between">
-        <span className="body text-foreground">Toggle Pro mode</span>
-        <KbdGroup ariaLabel="Toggle Pro mode: Shift P">
-          <Kbd size="md">Shift</Kbd>
-          <Kbd size="md">P</Kbd>
-        </KbdGroup>
-      </div>
-      <div className="flex items-center justify-between">
-        <span className="body text-foreground">Close</span>
-        <Kbd size="md">Esc</Kbd>
-      </div>
-    </div>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Kbd"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Show a shortcut using the visual language of keyboard keys."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Shortcut",{"demo":{"id":"Shortcut","key":"Kbd/Shortcut","title":"Search hint","description":"Wrap a multi-key shortcut in KbdGroup so it reads as one command.","code":"import { Search } from \"lucide-react\";\nimport { Kbd, KbdGroup } from \"@/components/ui\";\n\nexport default function KbdShortcut() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-sm items-center gap-2 rounded-xl bg-surface-2 px-3 py-2.5\">\n      <Search aria-hidden className=\"size-4 text-muted-foreground\" />\n      <span className=\"body flex-1 text-muted-foreground\">\n        Search tokens, paths, agents\n      </span>\n      <KbdGroup ariaLabel=\"Open command palette: Command K\">\n        <Kbd>⌘</Kbd>\n        <Kbd>K</Kbd>\n      </KbdGroup>\n    </div>\n  );\n}"}}],["$","$L1f","Sizes",{"demo":{"id":"Sizes","key":"Kbd/Sizes","title":"Sizes","description":"sm is the hint chip beside inputs; md is the ringed key for shortcut listings.","code":"import { Kbd } from \"@/components/ui\";\n\nexport default function KbdSizes() {\n  return (\n    <div className=\"flex flex-col items-center gap-4\">\n      <div className=\"flex items-center gap-1.5\">\n        <Kbd>esc</Kbd>\n        <Kbd>↵</Kbd>\n        <Kbd>⌘</Kbd>\n        <Kbd mono>/</Kbd>\n      </div>\n      <div className=\"flex items-center gap-1.5\">\n        <Kbd size=\"md\">Esc</Kbd>\n        <Kbd size=\"md\">Enter</Kbd>\n        <Kbd size=\"md\">⌘</Kbd>\n        <Kbd size=\"md\" mono>\n          /\n        </Kbd>\n      </div>\n    </div>\n  );\n}"}}],["$","$L1f","ShortcutList",{"demo":{"id":"ShortcutList","key":"Kbd/ShortcutList","title":"Shortcut listing","code":"$20"}}]]]}],"$L21","$L22"]}],"$L23"]}],["$L24"],"$L25"]}],"p":"$@26","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"kbd","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kbd · Component Library"}],["$","meta","1",{"name":"description","content":"Show a shortcut using the visual language of keyboard keys."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2c","3",{}]]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$12"}},"u":"$@2e","b":"DyzcWXkAy2FWEMcqkWrLu"}
-2f:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-30:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-31:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-32:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:"ViewportBoundary"
+24:I[2233,[],"$23"]
+25:"MetadataBoundary"
+26:I[2233,[],"$25"]
+27:"$Sreact.suspense"
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/kbd-Shortcut.webp","image"]
+:HL["/gallery/kbd-Sizes.webp","image"]
+:HL["/gallery/kbd-ShortcutList.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Data display"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Kbd"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Show a shortcut using the visual language of keyboard keys."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Shortcut",{"id":"demo-Shortcut","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Search hint"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Kbd — Search hint preview","src":"/gallery/kbd-Shortcut.webp"}]]}],["$","section","Sizes",{"id":"demo-Sizes","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Sizes"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Kbd — Sizes preview","src":"/gallery/kbd-Sizes.webp"}]]}],["$","section","ShortcutList",{"id":"demo-ShortcutList","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Shortcut listing"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Kbd — Shortcut listing preview","src":"/gallery/kbd-ShortcutList.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/status-dot","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"StatusDot"}]]}],["$","$Ld",null,{"href":"/components/token-chip","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":["$L1d","$L1e"]}]]}]]}],"$L1f"]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"kbd","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Kbd · Component Library"}],["$","meta","1",{"name":"description","content":"Show a shortcut using the visual language of keyboard keys."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"uSVP9zzjN6t9dEK7OLq41"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-21:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared keyboard shortcut cap for command surfaces, search affordances, and compact key hints."}],"\n",["$","p","p-1",{"children":["Use this before recreating another dark rounded ",["$","code","code-0",{"children":"⌘K"}],", ",["$","code","code-1",{"children":"esc"}],", or arrow-key label inline."]}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["The content is a short keyboard hint like ",["$","code","code-0",{"children":"⌘K"}],", ",["$","code","code-1",{"children":"esc"}],", ",["$","code","code-2",{"children":"↑"}],", ",["$","code","code-3",{"children":"↓"}],", or ",["$","code","code-4",{"children":"↵"}],"."]}],"\n",["$","li","li-1",{"children":"The surface is passive and instructional."}],"\n",["$","li","li-2",{"children":["You need denser treatment than ",["$","code","code-0",{"children":"Badge"}]," or ",["$","code","code-1",{"children":"Pill"}],"."]}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The label is a status or metadata tag. Use ",["$","code","code-0",{"children":"Badge"}]," or ",["$","code","code-1",{"children":"Pill"}],"."]}],"\n",["$","li","li-1",{"children":["The surface is interactive. Use ",["$","code","code-0",{"children":"Button"}],", ",["$","code","code-1",{"children":"ChipButton"}],", or another control."]}],"\n",["$","li","li-2",{"children":["The content is code, logs, or rich technical output. Use ",["$","code","code-0",{"children":"CodeBlock"}]," or a route-private surface."]}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"mono"}],": opt into monospace when the surrounding layout wants that look"]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"KbdGroup"}],": grouped shortcut wrapper with an accessible name for combinations like ",["$","code","code-1",{"children":"⌘K"}]]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Keep the content very short."}],"\n",["$","li","li-1",{"children":["Prefer one ",["$","code","code-0",{"children":"Kbd"}]," per key rather than smashing unrelated shortcuts together."]}],"\n",["$","li","li-2",{"children":["For multi-key shortcuts like ",["$","code","code-0",{"children":"⌘K"}]," or ",["$","code","code-1",{"children":"Ctrl+Shift+P"}],", wrap the keys in ",["$","code","code-2",{"children":"KbdGroup"}],"."]}],"\n",["$","li","li-3",{"children":["For multi-key hints like arrow navigation, render multiple ",["$","code","code-0",{"children":"Kbd"}],"s with text beside them."]}],"\n"]}],"\n",["$","h2","h2-5",{"id":"accessibility","children":"Accessibility"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"Kbd"}]," uses the semantic ",["$","code","code-1",{"children":"<kbd>"}]," element."]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"KbdGroup"}]," should carry the accessible shortcut name when multiple keys form one command."]}],"\n",["$","li","li-2",{"children":"Keep the visible key text short and literal."}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L2f","pre-0,code-0",{"code":"<KbdGroup ariaLabel=\"Open command palette: Command K\">\n  <Kbd>⌘</Kbd>\n  <Kbd>K</Kbd>\n</KbdGroup>\n\n<span className=\"inline-flex items-center gap-1.5\">\n  <Kbd>↑</Kbd>\n  <Kbd>↓</Kbd>\n  Navigate\n</span>","lang":"tsx","className":"my-4"}]]}]}]
-22:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/status-dot","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L30",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"StatusDot"}]]}],["$","$L10",null,{"href":"/components/token-chip","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L30",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"TokenChip"}]]}]]}]
-23:["$","$L31",null,{"items":[{"id":"demo-Shortcut","text":"Search hint"},{"id":"demo-Sizes","text":"Sizes"},{"id":"demo-ShortcutList","text":"Shortcut listing"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"composition-rules","text":"Composition Rules"},{"id":"accessibility","text":"Accessibility"},{"id":"common-patterns","text":"Common Patterns"}]}]
-24:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-25:["$","$L32",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@33"}]}]
-12:300
-33:null
-2e:true
-12:C
-1d:"$undefined"
+1d:["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}]
+1e:["$","span",null,{"className":"font-medium text-foreground","children":"TokenChip"}]
+1f:["$","$L2b",null,{"items":[{"id":"demo-Shortcut","text":"Search hint"},{"id":"demo-Sizes","text":"Sizes"},{"id":"demo-ShortcutList","text":"Shortcut listing"}]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+21:["$","$L2c",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+f:300
+2d:null
+2a:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2d:"$undefined"
-26:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+29:"$undefined"
+22:"$undefined"

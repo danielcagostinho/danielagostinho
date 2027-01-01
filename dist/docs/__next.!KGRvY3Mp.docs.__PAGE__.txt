@@ -1,60 +1,41 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/8101-1d6cbe322806fa98.js"
-f:"static/chunks/app/(docs)/docs/page-60a7f38420eb8ec6.js"
-10:I[60989,["2658","$2","989","$3","8101","$e","1785","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-2c:"ViewportBoundary"
-2d:I[12233,[],"$2c"]
-2e:"MetadataBoundary"
-2f:I[12233,[],"$2e"]
-30:"$Sreact.suspense"
-31:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Getting started"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Introduction"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":["The Wayfinder UI collection includes ",84," components,"," ",69," with engineering notes."]}]}]]}],["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"what-this-is","children":"What this is"}],"\n",["$","p","p-0",{"children":"At Wayfinder, our team used the same design tokens across the consumer app, the professional workspace and the marketing site. I built this interactive reference to show how those shared components behave."}],"\n",["$","p","p-1",{"children":"I isolated the UI from the services it depends on. Local stand-ins handle sign-in, routing and network metadata. All balances and activity are examples. No wallet connection or account is required."}],"\n",["$","h2","h2-1",{"id":"my-role","children":"My role"}],"\n",["$","p","p-2",{"children":"On the product team, I led a migration that moved business logic out of page components and into feature modules. For example, an asset page and an order form used separate copies of the same balance request. I moved the request and cache key into one TanStack Query definition. The two screens could then share a cache entry without keeping two implementations in sync."}],"\n",["$","p","p-3",{"children":["This playground focuses on the reusable UI layer. The chart on the ",["$","$L10","a-0",{"href":"/library/","children":"homepage"}]," shows that separation on a smaller scale. The panel owns the date range and derives both the total and the bars from the same rows. The individual components only need their values and callbacks."]}],"\n",["$","h2","h2-2",{"id":"inside-the-playground","children":"Inside the playground"}],"\n",["$","p","p-4",{"children":"A build script reads the example files and the Markdown beside the components. It generates a registry that pairs each preview with its own source. When I edit an example, the code tab changes with it."}],"\n","$L1d","\n","$L1e","\n","$L1f","\n","$L20","\n","$L21","\n","$L22","\n","$L23","\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28"]}]]}],"$L29"]}],null,"$L2a"]}],"p":"$@2b","v":null,"s":"$12"}}]]
-19:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Introduction · Component Library"}],["$","meta","1",{"name":"description","content":"A production design system for a numbers-first onchain finance app: live examples, source and engineering docs."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L31","3",{}]]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$12"}},"u":"$@33","b":"DyzcWXkAy2FWEMcqkWrLu"}
-34:I[79079,["2658","$2","989","$3","8101","$e","1785","$f"],"CodeView"]
-35:I[25028,["2658","$2","989","$3","8101","$e","1785","$f"],"Toc"]
-36:I[12233,[],"OutletBoundary"]
-1d:["$","p","p-5",{"children":["Try ",["$","$L10","a-0",{"href":"/components/mount-on-first-open","children":"MountOnFirstOpen"}]," to see how a draft survives closing a panel, or ",["$","$L10","a-1",{"href":"/components/animated-number","children":"AnimatedNumber"}]," to see how digits move independently."]}]
-1e:["$","h2","h2-3",{"id":"stack","children":"Stack"}]
-1f:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"React 19"}]," with the React Compiler for automatic memoization"]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Tailwind CSS v4"}],", with every token declared in CSS and mapped through ",["$","code","code-0",{"children":"@theme inline"}]]}],"\n",["$","li","li-2",{"children":[["$","strong","strong-0",{"children":"Base UI"}]," and ",["$","strong","strong-1",{"children":"Radix"}]," for accessible headless behaviour (dialogs, menus, tooltips)"]}],"\n",["$","li","li-3",{"children":[["$","strong","strong-0",{"children":"class-variance-authority"}]," for typed variants, merged through a project-aware ",["$","code","code-0",{"children":"tailwind-merge"}]]}],"\n",["$","li","li-4",{"children":[["$","strong","strong-0",{"children":"Framer Motion"}]," for the few choreographed entrances, gated on ",["$","code","code-0",{"children":"prefers-reduced-motion"}]]}],"\n"]}]
-20:["$","h2","h2-4",{"id":"component-structure","children":"Component structure"}]
-21:["$","p","p-6",{"children":"The component folders contain the source and exports. Many also include a Markdown guide. The doc is the single source of truth for when to use it, its props, and the implementation details a future maintainer needs. The component pages on this site render those docs directly."}]
-22:["$","$L34","pre-0,code-0",{"code":"components/ui/\n  Button/\n    Button.tsx     ← the component\n    Button.md      ← its doc, rendered on this site\n    index.ts       ← re-export\n  _lib/            ← helpers shared by several components\n  index.ts         ← the one barrel: @/components/ui","lang":"tsx","className":"my-4"}]
-23:["$","h2","h2-5",{"id":"usage","children":"Usage"}]
-24:["$","$L34","pre-1,code-0",{"code":"import { SimpleButton, SimpleCard, StatRow } from \"@/components/ui\";\n\nexport function BalanceCard() {\n  return (\n    <SimpleCard>\n      <StatRow stats={[{ label: \"Balance\", value: \"$12,480.22\" }]} />\n      <SimpleButton>Deposit</SimpleButton>\n    </SimpleCard>\n  );\n}","lang":"tsx","className":"my-4"}]
-25:["$","h2","h2-6",{"id":"two-tiers","children":"Two tiers"}]
-26:["$","p","p-7",{"children":"The library grew alongside the product, so it has two tiers that share tokens:"}]
-27:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":[["$","strong","strong-0",{"children":"Base primitives"}]," (",["$","code","code-0",{"children":"Button"}],", ",["$","code","code-1",{"children":"Card"}],", ",["$","code","code-2",{"children":"Tabs"}],", ",["$","code","code-3",{"children":"Tooltip"}],", …) are the marketing and shared-surface layer."]}],"\n",["$","li","li-1",{"children":[["$","strong","strong-0",{"children":"Simple components"}]," (",["$","code","code-0",{"children":"SimpleButton"}],", ",["$","code","code-1",{"children":"SimpleCard"}],", ",["$","code","code-2",{"children":"SimpleBottomSheet"}],", …) are the consumer-app layer, tuned for touch, density and the app's motion physics. Most are thin presets over a base primitive."]}],"\n"]}]
-28:["$","p","p-8",{"children":["Component docs refer to the product's surfaces by route: ",["$","strong","strong-0",{"children":["$","code","code-0",{"children":"/simple"}]}]," is the consumer app, ",["$","strong","strong-1",{"children":["$","code","code-0",{"children":"/pro"}]}]," is the trading workspace, and the marketing site lives outside both."]}]
-29:["$","$L35",null,{"items":[{"id":"what-this-is","text":"What this is"},{"id":"my-role","text":"My role"},{"id":"inside-the-playground","text":"Inside the playground"},{"id":"stack","text":"Stack"},{"id":"component-structure","text":"Component structure"},{"id":"usage","text":"Usage"},{"id":"two-tiers","text":"Two tiers"}]}]
-2a:["$","$L36",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-12:300
-37:null
-33:true
-12:C
-1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-32:"$undefined"
-2b:"$undefined"
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/docs/page-da3a575e4632bba7.js"
+d:I[989,["989","$3","785","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1a:I[2233,[],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[2233,[],"$1e"]
+20:"MetadataBoundary"
+21:I[2233,[],"$20"]
+22:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+f:X
+18:X
+18:C
+19:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"doc-prose max-w-2xl","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Wayfinder"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"My role & build notes"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Our team shared a visual language across the consumer app, professional workspace and marketing site. This gallery shows the React components we used to build those screens."}]}]]}],["$","h2",null,{"children":"One balance across two screens"}],["$","p",null,{"children":"I led a migration that moved business logic out of pages and into feature modules. The asset page and order form each had their own balance request. I moved the request and cache key into a single TanStack Query definition so both screens could share a cache entry."}],["$","h2",null,{"children":"How the pieces fit together"}],["$","p",null,{"children":["In the ",["$","$Ld",null,{"href":"/library/","children":"activity panel"}],", the selected date range drives both the total and the bars. The panel calculates both from the same rows, so changing the range keeps the two in sync."]}],["$","p",null,{"children":"These images use sample data and are shared with permission for display only. No reuse or redistribution."}],["$","$Ld",null,{"href":"/components/","children":"Browse the gallery →"}]]}],null,["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$f"}}]]
+16:[["children",{"s":"docs","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Introduction · Component Library"}],["$","meta","1",{"name":"description","content":"A visual gallery of Wayfinder UI components, shared with permission."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L22","3",{}]]}]}],null]}],null]}],"p":"$@23","v":null,"s":"$f"}},"u":"$@24","b":"uSVP9zzjN6t9dEK7OLq41"}
+1c:null
+f:300
+24:true
+f:C
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+23:"$undefined"
+1d:"$undefined"

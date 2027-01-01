@@ -1,234 +1,43 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
-14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-15:I[78000,["7315","$4","494","$14"],"PageTransition"]
-1b:I[12233,[],"OutletBoundary"]
-1c:"$Sreact.suspense"
-1e:"ViewportBoundary"
-1f:I[12233,[],"$1e"]
-21:"MetadataBoundary"
-22:I[12233,[],"$21"]
-24:I[79608,[],"default",1]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+f:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+10:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$f"],"Sidebar"]
+11:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+12:I[8000,["136","$4","494","$11"],"PageTransition"]
+18:I[2233,[],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[2233,[],"$1b"]
+1e:"MetadataBoundary"
+1f:I[2233,[],"$1e"]
+21:I[9608,[],"default",1]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-17:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
-18:[["children",{"s":{"n":"slug","t":"d","k":"toast","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
-16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
-11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
-0:{"P":null,"c":["","components","toast",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
-25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-17:C
-26:T50f,import {
-  ButtonSize,
-  ButtonVariant,
-  SimpleButton,
-  ToastProvider,
-  useToast,
-} from "@/components/ui";
-
-export default function ToastVariants() {
-  return (
-    <ToastProvider>
-      <Triggers />
-    </ToastProvider>
-  );
-}
-
-function Triggers() {
-  const toast = useToast();
-
-  return (
-    <div className="flex flex-wrap justify-center gap-2">
-      <SimpleButton
-        variant={ButtonVariant.Secondary}
-        size={ButtonSize.Sm}
-        onClick={() =>
-          toast.show({
-            title: "Price alert set",
-            description: "We'll notify you when ETH crosses $3,600.",
-          })
-        }
-      >
-        Neutral
-      </SimpleButton>
-      <SimpleButton
-        variant={ButtonVariant.Secondary}
-        size={ButtonSize.Sm}
-        onClick={() =>
-          toast.success("Rewards claimed", {
-            description: "+42.18 USDC added to your balance.",
-          })
-        }
-      >
-        Success
-      </SimpleButton>
-      <SimpleButton
-        variant={ButtonVariant.Secondary}
-        size={ButtonSize.Sm}
-        onClick={() =>
-          toast.error("Swap failed", {
-            description:
-              "Price moved beyond your 0.5% slippage. Nothing was spent.",
-          })
-        }
-      >
-        Error
-      </SimpleButton>
-    </div>
-  );
-}27:T40c,import { useState } from "react";
-import {
-  ButtonVariant,
-  SimpleButton,
-  ToastProvider,
-  useToast,
-} from "@/components/ui";
-
-export default function ToastWithAction() {
-  return (
-    <ToastProvider>
-      <QueueWithdrawal />
-    </ToastProvider>
-  );
-}
-
-function QueueWithdrawal() {
-  const toast = useToast();
-  const [queued, setQueued] = useState(0);
-
-  const queue = () => {
-    setQueued((n) => n + 1);
-    toast.show({
-      title: "Withdrawal queued",
-      description: "2,500 USDC leaves the vault at the next epoch.",
-      timeout: 8000,
-      action: {
-        label: "Undo",
-        onClick: () => setQueued((n) => Math.max(0, n - 1)),
-      },
-    });
-  };
-
-  return (
-    <div className="flex flex-col items-center gap-3 [&>*]:self-center">
-      <SimpleButton variant={ButtonVariant.Secondary} onClick={queue}>
-        Queue withdrawal
-      </SimpleButton>
-      <p className="label-xs text-muted-foreground tabular-nums">
-        {queued} withdrawal{queued === 1 ? "" : "s"} queued
-      </p>
-    </div>
-  );
-}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Feedback"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Toast"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Show temporary feedback with an optional follow-up action."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Variants",{"demo":{"id":"Variants","key":"Toast/Variants","title":"Variants","description":"Neutral, success and error. Toasts stack in the bottom-right corner; hover the stack to expand it, swipe or press the X to dismiss.","code":"$26"}}],["$","$L25","WithAction",{"demo":{"id":"WithAction","key":"Toast/WithAction","title":"With an action","description":"`action` renders a button inside the toast; clicking it runs your handler and dismisses the toast.","code":"$27"}}],"$L28"]]}],"$L29","$L2a"]}],"$L2b"]}]
-2d:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-3f:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-40:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-2c:T722,import { useState } from "react";
-import { SimpleButton, ToastProvider, useToast } from "@/components/ui";
-
-export default function ToastPromise() {
-  return (
-    <ToastProvider>
-      <Deposit />
-    </ToastProvider>
-  );
-}
-
-function Deposit() {
-  const toast = useToast();
-  const [pending, setPending] = useState(false);
-  const [failNext, setFailNext] = useState(false);
-
-  const deposit = async () => {
-    setPending(true);
-    const tx = new Promise<string>((resolve, reject) => {
-      window.setTimeout(
-        () =>
-          failNext ? reject(new Error("rejected")) : resolve("0x8f3a…c21e"),
-        2200,
-      );
-    });
-    try {
-      await toast.promise(tx, {
-        loading: {
-          title: "Depositing 500 USDC…",
-          description: "Waiting for confirmation.",
-        },
-        success: (hash) => ({
-          title: "Deposit confirmed",
-          description: `500 USDC is now earning 8.42% APY (${hash}).`,
-        }),
-        error: {
-          title: "Deposit failed",
-          description: "You rejected the transaction in your wallet.",
-        },
-      });
-    } catch {
-      // The error toast already told the user.
-    } finally {
-      setPending(false);
-    }
-  };
-
-  return (
-    <div className="flex flex-col items-center gap-3 [&>*]:self-center">
-      <SimpleButton
-        processing={pending}
-        processingText="Depositing…"
-        onClick={deposit}
-      >
-        Deposit 500 USDC
-      </SimpleButton>
-      <label className="label-xs flex cursor-pointer items-center gap-2 text-muted-foreground">
-        <input
-          type="checkbox"
-          checked={failNext}
-          onChange={(event) => setFailNext(event.target.checked)}
-          className="accent-(--tone-down)"
-        />
-        Simulate a rejected transaction
-      </label>
-    </div>
-  );
-}28:["$","$L25","Promise",{"demo":{"id":"Promise","key":"Toast/Promise","title":"Promise: loading to success","description":"`toast.promise` shows a spinner toast that stays up until the promise settles, then swaps to success or error in place.","code":"$2c"}}]
-29:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — short feedback after something happened or while it\nsettles in the background: a transaction confirmed or failed, rewards\nclaimed, an action queued with an Undo.\n",["$","strong","strong-1",{"children":"When not to"}]," — anything the user must decide before continuing (use\n",["$","code","code-0",{"children":"AlertDialog"}],"); persistent page-level problems (use ",["$","code","code-1",{"children":"ErrorBanner"}]," /\n",["$","code","code-2",{"children":"InlineNotice"}],"); hints (use ",["$","code","code-3",{"children":"Tooltip"}],")."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","p","p-1",{"children":["Mount ",["$","code","code-0",{"children":"ToastProvider"}]," ",["$","strong","strong-0",{"children":"once at the app root"}],", around everything that fires\ntoasts. It renders the viewport into a portal, so it can sit anywhere in the\ntree."]}],"\n",["$","$L2d","pre-0,code-0",{"code":"import { ToastProvider } from \"@/components/ui/Toast\";\n\nexport function Providers({ children }: { children: ReactNode }) {\n  return <ToastProvider>{children}</ToastProvider>;\n}","lang":"tsx","className":"my-4"}],"\n",["$","p","p-2",{"children":"Then fire toasts from any component below it:"}],"\n",["$","$L2d","pre-1,code-0",{"code":"import { useToast } from \"@/components/ui/Toast\";\n\nconst toast = useToast();\n\ntoast.show({ title: \"Price alert set\", description: \"We'll notify you at $3,600.\" });\ntoast.success(\"Rewards claimed\", { description: \"+42.18 USDC\" });\ntoast.error(\"Swap failed\", { description: \"Price moved beyond your slippage.\" });\n\ntoast.show({\n  title: \"Withdrawal queued\",\n  action: { label: \"Undo\", onClick: undoWithdrawal },\n});\n\nawait toast.promise(sendDeposit(), {\n  loading: { title: \"Depositing 500 USDC…\", description: \"Waiting for confirmation.\" },\n  success: (hash) => ({ title: \"Deposit confirmed\", description: hash }),\n  error: \"Deposit failed\",\n});","lang":"tsx","className":"my-4"}],"\n",["$","p","p-3",{"children":"From outside React (a store, a mutation helper), create a toaster and hand it\nto the provider:"}],"\n",["$","$L2d","pre-2,code-0",{"code":"import { createToaster, ToastProvider } from \"@/components/ui/Toast\";\n\nexport const toaster = createToaster();\n\n<ToastProvider toaster={toaster}>{children}</ToastProvider>;\n\ntoaster.success(\"Order filled\");","lang":"tsx","className":"my-4"}],"\n",["$","p","p-4",{"children":["The docs site cannot edit the root providers, so each demo mounts its own\n",["$","code","code-0",{"children":"ToastProvider"}],". Apps should not do that."]}],"\n",["$","h2","h2-1",{"id":"api","children":"API"}],"\n",["$","h3","h3-0",{"id":"toastprovider","children":["$","code","code-0",{"children":"ToastProvider"}]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"The app."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"toaster"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"Toaster"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["From ",["$","code","code-0",{"children":"createToaster()"}],", for firing toasts outside React. Without it the provider keeps its own manager and only ",["$","code","code-1",{"children":"useToast()"}]," reaches it."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"timeout"}]}],["$","td","td-1",{"children":"$L2e"}],"$L2f","$L30"]}],"$L31","$L32"]}]]}],"\n","$L33","\n","$L34","\n","$L35","\n","$L36","\n","$L37","\n","$L38","\n","$L39","\n","$L3a","\n","$L3b","\n","$L3c","\n","$L3d","\n","$L3e"]}]}]
-2a:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/simple-connect-prompt","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3f",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleConnectPrompt"}]]}],["$","$L10",null,{"href":"/components/spinner","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3f",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Spinner"}]]}]]}]
-2b:["$","$L40",null,{"items":[{"id":"demo-Variants","text":"Variants"},{"id":"demo-WithAction","text":"With an action"},{"id":"demo-Promise","text":"Promise: loading to success"},{"id":"usage","text":"Usage"},{"id":"api","text":"API"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-2e:["$","code","code-0",{"children":"number"}]
-2f:["$","td","td-2",{"children":["$","code","code-0",{"children":"5000"}]}]
-30:["$","td","td-3",{"children":["Default auto-dismiss in ms. ",["$","code","code-0",{"children":"0"}]," keeps toasts until closed."]}]
-31:["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"limit"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"3"}]}],["$","td","td-3",{"children":"Visible toasts. Older ones fade out."}]]}]
-32:["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"viewportClassName"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Move or resize the viewport (default bottom-right, ",["$","code","code-0",{"children":"w-90"}],")."]}]]}]
-33:["$","h3","h3-1",{"id":"usetoast-createtoaster","children":[["$","code","code-0",{"children":"useToast()"}]," / ",["$","code","code-1",{"children":"createToaster()"}]]}]
-34:["$","p","p-5",{"children":["Both return the same API (",["$","code","code-0",{"children":"ToastApi"}],"); ",["$","code","code-1",{"children":"createToaster()"}]," adds ",["$","code","code-2",{"children":"manager"}],"."]}]
-35:["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Method"}],["$","th","th-1",{"children":"Signature"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"show"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(options: ToastOptions) => id"}]}],["$","td","td-2",{"children":["Neutral unless ",["$","code","code-0",{"children":"options.variant"}]," says otherwise."]}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":[["$","code","code-0",{"children":"success"}]," / ",["$","code","code-1",{"children":"error"}]," / ",["$","code","code-2",{"children":"loading"}]]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(title, options?) => id"}]}],["$","td","td-2",{"children":["Shortcuts that set ",["$","code","code-0",{"children":"variant"}],". Loading toasts never auto-dismiss; update them."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"promise"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(promise, { loading, success, error }) => Promise<T>"}]}],["$","td","td-2",{"children":["One toast that goes from loading to success or error. Each message is a string (used as the title), ",["$","code","code-0",{"children":"{ title, description? }"}],", or for ",["$","code","code-1",{"children":"success"}]," / ",["$","code","code-2",{"children":"error"}]," a function of the result / error. Returns the original promise, which still rejects on error."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"update"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(id, Partial<ToastOptions>) => void"}]}],["$","td","td-2",{"children":"Change any field in place, e.g. loading to success by hand."}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"dismiss"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(id?) => void"}]}],["$","td","td-2",{"children":"Close one toast, or all of them without an id."}]]}]]}]]}]
-36:["$","p","p-6",{"children":[["$","code","code-0",{"children":"ToastOptions"}],": ",["$","code","code-1",{"children":"title: ReactNode"}],", ",["$","code","code-2",{"children":"description?: ReactNode"}],",\n",["$","code","code-3",{"children":"variant?: ToastVariant"}],", ",["$","code","code-4",{"children":"action?: { label: ReactNode; onClick: () => void }"}],",\n",["$","code","code-5",{"children":"timeout?: number"}],", ",["$","code","code-6",{"children":"id?: string"}],", ",["$","code","code-7",{"children":"onClose?: () => void"}],"."]}]
-37:["$","p","p-7",{"children":["Passing an existing ",["$","code","code-0",{"children":"id"}]," to ",["$","code","code-1",{"children":"show"}]," replaces that toast and restarts its timer,\nwhich is how you de-duplicate repeated events."]}]
-38:["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}]
-39:["$","table","table-2",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"ToastVariant"}]}],["$","th","th-1",{"children":"Icon"}],["$","th","th-2",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"Neutral"}]}],["$","td","td-1",{"children":"none"}],["$","td","td-2",{"children":"Default."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"Success"}]}],["$","td","td-1",{"children":["check in a ",["$","code","code-0",{"children":"--tone-up"}]," tinted circle"]}],["$","td","td-2",{}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"Error"}]}],["$","td","td-1",{"children":["alert in a ",["$","code","code-0",{"children":"--tone-down"}]," tinted circle"]}],["$","td","td-2",{"children":["Announced with ",["$","code","code-0",{"children":"priority: \"high\""}]," (assertive)."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"Loading"}]}],["$","td","td-1",{"children":["spinning loader on ",["$","code","code-0",{"children":"bg-surface-3"}]]}],["$","td","td-2",{"children":"No auto-dismiss."}]]}]]}]]}]
-3a:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Action: a small green-tinted button sits to the right of the text. Clicking\nruns ",["$","code","code-0",{"children":"onClick"}]," and dismisses the toast."]}],"\n",["$","li","li-1",{"children":["Stack: up to ",["$","code","code-0",{"children":"limit"}]," toasts stack as a deck with the newest in front. Hover\nor focus the stack to fan it out; swipe down or right to dismiss."]}],"\n",["$","li","li-2",{"children":"Timers pause while the stack is hovered or focused, and while the window is\nhidden."}],"\n"]}]
-3b:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
-3c:["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["Visuals follow the original app's toast frame: ",["$","code","code-0",{"children":"bg-card"}],", ",["$","code","code-1",{"children":"rounded-2xl"}],",\n",["$","code","code-2",{"children":"ring-white/8"}]," inset ring, ",["$","code","code-3",{"children":"shadow-lg"}],", ",["$","code","code-4",{"children":"backdrop-blur-md"}],", with the title in\n",["$","code","code-5",{"children":"label-sm"}]," and the description in ",["$","code","code-6",{"children":"label-xs text-muted-foreground"}],"."]}],"\n",["$","li","li-1",{"children":["The viewport is ",["$","code","code-0",{"children":"fixed"}]," bottom-right (",["$","code","code-1",{"children":"bottom-4 right-4"}],", ",["$","code","code-2",{"children":"sm:"}]," 24px) at\n",["$","code","code-3",{"children":"z-140"}],": above ",["$","code","code-4",{"children":"Dialog"}]," (",["$","code","code-5",{"children":"z-121"}],") and ",["$","code","code-6",{"children":"DropdownMenu"}]," / ",["$","code","code-7",{"children":"Popover"}]," (",["$","code","code-8",{"children":"z-130"}],"),\nbelow ",["$","code","code-9",{"children":"Tooltip"}]," (",["$","code","code-10",{"children":"z-150"}],"). It is full width minus 2rem on phones."]}],"\n",["$","li","li-2",{"children":["Stacking, swipe and enter/exit motion are Base UI's CSS variables\n(",["$","code","code-0",{"children":"--toast-index"}],", ",["$","code","code-1",{"children":"--toast-offset-y"}],", ",["$","code","code-2",{"children":"--toast-swipe-movement-*"}],") driven by\nTailwind arbitrary values in ",["$","code","code-3",{"children":"ROOT_CLASSES"}],". Transitions list ",["$","code","code-4",{"children":"transform"}],",\n",["$","code","code-5",{"children":"opacity"}]," and ",["$","code","code-6",{"children":"height"}]," only."]}],"\n",["$","li","li-3",{"children":["Every toast has an X close button (",["$","code","code-0",{"children":"aria-label=\"Dismiss notification\""}],") with\na 40px hit area."]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"variant"}]," is stored as Base UI's toast ",["$","code","code-1",{"children":"type"}],", so ",["$","code","code-2",{"children":"toast.promise"}]," maps to\nthe same ",["$","code","code-3",{"children":"loading"}]," / ",["$","code","code-4",{"children":"success"}]," / ",["$","code","code-5",{"children":"error"}]," styles."]}],"\n",["$","li","li-5",{"children":["Ids are generated by the wrapper (",["$","code","code-0",{"children":"toast-1"}],", ",["$","code","code-1",{"children":"toast-2"}],", …) so the action\nbutton can close its own toast."]}],"\n"]}]
-3d:["$","h2","h2-4",{"id":"related","children":"Related"}]
-3e:["$","p","p-8",{"children":[["$","$L10","a-0",{"href":"/components/alert-dialog","children":"AlertDialog"}]," · ",["$","$L10","a-1",{"href":"/components/inline-notice","children":"InlineNotice"}]," · ",["$","$L10","a-2",{"href":"/components/error-banner","children":"ErrorBanner"}]," · ",["$","$L10","a-3",{"href":"/components/popover","children":"Popover"}]]}]
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-41:I[73244,[],"IconMark"]
-1d:null
-23:[["$","title","0",{"children":"Toast · Component Library"}],["$","meta","1",{"name":"description","content":"Show temporary feedback with an optional follow-up action."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L41","3",{}]]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"toast","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+e:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L10",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L12",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","components","toast",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uSVP9zzjN6t9dEK7OLq41"}
+22:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+:HL["/gallery/toast-Variants.webp","image"]
+:HL["/gallery/toast-WithAction.webp","image"]
+:HL["/gallery/toast-Promise.webp","image"]
+14:C
+17:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Feedback"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Toast"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Show temporary feedback with an optional follow-up action."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Variants",{"id":"demo-Variants","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Variants"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Toast — Variants preview","src":"/gallery/toast-Variants.webp"}]]}],["$","section","WithAction",{"id":"demo-WithAction","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"With an action"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Toast — With an action preview","src":"/gallery/toast-WithAction.webp"}]]}],["$","section","Promise",{"id":"demo-Promise","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Promise: loading to success"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Toast — Promise: loading to success preview","src":"/gallery/toast-Promise.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/simple-connect-prompt","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimpleConnectPrompt"}]]}],["$","$Ld",null,{"href":"/components/spinner","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Spinner"}]]}]]}]]}],["$","$L23",null,{"items":[{"id":"demo-Variants","text":"Variants"},{"id":"demo-WithAction","text":"With an action"},{"id":"demo-Promise","text":"Promise: loading to success"}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[3244,[],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Toast · Component Library"}],["$","meta","1",{"name":"description","content":"Show temporary feedback with an optional follow-up action."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L24","3",{}]]

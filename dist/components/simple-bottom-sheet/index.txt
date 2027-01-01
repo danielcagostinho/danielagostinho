@@ -1,171 +1,42 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
-14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-15:I[78000,["7315","$4","494","$14"],"PageTransition"]
-1b:I[12233,[],"OutletBoundary"]
-1c:"$Sreact.suspense"
-1e:"ViewportBoundary"
-1f:I[12233,[],"$1e"]
-21:"MetadataBoundary"
-22:I[12233,[],"$21"]
-24:I[79608,[],"default",1]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+f:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+10:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$f"],"Sidebar"]
+11:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+12:I[8000,["136","$4","494","$11"],"PageTransition"]
+18:I[2233,[],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[2233,[],"$1b"]
+1e:"MetadataBoundary"
+1f:I[2233,[],"$1e"]
+21:I[9608,[],"default",1]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-17:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
-18:[["children",{"s":{"n":"slug","t":"d","k":"simple-bottom-sheet","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
-16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
-11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
-0:{"P":null,"c":["","components","simple-bottom-sheet",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
-25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-17:C
-26:T7da,import { ArrowDownLeft, ArrowUpRight, Repeat } from "lucide-react";
-import { useState } from "react";
-import {
-  SimpleBottomSheet,
-  SimpleButton,
-  SimpleTokenIcon,
-} from "@/components/ui";
-import { IconSize } from "@/types/sizes";
-import { ETH } from "./data";
-
-const ACTIONS = [
-  { label: "Send", icon: ArrowUpRight },
-  { label: "Receive", icon: ArrowDownLeft },
-  { label: "Swap", icon: Repeat },
-];
-
-export default function SimpleBottomSheetBasic() {
-  const [open, setOpen] = useState(false);
-
-  return (
-    <div className="flex justify-center">
-      <SimpleButton onClick={() => setOpen(true)}>ETH actions</SimpleButton>
-      <SimpleBottomSheet open={open} onOpenChange={setOpen} fitContent>
-        <div className="flex flex-col gap-4 px-4 pt-2 pb-4">
-          <div className="flex items-center gap-3">
-            <SimpleTokenIcon
-              token={ETH}
-              size={IconSize.Large}
-              showTooltip={false}
-            />
-            <div className="flex flex-1 flex-col">
-              <span className="body font-semibold text-foreground">
-                Ethereum
-              </span>
-              <span className="text-caption text-muted-foreground tabular-nums">
-                1.8421 ETH
-              </span>
-            </div>
-            <span className="body text-foreground tabular-nums">$6,287.14</span>
-          </div>
-          <div className="grid grid-cols-3 gap-2">
-            {ACTIONS.map(({ label, icon: Icon }) => (
-              <button
-                key={label}
-                type="button"
-                onClick={() => setOpen(false)}
-                className="flex cursor-pointer flex-col items-center gap-1.5 rounded-xl bg-surface-2 py-3 text-foreground transition-colors hover:bg-surface-3"
-              >
-                <Icon className="size-4" aria-hidden />
-                <span className="label-xs">{label}</span>
-              </button>
-            ))}
-          </div>
-        </div>
-      </SimpleBottomSheet>
-    </div>
-  );
-}27:T790,import { useState } from "react";
-import {
-  SimpleBottomSheet,
-  SimpleButton,
-  ButtonVariant,
-} from "@/components/ui";
-import { VAULTS } from "./data";
-
-export default function SimpleBottomSheetScrolling() {
-  const [open, setOpen] = useState(false);
-  const [picked, setPicked] = useState(VAULTS[0].name);
-
-  return (
-    <div className="flex flex-col items-center gap-2 [&>*]:self-center">
-      <SimpleButton
-        variant={ButtonVariant.Secondary}
-        onClick={() => setOpen(true)}
-      >
-        Choose vault
-      </SimpleButton>
-      <span className="text-caption text-muted-foreground">
-        Selected: {picked}
-      </span>
-      <SimpleBottomSheet
-        open={open}
-        onOpenChange={setOpen}
-        heightFraction={0.55}
-        className="mx-auto max-w-md"
-      >
-        <span className="label-sm px-4 pt-2 pb-1 text-muted-foreground">
-          Vaults
-        </span>
-        <ul className="flex min-h-0 flex-1 flex-col overflow-y-auto px-2 pb-2">
-          {VAULTS.map((vault) => (
-            <li key={vault.name}>
-              <button
-                type="button"
-                onClick={() => {
-                  setPicked(vault.name);
-                  setOpen(false);
-                }}
-                className="flex w-full cursor-pointer items-center justify-between rounded-lg px-3 py-3 text-left transition-colors hover:bg-surface-2"
-              >
-                <span className="flex flex-col">
-                  <span className="body text-foreground">{vault.name}</span>
-                  <span className="text-caption text-muted-foreground tabular-nums">
-                    TVL {vault.tvl}
-                  </span>
-                </span>
-                <span className="body text-(--tone-up) tabular-nums">
-                  {vault.apy}
-                </span>
-              </button>
-            </li>
-          ))}
-        </ul>
-      </SimpleBottomSheet>
-    </div>
-  );
-}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Overlays"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleBottomSheet"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Open a floating sheet with a drag handle and a content-sized layout."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Basic",{"demo":{"id":"Basic","key":"SimpleBottomSheet/Basic","title":"Quick actions","description":"Floating card with a pull tab: drag it down, tap outside or press Escape to close.","code":"$26"}}],["$","$L25","Scrolling",{"demo":{"id":"Scrolling","key":"SimpleBottomSheet/Scrolling","title":"Scrolling list","description":"Fixed heightFraction; the body scrolls while the pull tab stays put. className merges into the chrome, here capping the width on desktop.","code":"$27"}}]]]}],"$L28","$L29"]}],"$L2a"]}]
-2b:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-33:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-34:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-28:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — any mobile bottom-sheet surface in ",["$","code","code-0",{"children":"/simple"}]," / ",["$","code","code-1",{"children":"/pro"}],": wallet\nmenu, filters, a token's quick actions, a confirm step.\n",["$","strong","strong-1",{"children":"When not to"}]," — a desktop dropdown (use an anchored popover); a full-screen\nmodal; a flush, edge-to-edge sheet (use the shared ",["$","code","code-2",{"children":"BottomSheet"}]," directly)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L2b","pre-0,code-0",{"code":"import { SimpleBottomSheet } from \"@/components/ui\";\n\nconst [open, setOpen] = useState(false);\n\n<SimpleBottomSheet open={open} onOpenChange={setOpen}>\n  <div className=\"p-4\">…sheet contents…</div>\n</SimpleBottomSheet>\n\n// Size to content instead of a fixed fraction:\n<SimpleBottomSheet open={open} onOpenChange={setOpen} fitContent>\n  …\n</SimpleBottomSheet>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Accepts every ",["$","code","code-0",{"children":"BottomSheet"}]," prop (it spreads ",["$","code","code-1",{"children":"...props"}],"), with its own\n",["$","code","code-2",{"children":"className"}]," merged into the floating-card chrome."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"open"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Controlled visibility."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"onOpenChange"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"(open: boolean) => void"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Fires on tap-outside / Escape / drag-dismiss."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"heightFraction"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"number"}]}],["$","td","td-2",{"children":[["$","code","code-0",{"children":"0.9"}]," (from ",["$","code","code-1",{"children":"BottomSheet"}],")"]}],["$","td","td-3",{"children":"Share of the viewport height."}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"fitContent"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"boolean"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"false"}]}],["$","td","td-3",{"children":["Size to content, capped at ",["$","code","code-0",{"children":"heightFraction"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Sheet body; rendered under the pull tab."}]]}],["$","tr","tr-5",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Merged after the inset/rounded/popover chrome."}]]}]]}]]}],"\n",["$","p","p-2",{"children":[["$","code","code-0",{"children":"hideClose"}]," is forced on — the sheet has no close button by design."]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-3",{"children":["This is a single-variant chrome wrapper. Behavioural variation comes from the\nunderlying ",["$","code","code-0",{"children":"BottomSheet"}]," (",["$","code","code-1",{"children":"heightFraction"}],", ",["$","code","code-2",{"children":"fitContent"}],") and whatever you\nrender inside."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Chrome is ",["$","code","code-0",{"children":"inset-x-3 bottom-3 rounded-2xl bg-popover"}]," layered over\n","$L2c"," via ","$L2d",", so a caller's ","$L2e"," can still override."]}],"\n","$L2f","\n","$L30","\n"]}],"\n","$L31","\n","$L32"]}]}]
-29:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/bottom-sheet","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L33",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"BottomSheet"}]]}],["$","$L10",null,{"href":"/components/dropdown-menu","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L33",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"DropdownMenu"}]]}]]}]
-2a:["$","$L34",null,{"items":[{"id":"demo-Basic","text":"Quick actions"},{"id":"demo-Scrolling","text":"Scrolling list"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-2c:["$","code","code-1",{"children":"BottomSheet"}]
-2d:["$","code","code-2",{"children":"cn"}]
-2e:["$","code","code-3",{"children":"className"}]
-2f:["$","li","li-1",{"children":["Renders a pull tab (",["$","code","code-0",{"children":"SheetPullTab"}],", ",["$","code","code-1",{"children":"aria-hidden"}],") above ",["$","code","code-2",{"children":"children"}],": drag it\ndown, or flick it, to dismiss. Only the tab drags, so the body keeps its own\nscrolling. Tap-outside and Escape still close it."]}]
-30:["$","li","li-2",{"children":["Built on the shared ",["$","code","code-0",{"children":"@/components"}]," ",["$","code","code-1",{"children":"BottomSheet"}]," (Radix Dialog underneath), so\nit inherits the portal, overlay, focus trap, and open/close animations."]}]
-31:["$","h2","h2-4",{"id":"related","children":"Related"}]
-32:["$","p","p-4",{"children":[["$","$L10","a-0",{"href":"/components/simple-card","children":"SimpleCard"}]," · ",["$","$L10","a-1",{"href":"/components/simple-pill-trigger","children":"SimplePillTrigger"}]]}]
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-35:I[73244,[],"IconMark"]
-1d:null
-23:[["$","title","0",{"children":"SimpleBottomSheet · Component Library"}],["$","meta","1",{"name":"description","content":"Open a floating sheet with a drag handle and a content-sized layout."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L35","3",{}]]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"simple-bottom-sheet","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+e:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L10",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L12",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","components","simple-bottom-sheet",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uSVP9zzjN6t9dEK7OLq41"}
+22:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+:HL["/gallery/simple-bottom-sheet-Basic.webp","image"]
+:HL["/gallery/simple-bottom-sheet-Scrolling.webp","image"]
+14:C
+17:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Overlays"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleBottomSheet"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Open a floating sheet with a drag handle and a content-sized layout."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Basic",{"id":"demo-Basic","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Quick actions"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleBottomSheet — Quick actions preview","src":"/gallery/simple-bottom-sheet-Basic.webp"}]]}],["$","section","Scrolling",{"id":"demo-Scrolling","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Scrolling list"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleBottomSheet — Scrolling list preview","src":"/gallery/simple-bottom-sheet-Scrolling.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/bottom-sheet","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"BottomSheet"}]]}],["$","$Ld",null,{"href":"/components/dropdown-menu","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"DropdownMenu"}]]}]]}]]}],["$","$L23",null,{"items":[{"id":"demo-Basic","text":"Quick actions"},{"id":"demo-Scrolling","text":"Scrolling list"}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[3244,[],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"SimpleBottomSheet · Component Library"}],["$","meta","1",{"name":"description","content":"Open a floating sheet with a drag handle and a content-sized layout."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L24","3",{}]]
