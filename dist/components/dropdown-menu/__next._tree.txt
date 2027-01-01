@@ -1,4 +1,4 @@
-:HL["/_next/static/css/0ee4ce0ccf5703b3.css","style"]
+:HL["/_next/static/css/f881090fe4b91b03.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/dropdown-menu-Basic.webp","image"]
 :HL["/gallery/dropdown-menu-StyledTrigger.webp","image"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"dropdown-menu","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"alJNz0apuao_RPtgGamoj","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"h7o2wSC-gpJMv5MHpawKC","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
