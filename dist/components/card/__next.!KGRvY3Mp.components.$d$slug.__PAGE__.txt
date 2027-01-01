@@ -3,16 +3,16 @@
 3:"static/chunks/989-0d5b88a01563c3b8.js"
 4:"static/chunks/136-9be6aaaab284386d.js"
 5:"static/chunks/92-85988004c118ad0a.js"
-6:"static/chunks/493-4dcfe6540be25d53.js"
-7:"static/chunks/app/layout-f7b298c805e04500.js"
-8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
-9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+6:"static/chunks/874-2d2441f50fa2e71c.js"
+7:"static/chunks/app/layout-404117d362903079.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","874","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","874","$6","177","$7"],"SiteHeader"]
 a:I[9452,[],""]
 b:I[9178,[],""]
 c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
 d:I[989,["658","$2","989","$3","262","$c"],""]
-11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
-12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+11:"static/chunks/app/(docs)/layout-548fb73b5939c6ad.js"
+12:I[8493,["658","$2","989","$3","136","$4","874","$6","882","$11"],"Sidebar"]
 13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
 14:I[8000,["136","$4","494","$13"],"PageTransition"]
 1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
@@ -22,7 +22,7 @@ d:I[989,["658","$2","989","$3","262","$c"],""]
 26:I[2233,[],"$25"]
 27:"$Sreact.suspense"
 28:I[3244,[],"IconMark"]
-:HL["/_next/static/css/81ce8fc15db1a767.css","style"]
+:HL["/_next/static/css/e0430a887c9e895c.css","style"]
 :HL["/gallery/card-VaultCard.webp","image"]
 :HL["/gallery/card-Sizes.webp","image"]
 :HL["/gallery/card-DividedHeader.webp","image"]
@@ -33,7 +33,7 @@ f:X
 19:[["children",{"s":{"n":"slug","t":"d","k":"card","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
 16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
 10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/81ce8fc15db1a767.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Card · Component Library"}],["$","meta","1",{"name":"description","content":"Group related content with optional header and footer slots."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"2i__D1DdC3d28wZd1z8-u"}
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/e0430a887c9e895c.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Card · Component Library"}],["$","meta","1",{"name":"description","content":"Group related content with optional header and footer slots."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"rL94GKVYxi6nvTmJFYG4p"}
 2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
 2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
