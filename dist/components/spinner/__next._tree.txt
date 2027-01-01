@@ -1,4 +1,4 @@
-:HL["/_next/static/css/2067e20ec4188d61.css","style"]
+:HL["/_next/static/css/9b1a04ac6411ea0f.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/spinner-Sizes.webp","image"]
 :HL["/gallery/spinner-InButton.webp","image"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"spinner","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"m9Gva5DCb0bjIocPL0Cv6","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"XjoAFhBc-wsPaCA6_1PBb","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
