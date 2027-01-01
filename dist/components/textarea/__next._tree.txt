@@ -1,4 +1,4 @@
-:HL["/_next/static/css/6f2c85701511125a.css","style"]
+:HL["/_next/static/css/bfe4e93bc836eeb3.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/textarea-Feedback.webp","image"]
 :HL["/gallery/textarea-Variants.webp","image"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"textarea","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"AtqytcxgBVevVRqqtzPpX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"5VnWPcJsSB-HjEPlY9Eix","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
