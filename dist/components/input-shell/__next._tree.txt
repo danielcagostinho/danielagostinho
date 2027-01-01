@@ -1,4 +1,4 @@
-:HL["/_next/static/css/99621a865b7c18e0.css","style"]
+:HL["/_next/static/css/6f2c85701511125a.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/input-shell-AmountRow.webp","image"]
 :HL["/gallery/input-shell-Sizes.webp","image"]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"input-shell","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"UqS4KhfM7p5mC2GqqGz1R","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"AtqytcxgBVevVRqqtzPpX","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
