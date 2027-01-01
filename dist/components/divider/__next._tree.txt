@@ -1,4 +1,4 @@
-:HL["/_next/static/css/9b1a04ac6411ea0f.css","style"]
+:HL["/_next/static/css/99621a865b7c18e0.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/divider-Spacing.webp","image"]
 :HL["/gallery/divider-InCard.webp","image"]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"divider","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"XjoAFhBc-wsPaCA6_1PBb","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"TqHw7929u6_QIRqoyLcv_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
