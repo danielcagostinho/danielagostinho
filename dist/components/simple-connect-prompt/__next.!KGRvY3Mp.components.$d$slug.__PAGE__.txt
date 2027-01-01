@@ -1,28 +1,28 @@
 1:"$Sreact.fragment"
-2:"static/chunks/832-212ff3493de1e73d.js"
-3:"static/chunks/267-0f5ff0872f481886.js"
-4:"static/chunks/226-03cc22c03ba6041b.js"
-5:"static/chunks/412-175157ed5a6c6e96.js"
-6:"static/chunks/527-475983d9e1846465.js"
-7:"static/chunks/app/layout-a91d28bc7c91d038.js"
-8:I[9115,["832","$2","267","$3","226","$4","412","$5","527","$6","177","$7"],"Providers"]
-9:I[9163,["832","$2","267","$3","226","$4","412","$5","527","$6","177","$7"],"SiteHeader"]
-a:I[790,[],""]
-b:I[284,[],""]
-c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-eaa2bd3e3c1d84a3.js"
-d:I[267,["832","$2","267","$3","262","$c"],""]
-11:"static/chunks/app/(docs)/layout-4881cfd9d44c79fc.js"
-12:I[8527,["832","$2","267","$3","226","$4","527","$6","882","$11"],"Sidebar"]
-13:"static/chunks/app/(docs)/template-96145ec84480de3d.js"
-14:I[1930,["226","$4","494","$13"],"PageTransition"]
-1c:I[2549,["832","$2","267","$3","262","$c"],"default"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
 23:"ViewportBoundary"
-24:I[2351,[],"$23"]
+24:I[2233,[],"$23"]
 25:"MetadataBoundary"
-26:I[2351,[],"$25"]
+26:I[2233,[],"$25"]
 27:"$Sreact.suspense"
-28:I[5294,[],"IconMark"]
-:HL["/_next/static/css/f881090fe4b91b03.css","style"]
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/2067e20ec4188d61.css","style"]
 :HL["/gallery/simple-connect-prompt-Panel.webp","image"]
 :HL["/gallery/simple-connect-prompt-Row.webp","image"]
 f:X
@@ -32,9 +32,9 @@ f:X
 19:[["children",{"s":{"n":"slug","t":"d","k":"simple-connect-prompt","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
 16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
 10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f881090fe4b91b03.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleConnectPrompt · Component Library"}],["$","meta","1",{"name":"description","content":"Explain why a signed-out view needs a connection."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"ZmIUM6-_bv5fgXkUDrZOu"}
-2b:I[3062,["832","$2","267","$3","262","$c"],"Toc"]
-2c:I[2351,[],"OutletBoundary"]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/2067e20ec4188d61.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleConnectPrompt · Component Library"}],["$","meta","1",{"name":"description","content":"Explain why a signed-out view needs a connection."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"m9Gva5DCb0bjIocPL0Cv6"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 1d:["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]
 1e:["$","span",null,{"className":"font-medium text-foreground","children":"Toast"}]

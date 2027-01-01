@@ -1,4 +1,4 @@
-:HL["/_next/static/css/f881090fe4b91b03.css","style"]
+:HL["/_next/static/css/2067e20ec4188d61.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
 :HL["/gallery/status-dot-WithLabel.webp","image"]
 :HL["/gallery/status-dot-TonesSizes.webp","image"]
@@ -7,4 +7,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"status-dot","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"components","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":262240,"c":"$Q2"}]]
-0:{"b":"ZmIUM6-_bv5fgXkUDrZOu","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"m9Gva5DCb0bjIocPL0Cv6","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
