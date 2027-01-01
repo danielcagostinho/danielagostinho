@@ -1,102 +1,43 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-12:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-13:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$12"],"Sidebar"]
-14:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-15:I[78000,["7315","$4","494","$14"],"PageTransition"]
-1b:I[12233,[],"OutletBoundary"]
-1c:"$Sreact.suspense"
-1e:"ViewportBoundary"
-1f:I[12233,[],"$1e"]
-21:"MetadataBoundary"
-22:I[12233,[],"$21"]
-24:I[79608,[],"default",1]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+f:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+10:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$f"],"Sidebar"]
+11:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+12:I[8000,["136","$4","494","$11"],"PageTransition"]
+18:I[2233,[],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[2233,[],"$1b"]
+1e:"MetadataBoundary"
+1f:I[2233,[],"$1e"]
+21:I[9608,[],"default",1]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-17:X
-19:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L1a",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L1b",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@1d"}]}]]}],"p":false,"v":null}}]]
-18:[["children",{"s":{"n":"slug","t":"d","k":"stack","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q19"}]]
-16:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$17"},"c":"$Q18"}]]
-11:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L13",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L15",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q16"}]]
-0:{"P":null,"c":["","components","stack",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Ld",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1f",null,{"children":"$L20"}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":"$L23"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$24",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"DyzcWXkAy2FWEMcqkWrLu"}
-25:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-17:C
-26:T55b,import { Stack } from "@/components/ui";
-
-const ALIGNS = ["start", "center", "end", "stretch"] as const;
-
-export default function StackAlign() {
-  return (
-    <div className="mx-auto grid w-full max-w-lg grid-cols-4 gap-3">
-      {ALIGNS.map((align) => {
-        const sized = align !== "stretch";
-        return (
-          <Stack key={align} gap="sm">
-            <Stack
-              gap="xs"
-              align={align}
-              className="rounded-lg bg-surface-1 p-2 ring-1 ring-border ring-inset"
-            >
-              <div
-                className={
-                  sized
-                    ? "h-5 w-10 rounded-md bg-primary/70"
-                    : "h-5 rounded-md bg-primary/70"
-                }
-              />
-              <div
-                className={
-                  sized
-                    ? "h-5 w-16 rounded-md bg-primary/50"
-                    : "h-5 rounded-md bg-primary/50"
-                }
-              />
-              <div
-                className={
-                  sized
-                    ? "h-5 w-7 rounded-md bg-primary/30"
-                    : "h-5 rounded-md bg-primary/30"
-                }
-              />
-            </Stack>
-            <span className="text-center text-caption text-muted-foreground">
-              {align}
-            </span>
-          </Stack>
-        );
-      })}
-    </div>
-  );
-}1a:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Stack"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Arrange children vertically with consistent spacing."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L25","Gaps",{"demo":{"id":"Gaps","key":"Stack/Gaps","title":"Gap scale","description":"`xs` 4px · `sm` 8px · `md` 16px · `lg` 24px · `xl` 40px. The scale jumps at the top end.","code":"import { Stack } from \"@/components/ui\";\n\nconst GAPS = [\"xs\", \"sm\", \"md\", \"lg\", \"xl\"] as const;\n\nexport default function StackGaps() {\n  return (\n    <div className=\"flex items-start justify-center gap-3 sm:gap-6\">\n      {GAPS.map((gap) => (\n        <Stack key={gap} gap=\"sm\" align=\"center\">\n          <span className=\"text-caption text-muted-foreground\">{gap}</span>\n          <Stack gap={gap} className=\"w-10 sm:w-14\">\n            <div className=\"h-6 rounded-md bg-primary/70\" />\n            <div className=\"h-6 rounded-md bg-primary/50\" />\n            <div className=\"h-6 rounded-md bg-primary/30\" />\n          </Stack>\n        </Stack>\n      ))}\n    </div>\n  );\n}"}}],["$","$L25","Align",{"demo":{"id":"Align","key":"Stack/Align","title":"Align","description":"Cross-axis alignment. `stretch` (or leaving it unset) fills the width for children without one.","code":"$26"}}],["$","$L25","Composition",{"demo":{"id":"Composition","key":"Stack/Composition","title":"Nested rhythm","description":"A tight `xs` stack for title and copy inside a looser `md` stack, rendered as a list.","code":"import { Button, ButtonSize, Row, SimpleCard, Stack } from \"@/components/ui\";\n\nconst SETTINGS = [\n  { name: \"Auto-compound\", detail: \"Reinvest rewards every 24h.\" },\n  { name: \"Rebalance alerts\", detail: \"Email when a vault moves funds.\" },\n];\n\nexport default function StackComposition() {\n  return (\n    <SimpleCard className=\"mx-auto w-full max-w-sm px-5\">\n      <Stack as=\"ul\" gap=\"md\">\n        {SETTINGS.map((s) => (\n          <Row\n            as=\"li\"\n            key={s.name}\n            justify=\"between\"\n            gap=\"md\"\n            className=\"[&>*]:self-center\"\n          >\n            <Stack gap=\"xs\">\n              <span className=\"body font-semibold text-foreground\">\n                {s.name}\n              </span>\n              <span className=\"text-caption text-muted-foreground\">\n                {s.detail}\n              </span>\n            </Stack>\n            <Button size={ButtonSize.Sm}>Enable</Button>\n          </Row>\n        ))}\n      </Stack>\n    </SimpleCard>\n  );\n}"}}]]]}],"$L27","$L28"]}],"$L29"]}]
-2a:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-33:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-34:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-27:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — any vertical list of blocks where you would otherwise write\n",["$","code","code-0",{"children":"<div className=\"flex flex-col gap-…\">"}]," (RULES.md §9 says prefer the primitive).\n",["$","strong","strong-1",{"children":"When not to"}]," — horizontal layout (use ",["$","code","code-1",{"children":"Row"}],"); a grid; a linked marketing card\n(that is ",["$","code","code-2",{"children":"StackCard"}],", which is unrelated to ",["$","code","code-3",{"children":"Stack"}]," despite the name)."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L2a","pre-0,code-0",{"code":"import { Row, Stack } from \"@/components/ui\";\n\n<Stack gap=\"md\">\n  <Stack gap=\"xs\">\n    <h2 className=\"body font-semibold\">OpenClaw billing</h2>\n    <p className=\"body text-muted-foreground\">Manage or cancel…</p>\n  </Stack>\n  <Stack gap=\"sm\" role=\"status\">…</Stack>\n</Stack>\n\n// Polymorphic element\n<Stack as=\"ul\" gap=\"sm\">\n  <li>…</li>\n</Stack>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-1",{"children":["Polymorphic: also accepts every native prop of the element given in ",["$","code","code-0",{"children":"as"}],"\n(",["$","code","code-1",{"children":"role"}],", ",["$","code","code-2",{"children":"id"}],", ",["$","code","code-3",{"children":"aria-*"}],", handlers, ",["$","code","code-4",{"children":"style"}],"…)."]}],"\n",["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"as"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ElementType"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"div\""}]}],["$","td","td-3",{"children":"Element to render. Its props are type-checked via the generic."}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"gap"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"none\" | \"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | \"2xl\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"md\""}]}],["$","td","td-3",{"children":"See table below."}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"align"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"start\" | \"center\" | \"end\" | \"stretch\""}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Maps to ",["$","code","code-0",{"children":"items-*"}],". Unset = flex default (stretch)."]}]]}],["$","tr","tr-3",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":["Merged last via ",["$","code","code-0",{"children":"cn"}],"."]}]]}],["$","tr","tr-4",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{}]]}]]}]]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","table","table-1",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":["$","code","code-0",{"children":"gap"}]}],["$","th","th-1",{"children":["$","code","code-0",{"children":"none"}]}],["$","th","th-2",{"children":["$","code","code-0",{"children":"xs"}]}],["$","th","th-3",{"children":["$","code","code-0",{"children":"sm"}]}],["$","th","th-4",{"children":["$","code","code-0",{"children":"md"}]}],["$","th","th-5",{"children":["$","code","code-0",{"children":"lg"}]}],["$","th","th-6",{"children":["$","code","code-0",{"children":"xl"}]}],["$","th","th-7",{"children":["$","code","code-0",{"children":"2xl"}]}]]}]}],["$","tbody","tbody-0",{"children":["$","tr","tr-0",{"children":[["$","td","td-0",{"children":"Class"}],["$","td","td-1",{"children":["$","code","code-0",{"children":"gap-0"}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"gap-1"}]}],["$","td","td-3",{"children":["$","code","code-0",{"children":"gap-2"}]}],["$","td","td-4",{"children":["$","code","code-0",{"children":"gap-4"}]}],"$L2b","$L2c","$L2d"]}]}]]}],"\n","$L2e","\n","$L2f","\n","$L30","\n","$L31","\n","$L32"]}]}]
-28:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/divider","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L33",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Divider"}]]}],["$","$L10",null,{"href":"/components/row","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L33",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Row"}]]}]]}]
-29:["$","$L34",null,{"items":[{"id":"demo-Gaps","text":"Gap scale"},{"id":"demo-Align","text":"Align"},{"id":"demo-Composition","text":"Nested rhythm"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-2b:["$","td","td-5",{"children":["$","code","code-0",{"children":"gap-6"}]}]
-2c:["$","td","td-6",{"children":["$","code","code-0",{"children":"gap-10"}]}]
-2d:["$","td","td-7",{"children":["$","code","code-0",{"children":"gap-14"}]}]
-2e:["$","p","p-2",{"children":["The scale is not linear: ",["$","code","code-0",{"children":"xl"}]," jumps to ",["$","code","code-1",{"children":"gap-10"}],", ",["$","code","code-2",{"children":"2xl"}]," to ",["$","code","code-3",{"children":"gap-14"}],". Need ",["$","code","code-4",{"children":"gap-3"}],"\nor ",["$","code","code-5",{"children":"gap-8"}],"? Override with ",["$","code","code-6",{"children":"className"}]," (tailwind-merge drops the preset)."]}]
-2f:["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}]
-30:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Same ",["$","code","code-0",{"children":"gap"}]," scale as ",["$","code","code-1",{"children":"Row"}],", so a ",["$","code","code-2",{"children":"Stack"}]," of ",["$","code","code-3",{"children":"Row"}],"s lines up."]}],"\n",["$","li","li-1",{"children":["No ",["$","code","code-0",{"children":"justify"}]," prop — use ",["$","code","code-1",{"children":"className=\"justify-between\""}]," etc."]}],"\n",["$","li","li-2",{"children":["Internally the tag is cast to ",["$","code","code-0",{"children":"\"div\""}]," because ",["$","code","code-1",{"children":"@react-three/fiber"}],"'s global JSX\naugmentation otherwise collapses ",["$","code","code-2",{"children":"children"}]," to ",["$","code","code-3",{"children":"never"}],". Public prop types\nstill follow ",["$","code","code-4",{"children":"as"}],". Keep the cast if you edit it."]}],"\n",["$","li","li-3",{"children":["No ",["$","code","code-0",{"children":"forwardRef"}],"; on React 19 ",["$","code","code-1",{"children":"ref"}]," passes through ",["$","code","code-2",{"children":"...rest"}],"."]}],"\n"]}]
-31:["$","h2","h2-4",{"id":"related","children":"Related"}]
-32:["$","p","p-3",{"children":[["$","$L10","a-0",{"href":"/components/row","children":"Row"}]," · ",["$","$L10","a-1",{"href":"/components/surface","children":"Surface"}]," · ",["$","$L10","a-2",{"href":"/components/page-section","children":"PageSection"}]," · ",["$","$L10","a-3",{"href":"/components/stack-card","children":"StackCard"}]," (unrelated)"]}]
-20:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-35:I[73244,[],"IconMark"]
-1d:null
-23:[["$","title","0",{"children":"Stack · Component Library"}],["$","meta","1",{"name":"description","content":"Arrange children vertically with consistent spacing."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L35","3",{}]]
+14:X
+16:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L17",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+15:[["children",{"s":{"n":"slug","t":"d","k":"stack","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q16"}]]
+13:[["children",{"s":"components","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$14"},"c":"$Q15"}]]
+e:[["children",{"s":"(docs)","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L10",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L12",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null,"notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]]}],"p":false,"v":null},"c":"$Q13"}]]
+0:{"P":null,"c":["","components","stack",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$Lb",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]}]]}],"p":false,"v":null},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"uSVP9zzjN6t9dEK7OLq41"}
+22:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+:HL["/gallery/stack-Gaps.webp","image"]
+:HL["/gallery/stack-Align.webp","image"]
+:HL["/gallery/stack-Composition.webp","image"]
+14:C
+17:["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Stack"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Arrange children vertically with consistent spacing."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Gaps",{"id":"demo-Gaps","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Gap scale"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Stack — Gap scale preview","src":"/gallery/stack-Gaps.webp"}]]}],["$","section","Align",{"id":"demo-Align","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Align"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Stack — Align preview","src":"/gallery/stack-Align.webp"}]]}],["$","section","Composition",{"id":"demo-Composition","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Nested rhythm"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Stack — Nested rhythm preview","src":"/gallery/stack-Composition.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/divider","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Divider"}]]}],["$","$Ld",null,{"href":"/components/row","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L22",null,{"ref":"$undefined","icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Row"}]]}]]}]]}],["$","$L23",null,{"items":[{"id":"demo-Gaps","text":"Gap scale"},{"id":"demo-Align","text":"Align"},{"id":"demo-Composition","text":"Nested rhythm"}]}]]}]
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+24:I[3244,[],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Stack · Component Library"}],["$","meta","1",{"name":"description","content":"Arrange children vertically with consistent spacing."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L24","3",{}]]

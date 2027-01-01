@@ -1,123 +1,54 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-29:"ViewportBoundary"
-2a:I[12233,[],"$29"]
-2b:"MetadataBoundary"
-2c:I[12233,[],"$2b"]
-2d:"$Sreact.suspense"
-2e:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T6d1,import { useState } from "react";
-import { Button, Textarea } from "@/components/ui";
-
-const MAX = 280;
-
-export default function TextareaFeedback() {
-  const [text, setText] = useState("");
-  const [sending, setSending] = useState(false);
-  const [sent, setSent] = useState(false);
-  const over = text.length > MAX;
-
-  return (
-    <form
-      className="mx-auto flex w-full max-w-md flex-col gap-2"
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (over || !text.trim()) return;
-        setSending(true);
-        window.setTimeout(() => {
-          setSending(false);
-          setSent(true);
-          setText("");
-        }, 1200);
-      }}
-    >
-      <label htmlFor="report" className="body text-muted-foreground">
-        What went wrong with this path?
-      </label>
-      <Textarea
-        id="report"
-        rows={5}
-        variant="subdued"
-        placeholder="Describe the issue in plain language."
-        value={text}
-        error={over}
-        aria-invalid={over || undefined}
-        aria-describedby="report-count"
-        onChange={(e) => {
-          setText(e.target.value);
-          setSent(false);
-        }}
-      />
-      <div className="flex items-center justify-between [&>*]:self-center">
-        <span
-          id="report-count"
-          className={
-            over
-              ? "body-sm text-(--tone-down) tabular-nums"
-              : "body-sm text-muted-foreground tabular-nums"
-          }
-        >
-          {sent ? "Thanks, we'll look into it." : `${text.length} / ${MAX}`}
-        </span>
-        <Button
-          type="submit"
-          processing={sending}
-          disabled={over || !text.trim()}
-        >
-          Send report
-        </Button>
-      </div>
-    </form>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Textarea"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Collect longer input across multiple lines."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Feedback",{"demo":{"id":"Feedback","key":"Textarea/Feedback","title":"Report form","description":"A subdued field with a live character count and a length limit enforced on submit.","code":"$20"}}],"$L21","$L22"]]}],"$L23","$L24"]}],"$L25"]}],["$L26"],"$L27"]}],"p":"$@28","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"textarea","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Textarea · Component Library"}],["$","meta","1",{"name":"description","content":"Collect longer input across multiple lines."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2e","3",{}]]}]}],null]}],null]}],"p":"$@2f","v":null,"s":"$12"}},"u":"$@30","b":"DyzcWXkAy2FWEMcqkWrLu"}
-31:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-34:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-35:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-36:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:"ViewportBoundary"
+24:I[2233,[],"$23"]
+25:"MetadataBoundary"
+26:I[2233,[],"$25"]
+27:"$Sreact.suspense"
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/textarea-Feedback.webp","image"]
+:HL["/gallery/textarea-Variants.webp","image"]
+:HL["/gallery/textarea-States.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Textarea"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Collect longer input across multiple lines."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Feedback",{"id":"demo-Feedback","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Report form"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Textarea — Report form preview","src":"/gallery/textarea-Feedback.webp"}]]}],["$","section","Variants",{"id":"demo-Variants","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Variants"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Textarea — Variants preview","src":"/gallery/textarea-Variants.webp"}]]}],["$","section","States",{"id":"demo-States","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Monospace, error and disabled"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Textarea — Monospace, error and disabled preview","src":"/gallery/textarea-States.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/text-input","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"TextInput"}]]}],["$","$Ld",null,{"href":"/components/input-shell","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":["$L1d","$L1e"]}]]}]]}],"$L1f"]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"textarea","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Textarea · Component Library"}],["$","meta","1",{"name":"description","content":"Collect longer input across multiple lines."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"uSVP9zzjN6t9dEK7OLq41"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-21:["$","$L1f","Variants",{"demo":{"id":"Variants","key":"Textarea/Variants","title":"Variants","description":"`default` for forms, `subdued` for quiet surfaces, `overlay` inside floating panels.","code":"import { Textarea } from \"@/components/ui\";\n\nexport default function TextareaVariants() {\n  return (\n    <div className=\"mx-auto grid w-full max-w-xl gap-3 sm:grid-cols-3\">\n      <Textarea aria-label=\"Default\" rows={4} placeholder=\"default\" />\n      <Textarea\n        aria-label=\"Subdued\"\n        rows={4}\n        variant=\"subdued\"\n        placeholder=\"subdued\"\n      />\n      <Textarea\n        aria-label=\"Overlay\"\n        rows={4}\n        variant=\"overlay\"\n        placeholder=\"overlay\"\n      />\n    </div>\n  );\n}"}}]
-22:["$","$L1f","States",{"demo":{"id":"States","key":"Textarea/States","title":"Monospace, error and disabled","code":"import { Textarea } from \"@/components/ui\";\n\nexport default function TextareaStates() {\n  return (\n    <div className=\"mx-auto flex w-full max-w-md flex-col gap-3\">\n      <Textarea\n        aria-label=\"SSH public key\"\n        rows={3}\n        resize=\"y\"\n        className=\"font-mono\"\n        placeholder=\"ssh-ed25519 AAAA…\"\n      />\n      <Textarea\n        aria-label=\"Strategy notes\"\n        aria-invalid\n        rows={3}\n        error\n        defaultValue=\"Rebalance every 30 seconds\"\n      />\n      <Textarea\n        aria-label=\"Locked notes\"\n        rows={3}\n        disabled\n        defaultValue=\"This strategy is locked while a rebalance runs.\"\n      />\n    </div>\n  );\n}"}}]
-23:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared multi-line text field for compact form flows, moderation/report modals,\nand dense product surfaces that need consistent textarea chrome."}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"The user needs to enter several lines of text in a shared flow."}],"\n",["$","li","li-1",{"children":"Multiple features are repeating the same rounded, padded textarea shell."}],"\n",["$","li","li-2",{"children":"The field should inherit the app-tier textarea states instead of re-declaring\nborders, background, and focus styling."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":"The field is really a chat composer with its own integrated toolbar, keyboard\nbehavior, or surrounding shell."}],"\n",["$","li","li-1",{"children":"The UI is still route-private and there is only one bespoke textarea shape."}],"\n",["$","li","li-2",{"children":"The control is a code editor, token input, or rich-text editor."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"variant"}],": ",["$","code","code-1",{"children":"default"}],", ",["$","code","code-2",{"children":"subdued"}],", ",["$","code","code-3",{"children":"overlay"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"resize"}],": ",["$","code","code-1",{"children":"none"}],", ",["$","code","code-2",{"children":"y"}],", ",["$","code","code-3",{"children":"both"}]]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"error"}],": applies the shared error treatment"]}],"\n",["$","li","li-4",{"children":[["$","code","code-0",{"children":"className"}],": extend typography or per-surface overrides without forking the\nprimitive"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"accessibility-rules","children":"Accessibility Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":"Pair with a visible label or an accessible label upstream."}],"\n",["$","li","li-1",{"children":["Use ",["$","code","code-0",{"children":"rows"}]," to communicate expected input density."]}],"\n",["$","li","li-2",{"children":"Keep validation and helper text outside the primitive so screen readers\nencounter it in the surrounding form context."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-4",{"children":["\n",["$","li","li-0",{"children":["Prefer this over raw ",["$","code","code-0",{"children":"<textarea>"}]," plus repeated border/background classes."]}],"\n",["$","li","li-1",{"children":["Use ",["$","code","code-0",{"children":"variant=\"subdued\""}]," for quiet form surfaces like filing/report flows."]}],"\n",["$","li","li-2",{"children":["Use ",["$","code","code-0",{"children":"variant=\"overlay\""}]," for floating dialog or panel surfaces where the field\nshould blend into the shell chrome."]}],"\n",["$","li","li-3",{"children":"If the primitive is close but not perfect, extend it through variants before\ncreating another local textarea shell."}],"\n"]}],"\n",["$","h2","h2-6",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L31","pre-0,code-0",{"code":"<Textarea\n  rows={5}\n  variant=\"subdued\"\n  placeholder=\"Describe the issue in plain language.\"\n/>\n\n<Textarea\n  rows={4}\n  variant=\"default\"\n  className=\"font-mono\"\n  placeholder=\"ssh-ed25519 AAAA...\"\n/>","lang":"tsx","className":"my-4"}],"\n",["$","h2","h2-7",{"id":"anti-patterns","children":"Anti-Patterns"}],"\n",["$","ul","ul-5",{"children":["\n",["$","li","li-0",{"children":["Raw ",["$","code","code-0",{"children":"<textarea>"}]," duplicating this primitive's rounded shell and focus classes."]}],"\n","$L32","\n","$L33","\n"]}]]}]}]
-24:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/text-input","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L34",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"TextInput"}]]}],["$","$L10",null,{"href":"/components/input-shell","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L34",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"InputShell"}]]}]]}]
-25:["$","$L35",null,{"items":[{"id":"demo-Feedback","text":"Report form"},{"id":"demo-Variants","text":"Variants"},{"id":"demo-States","text":"Monospace, error and disabled"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"accessibility-rules","text":"Accessibility Rules"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"},{"id":"anti-patterns","text":"Anti-Patterns"}]}]
-26:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-27:["$","$L36",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-12:300
-32:["$","li","li-1",{"children":"Folding a full chat-composer frame into the primitive."}]
-33:["$","li","li-2",{"children":"Encoding helper text, counters, or error copy into the primitive API before a\nsecond shared need appears."}]
-37:null
-30:true
-12:C
-1d:"$undefined"
+1d:["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}]
+1e:["$","span",null,{"className":"font-medium text-foreground","children":"InputShell"}]
+1f:["$","$L2b",null,{"items":[{"id":"demo-Feedback","text":"Report form"},{"id":"demo-Variants","text":"Variants"},{"id":"demo-States","text":"Monospace, error and disabled"}]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+21:["$","$L2c",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+f:300
+2d:null
+2a:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2f:"$undefined"
-28:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+29:"$undefined"
+22:"$undefined"

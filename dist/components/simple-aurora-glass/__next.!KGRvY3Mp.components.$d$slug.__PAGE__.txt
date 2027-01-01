@@ -1,124 +1,53 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-28:"ViewportBoundary"
-29:I[12233,[],"$28"]
-2a:"MetadataBoundary"
-2b:I[12233,[],"$2a"]
-2c:"$Sreact.suspense"
-2d:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T4de,import { X } from "lucide-react";
-import { SimpleAuroraGlass } from "@/components/ui";
-
-export default function SimpleAuroraGlassReplyCard() {
-  return (
-    <div className="aurora-group relative mx-auto w-full max-w-md overflow-hidden rounded-2xl p-4">
-      <SimpleAuroraGlass />
-      <div className="relative z-10 flex flex-col gap-3">
-        <div className="flex items-center justify-between gap-3">
-          <span className="body truncate font-medium text-foreground">
-            What's my best stablecoin yield?
-          </span>
-          <button
-            type="button"
-            aria-label="Dismiss"
-            className="flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-surface-3/70 hover:text-foreground"
-          >
-            <X className="size-4" aria-hidden />
-          </button>
-        </div>
-        <p className="body text-muted-foreground">
-          The USDC Yield Vault on Base is paying{" "}
-          <span className="text-foreground tabular-nums">8.42%</span> right now,
-          about <span className="text-foreground tabular-nums">2.1%</span> above
-          your current Aave position.
-        </p>
-      </div>
-    </div>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleAuroraGlass"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Layer a translucent surface over a colored background."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","ReplyCard",{"demo":{"id":"ReplyCard","key":"SimpleAuroraGlass/ReplyCard","title":"Agent reply card","description":"Layer the glass first in a `aurora-group relative overflow-hidden` host; hover to swing the rim.","code":"$20"}}],"$L21"]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"simple-aurora-glass","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleAuroraGlass · Component Library"}],["$","meta","1",{"name":"description","content":"Layer a translucent surface over a colored background."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
-31:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-32:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-33:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-34:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:"ViewportBoundary"
+24:I[2233,[],"$23"]
+25:"MetadataBoundary"
+26:I[2233,[],"$25"]
+27:"$Sreact.suspense"
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/simple-aurora-glass-ReplyCard.webp","image"]
+:HL["/gallery/simple-aurora-glass-OverContent.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"SimpleAuroraGlass"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Layer a translucent surface over a colored background."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","ReplyCard",{"id":"demo-ReplyCard","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Agent reply card"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleAuroraGlass — Agent reply card preview","src":"/gallery/simple-aurora-glass-ReplyCard.webp"}]]}],["$","section","OverContent",{"id":"demo-OverContent","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Frosting the backdrop"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"SimpleAuroraGlass — Frosting the backdrop preview","src":"/gallery/simple-aurora-glass-OverContent.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/surface","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Surface"}]]}],["$","$Ld",null,{"href":"/components/page-section","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ","$L1d"]}],"$L1e"]}]]}]]}],"$L1f"]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"simple-aurora-glass","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"SimpleAuroraGlass · Component Library"}],["$","meta","1",{"name":"description","content":"Layer a translucent surface over a colored background."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"uSVP9zzjN6t9dEK7OLq41"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-30:T40e,import { SimpleAuroraGlass } from "@/components/ui";
-
-const TICKERS = [
-  "BTC +2.4%",
-  "ETH +1.1%",
-  "SOL −0.8%",
-  "HYPE +6.2%",
-  "AVAX +0.3%",
-  "USDC 0.0%",
-  "ARB +3.9%",
-  "OP −1.2%",
-  "LINK +0.7%",
-  "AAVE +2.2%",
-  "UNI −0.4%",
-  "PENDLE +4.1%",
-];
-
-export default function SimpleAuroraGlassOverContent() {
-  return (
-    <div className="relative mx-auto w-full max-w-md">
-      <div aria-hidden className="flex flex-wrap justify-center gap-2">
-        {TICKERS.map((t) => (
-          <span
-            key={t}
-            className="body rounded-full bg-primary/25 px-3 py-1 font-semibold text-foreground tabular-nums"
-          >
-            {t}
-          </span>
-        ))}
-      </div>
-      <div className="aurora-group absolute inset-x-12 top-1/2 h-14 -translate-y-1/2 overflow-hidden rounded-full">
-        <SimpleAuroraGlass />
-        <span className="body relative z-10 flex h-full items-center justify-center font-medium text-foreground">
-          Ask anything
-        </span>
-      </div>
-    </div>
-  );
-}21:["$","$L1f","OverContent",{"demo":{"id":"OverContent","key":"SimpleAuroraGlass/OverContent","title":"Frosting the backdrop","description":"The bloom layer carries a 12px backdrop blur, so whatever sits behind it frosts.","code":"$30"}}]
-22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — as the first child of a rounded, clipped surface you want to\nread as frosted aurora glass (cards, panels, sheets in ",["$","code","code-0",{"children":"/simple"}]," and ",["$","code","code-1",{"children":"/pro"}],").\n",["$","strong","strong-1",{"children":"When not to"}]," — as a content wrapper; it renders no children and holds no\nlayout. It's purely the decorative backdrop you layer content on top of."]}],"\n",["$","h2","h2-0",{"id":"usage","children":"Usage"}],"\n",["$","$L31","pre-0,code-0",{"code":"import { SimpleAuroraGlass } from \"@/components/ui\";\n\n<div className=\"aurora-group relative overflow-hidden rounded-2xl\">\n  <SimpleAuroraGlass />\n  {/* your content, positioned above the glass */}\n  <div className=\"relative z-10\">…</div>\n</div>","lang":"tsx","className":"my-4"}],"\n",["$","p","p-1",{"children":["The host must be ",["$","code","code-0",{"children":"aurora-group relative overflow-hidden"}]," — the glass inherits\nthe host's radius (",["$","code","code-1",{"children":"rounded-[inherit]"}],") and the ",["$","code","code-2",{"children":"aurora-group"}]," class drives\nthe rim's hover swing."]}],"\n",["$","h2","h2-1",{"id":"props","children":"Props"}],"\n",["$","p","p-2",{"children":["None — the component takes no props. All tuning lives in CSS variables and the\n",["$","code","code-0",{"children":".aurora-rim"}]," class (see ",["$","code","code-1",{"children":"simple-tokens.css"}],")."]}],"\n",["$","h2","h2-2",{"id":"variants-states","children":"Variants / states"}],"\n",["$","p","p-3",{"children":["No prop variants. The one dynamic state is the directional conic ",["$","strong","strong-0",{"children":"rim"}],": it\nswings on ",["$","code","code-0",{"children":":hover"}]," of the ",["$","code","code-1",{"children":"aurora-group"}]," host (behavior defined in\n",["$","code","code-2",{"children":".aurora-rim"}],", not here)."]}],"\n",["$","h2","h2-3",{"id":"implementation-notes","children":"Implementation notes"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Renders three ",["$","code","code-0",{"children":"aria-hidden"}]," ",["$","code","code-1",{"children":"<span>"}],"s in a fragment, no wrapper: the bloom/wash\nlayer, the ",["$","code","code-2",{"children":".aurora-rim"}],", and an inset-shadow finish layer. All are\nabsolutely positioned and ",["$","code","code-3",{"children":"rounded-[inherit]"}],"."]}],"\n",["$","li","li-1",{"children":["The bloom layer is four stacked gradients (three ",["$","code","code-0",{"children":"radial-gradient"}]," blooms\nanchored below the box + one ",["$","code","code-1",{"children":"linear-gradient"}]," wash) plus ",["$","code","code-2",{"children":"backdrop-filter: blur(12px)"}]," (with the ",["$","code","code-3",{"children":"-webkit-"}]," prefix for Safari)."]}],"\n",["$","li","li-2",{"children":["Colors are CSS variables (",["$","code","code-0",{"children":"--aurora-clear-centre/left/right/top/mid/foot"}],",\n",["$","code","code-1",{"children":"--aurora-clear-rim"}],") — theme the token layer, not the component."]}],"\n",["$","li","li-3",{"children":["Because it's absolutely positioned and childless, the host owns sizing, radius,\nand ",["$","code","code-0",{"children":"overflow-hidden"}]," clipping; the glass just fills it."]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"related","children":"Related"}],"\n",["$","p","p-4",{"children":[["$","$L10","a-0",{"href":"/components/simple-button","children":"SimpleButton"}]," · ",["$","$L10","a-1",{"href":"/components/simple-bottom-sheet","children":"SimpleBottomSheet"}]]}]]}]}]
-23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/surface","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L32",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Surface"}]]}],["$","$L10",null,{"href":"/components/page-section","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L32",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"PageSection"}]]}]]}]
-24:["$","$L33",null,{"items":[{"id":"demo-ReplyCard","text":"Agent reply card"},{"id":"demo-OverContent","text":"Frosting the backdrop"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"variants-states","text":"Variants / states"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-26:["$","$L34",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@35"}]}]
-12:300
-35:null
-2f:true
-12:C
-1d:"$undefined"
+1d:["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]
+1e:["$","span",null,{"className":"font-medium text-foreground","children":"PageSection"}]
+1f:["$","$L2b",null,{"items":[{"id":"demo-ReplyCard","text":"Agent reply card"},{"id":"demo-OverContent","text":"Frosting the backdrop"}]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+21:["$","$L2c",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+f:300
+2d:null
+2a:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2e:"$undefined"
-27:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+29:"$undefined"
+22:"$undefined"

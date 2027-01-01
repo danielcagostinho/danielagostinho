@@ -1,6 +1,6 @@
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"color","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"foundations","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(docs)","h":96,"c":"$Q2"}]]
-0:{"b":"DyzcWXkAy2FWEMcqkWrLu","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uSVP9zzjN6t9dEK7OLq41","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,68 +1,52 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-32:"ViewportBoundary"
-33:I[12233,[],"$32"]
-34:"MetadataBoundary"
-35:I[12233,[],"$34"]
-36:"$Sreact.suspense"
-37:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Eyebrow"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Set a short category label above a heading."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","Accents",{"demo":{"id":"Accents","key":"Eyebrow/Accents","title":"Accents","description":"Muted by default; pass an accent to colourise.","code":"import { ACCENTS, Eyebrow } from \"@/components/ui\";\n\nexport default function EyebrowAccents() {\n  return (\n    <div className=\"flex flex-wrap items-center justify-center gap-6\">\n      <Eyebrow>Muted</Eyebrow>\n      {ACCENTS.map((accent) => (\n        <Eyebrow key={accent} accent={accent}>\n          {accent}\n        </Eyebrow>\n      ))}\n    </div>\n  );\n}"}}],["$","$L1f","AboveTitle",{"demo":{"id":"AboveTitle","key":"Eyebrow/AboveTitle","title":"Above a title","description":"A short kicker over a heading or inside a mockup header.","code":"import { Eyebrow, SimpleCard } from \"@/components/ui\";\n\nexport default function EyebrowAboveTitle() {\n  return (\n    <SimpleCard className=\"mx-auto w-full max-w-xs gap-2 px-5\">\n      <Eyebrow accent=\"amber\">Sign-ups paused</Eyebrow>\n      <span className=\"title-sm font-heading font-semibold text-foreground\">\n        Shells beta is full\n      </span>\n      <span className=\"body text-muted-foreground\">\n        We'll email you when new seats open.\n      </span>\n    </SimpleCard>\n  );\n}"}}]]]}],["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","p","p-0",{"children":[["$","strong","strong-0",{"children":"When to use"}]," — a short label above a heading (",["$","code","code-0",{"children":"Shells"}],", ",["$","code","code-1",{"children":"Sign-ups paused"}],",\n",["$","code","code-2",{"children":"Primitives"}],"). When it sits above an h2 with a description, use\n","$L20",", which renders this for you. ","$L21"," — a status\nlabel with chrome (use ","$L22"," or ","$L23","); a form field label."]}],"\n","$L24","\n","$L25","\n","$L26","\n","$L27","\n","$L28","\n","$L29","\n","$L2a","\n","$L2b","\n","$L2c"]}]}],"$L2d"]}],"$L2e"]}],["$L2f"],"$L30"]}],"p":"$@31","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"eyebrow","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L33",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L35",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$36",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Eyebrow · Component Library"}],["$","meta","1",{"name":"description","content":"Set a short category label above a heading."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L37","3",{}]]}]}],null]}],null]}],"p":"$@38","v":null,"s":"$12"}},"u":"$@39","b":"DyzcWXkAy2FWEMcqkWrLu"}
-3a:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-3b:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-3c:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-3d:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+22:"ViewportBoundary"
+23:I[2233,[],"$22"]
+24:"MetadataBoundary"
+25:I[2233,[],"$24"]
+26:"$Sreact.suspense"
+27:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/eyebrow-Accents.webp","image"]
+:HL["/gallery/eyebrow-AboveTitle.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Surfaces"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"Eyebrow"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Set a short category label above a heading."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","Accents",{"id":"demo-Accents","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Accents"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Eyebrow — Accents preview","src":"/gallery/eyebrow-Accents.webp"}]]}],["$","section","AboveTitle",{"id":"demo-AboveTitle","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Above a title"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"Eyebrow — Above a title preview","src":"/gallery/eyebrow-AboveTitle.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/simple-page-title","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimplePageTitle"}]]}],["$","$Ld",null,{"href":"/components/divider","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],"$L1d"]}]]}]]}],"$L1e"]}],["$L1f"],"$L20"]}],"p":"$@21","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"eyebrow","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L23",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L25",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$26",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Eyebrow · Component Library"}],["$","meta","1",{"name":"description","content":"Set a short category label above a heading."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L27","3",{}]]}]}],null]}],null]}],"p":"$@28","v":null,"s":"$f"}},"u":"$@29","b":"uSVP9zzjN6t9dEK7OLq41"}
+2a:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2b:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-20:["$","$L10","a-0",{"href":"/components/section-header","children":"SectionHeader"}]
-21:["$","strong","strong-1",{"children":"When not to"}]
-22:["$","$L10","a-1",{"href":"/components/pill-badge","children":"PillBadge"}]
-23:["$","$L10","a-2",{"href":"/components/badge","children":"Badge"}]
-24:["$","h2","h2-0",{"id":"usage","children":"Usage"}]
-25:["$","$L3a","pre-0,code-0",{"code":"import { Eyebrow } from \"@/components/ui\";\n\n<Eyebrow>Sign-ups paused</Eyebrow>\n<Eyebrow accent=\"mint\">Rewards</Eyebrow>","lang":"tsx","className":"my-4"}]
-26:["$","h2","h2-1",{"id":"props","children":"Props"}]
-27:["$","p","p-1",{"children":["Extends ",["$","code","code-0",{"children":"ComponentPropsWithoutRef<\"span\">"}]," (minus ",["$","code","code-1",{"children":"children"}],", which is\nre-declared as required)."]}]
-28:["$","table","table-0",{"children":[["$","thead","thead-0",{"children":["$","tr","tr-0",{"children":[["$","th","th-0",{"children":"Prop"}],["$","th","th-1",{"children":"Type"}],["$","th","th-2",{"children":"Default"}],["$","th","th-3",{"children":"Notes"}]]}]}],["$","tbody","tbody-0",{"children":[["$","tr","tr-0",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"children"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"ReactNode"}]}],["$","td","td-2",{"children":"required"}],["$","td","td-3",{}]]}],["$","tr","tr-1",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"accent"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"\"muted\" | \"mint\" | \"amber\" | \"sky\" | \"violet\""}]}],["$","td","td-2",{"children":["$","code","code-0",{"children":"\"muted\""}]}],["$","td","td-3",{"children":["Text color: ",["$","code","code-0",{"children":"text-muted-foreground"}]," or ",["$","code","code-1",{"children":"text-accent-<name>"}],"."]}]]}],["$","tr","tr-2",{"children":[["$","td","td-0",{"children":["$","code","code-0",{"children":"className"}]}],["$","td","td-1",{"children":["$","code","code-0",{"children":"string"}]}],["$","td","td-2",{"children":"—"}],["$","td","td-3",{"children":"Merged last."}]]}]]}]]}]
-29:["$","h2","h2-2",{"id":"implementation-notes","children":"Implementation notes"}]
-2a:["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":["Base classes: ",["$","code","code-0",{"children":"font-mono text-caption uppercase tracking-[0.22em]"}],".\nNote it uses the ",["$","code","code-1",{"children":"text-caption"}]," token, not RULES §7's literal\n",["$","code","code-2",{"children":"text-[11px]"}],"."]}],"\n",["$","li","li-1",{"children":["Accents are declared inline in the ",["$","code","code-0",{"children":"cva"}],", not via ",["$","code","code-1",{"children":"_lib/accent.ts"}],"; adding\na new accent (RULES §12) means adding it in both places."]}],"\n",["$","li","li-2",{"children":["It is a ",["$","code","code-0",{"children":"<span>"}]," (inline). In a flex column it stacks fine; in flowing text\nwrap it or add ",["$","code","code-1",{"children":"block"}],"."]}],"\n"]}]
-2b:["$","h2","h2-3",{"id":"related","children":"Related"}]
-2c:["$","p","p-2",{"children":[["$","$L10","a-0",{"href":"/components/section-header","children":"SectionHeader"}]," · ",["$","$L10","a-1",{"href":"/components/pill-badge","children":"PillBadge"}]]}]
-2d:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/simple-page-title","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L3b",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"SimplePageTitle"}]]}],["$","$L10",null,{"href":"/components/divider","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L3b",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"Divider"}]]}]]}]
-2e:["$","$L3c",null,{"items":[{"id":"demo-Accents","text":"Accents"},{"id":"demo-AboveTitle","text":"Above a title"},{"id":"usage","text":"Usage"},{"id":"props","text":"Props"},{"id":"implementation-notes","text":"Implementation notes"},{"id":"related","text":"Related"}]}]
-2f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-30:["$","$L3d",null,{"children":["$","$36",null,{"name":"Next.MetadataOutlet","children":"$@3e"}]}]
-12:300
-3e:null
-39:true
-12:C
-1d:"$undefined"
+1d:["$","span",null,{"className":"font-medium text-foreground","children":"Divider"}]
+1e:["$","$L2a",null,{"items":[{"id":"demo-Accents","text":"Accents"},{"id":"demo-AboveTitle","text":"Above a title"}]}]
+1f:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+20:["$","$L2b",null,{"children":["$","$26",null,{"name":"Next.MetadataOutlet","children":"$@2c"}]}]
+f:300
+2c:null
+29:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-38:"$undefined"
-31:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+28:"$undefined"
+21:"$undefined"

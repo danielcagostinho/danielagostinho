@@ -1,118 +1,53 @@
 1:"$Sreact.fragment"
-2:"static/chunks/2658-345d6b68e2061569.js"
-3:"static/chunks/989-66d90dfea8cc0ad1.js"
-4:"static/chunks/7315-e3eb10b1c46a5c02.js"
-5:"static/chunks/4733-f67437fa506b3366.js"
-6:"static/chunks/224-2033836391dc45ef.js"
-7:"static/chunks/3809-f30b9e8c82b3746f.js"
-8:"static/chunks/5913-9f67fe06c2ec58d9.js"
-9:"static/chunks/app/layout-ce32b7c0fd692833.js"
-a:I[38401,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"Providers"]
-b:I[7446,["2658","$2","989","$3","7315","$4","4733","$5","224","$6","3809","$7","5913","$8","7177","$9"],"SiteHeader"]
-c:I[19452,[],""]
-d:I[59178,[],""]
-e:"static/chunks/4532-f0ab9a4a387617b8.js"
-f:"static/chunks/app/(docs)/components/%5Bslug%5D/page-6c966f3327a6dcb5.js"
-10:I[60989,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],""]
-14:"static/chunks/app/(docs)/layout-9331617ee3a8ea65.js"
-15:I[48493,["2658","$2","989","$3","7315","$4","3809","$7","6882","$14"],"Sidebar"]
-16:"static/chunks/app/(docs)/template-9b19628fc72b9432.js"
-17:I[78000,["7315","$4","494","$16"],"PageTransition"]
-1f:I[66780,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"DemoPreview"]
-28:"ViewportBoundary"
-29:I[12233,[],"$28"]
-2a:"MetadataBoundary"
-2b:I[12233,[],"$2a"]
-2c:"$Sreact.suspense"
-2d:I[73244,[],"IconMark"]
-:HL["/_next/static/css/a7190e60f3516559.css","style"]
-12:X
-1b:X
-1b:C
-20:T474,import { useState } from "react";
-import { InputShell, SimpleTokenIcon } from "@/components/ui";
-import { IconSize } from "@/types/sizes";
-import { BALANCE, USDC } from "./data";
-
-export default function InputShellAmountRow() {
-  const [amount, setAmount] = useState("");
-
-  return (
-    <div className="mx-auto w-full max-w-sm">
-      <InputShell interactive>
-        <SimpleTokenIcon token={USDC} size={IconSize.Small} />
-        <input
-          aria-label="Deposit amount in USDC"
-          inputMode="decimal"
-          placeholder="0.00"
-          className="body min-w-0 flex-1 bg-transparent text-foreground tabular-nums outline-none placeholder:text-muted-foreground/60"
-          value={amount}
-          onChange={(e) => setAmount(e.target.value.replace(/[^0-9.]/g, ""))}
-        />
-        <button
-          type="button"
-          className="label-xs rounded-md bg-surface-3 px-2 py-1 text-muted-foreground hover:text-foreground"
-          onClick={() => setAmount(String(BALANCE))}
-        >
-          Max
-        </button>
-        <span className="body text-muted-foreground">USDC</span>
-      </InputShell>
-    </div>
-  );
-}21:T486,import { InputShell } from "@/components/ui";
-
-export default function InputShellSizes() {
-  return (
-    <div className="mx-auto flex w-full max-w-sm flex-col gap-3">
-      {(["sm", "md", "lg"] as const).map((size) => (
-        <InputShell key={size} size={size} interactive>
-          <input
-            aria-label={`Limit price, ${size}`}
-            placeholder={`Limit price (${size})`}
-            className="body min-w-0 flex-1 bg-transparent text-foreground outline-none placeholder:text-muted-foreground/60"
-          />
-          <span className="body text-muted-foreground">USD</span>
-        </InputShell>
-      ))}
-      <InputShell>
-        <span className="body flex-1 text-foreground tabular-nums">
-          0.4821 ETH
-        </span>
-        <span className="body text-muted-foreground">Static</span>
-      </InputShell>
-      <InputShell disabled>
-        <input
-          disabled
-          aria-label="Take profit"
-          placeholder="Take profit unavailable"
-          className="body min-w-0 flex-1 cursor-not-allowed bg-transparent outline-none placeholder:text-muted-foreground/60"
-        />
-      </InputShell>
-    </div>
-  );
-}1e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"InputShell"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":["$","p",null,{"children":"Group an input and its surrounding controls inside one border."}]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","$L1f","AmountRow",{"demo":{"id":"AmountRow","key":"InputShell/AmountRow","title":"Ticket amount row","description":"An interactive shell around a bare input, a unit and a Max shortcut.","code":"$20"}}],["$","$L1f","Sizes",{"demo":{"id":"Sizes","key":"InputShell/Sizes","title":"Sizes and states","description":"Static by default; `interactive` adds hover and focus, `disabled` dims.","code":"$21"}}]]]}],"$L22","$L23"]}],"$L24"]}],["$L25"],"$L26"]}],"p":"$@27","v":null,"s":"$12"}}]]
-1c:[["children",{"s":{"n":"slug","t":"d","k":"input-shell","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$12"},"c":"$Q1e"}]]
-19:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$12"},"c":"$Q1c"}]]
-13:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L15",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$L17",null,{"children":["$","$Ld",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@18","v":null,"s":"$12"},"c":"$Q19"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a7190e60f3516559.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$La",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{"parallelRouterKey":"children","template":["$","$Ld",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$L10",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@11","v":null,"s":"$12"},"c":"$Q13"},"h":{"r":["$","$1","h",{"children":[null,["$","$L29",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"InputShell · Component Library"}],["$","meta","1",{"name":"description","content":"Group an input and its surrounding controls inside one border."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L2d","3",{}]]}]}],null]}],null]}],"p":"$@2e","v":null,"s":"$12"}},"u":"$@2f","b":"DyzcWXkAy2FWEMcqkWrLu"}
-30:I[79079,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"CodeView"]
-31:I[41415,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"default"]
-32:I[25028,["2658","$2","989","$3","7315","$4","4733","$5","3809","$7","5913","$8","4532","$e","2262","$f"],"Toc"]
-33:I[12233,[],"OutletBoundary"]
+2:"static/chunks/658-0add1ae5e913cdef.js"
+3:"static/chunks/989-0d5b88a01563c3b8.js"
+4:"static/chunks/136-9be6aaaab284386d.js"
+5:"static/chunks/92-85988004c118ad0a.js"
+6:"static/chunks/493-4dcfe6540be25d53.js"
+7:"static/chunks/app/layout-f7b298c805e04500.js"
+8:I[8401,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"Providers"]
+9:I[7446,["658","$2","989","$3","136","$4","92","$5","493","$6","177","$7"],"SiteHeader"]
+a:I[9452,[],""]
+b:I[9178,[],""]
+c:"static/chunks/app/(docs)/components/%5Bslug%5D/page-dad9843e530a4465.js"
+d:I[989,["658","$2","989","$3","262","$c"],""]
+11:"static/chunks/app/(docs)/layout-564c06dc7ce9b20b.js"
+12:I[8493,["658","$2","989","$3","136","$4","493","$6","882","$11"],"Sidebar"]
+13:"static/chunks/app/(docs)/template-47b0cda5b9a1f69e.js"
+14:I[8000,["136","$4","494","$13"],"PageTransition"]
+1c:I[1415,["658","$2","989","$3","262","$c"],"default"]
+23:"ViewportBoundary"
+24:I[2233,[],"$23"]
+25:"MetadataBoundary"
+26:I[2233,[],"$25"]
+27:"$Sreact.suspense"
+28:I[3244,[],"IconMark"]
+:HL["/_next/static/css/5343a68f809ef0e1.css","style"]
+:HL["/gallery/input-shell-AmountRow.webp","image"]
+:HL["/gallery/input-shell-Sizes.webp","image"]
+f:X
+18:X
+18:C
+1b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"flex gap-12","children":[["$","article",null,{"className":"min-w-0 max-w-3xl flex-1","children":[["$","header",null,{"className":"flex flex-col gap-3 pb-10","children":[["$","p",null,{"className":"font-mono text-primary text-xs uppercase tracking-[0.12em]","children":"Inputs"}],["$","h1",null,{"className":"font-heading font-semibold [overflow-wrap:anywhere] text-3xl text-foreground tracking-tight md:text-[2.75rem] md:leading-[1.1]","children":"InputShell"}],["$","div",null,{"className":"max-w-2xl text-lg text-muted-foreground leading-relaxed","children":[["$","p",null,{"children":"Group an input and its surrounding controls inside one border."}],["$","p",null,{"className":"mt-3 text-xs","children":"Display only · Shared with permission. No reuse or redistribution."}]]}]]}],["$","section",null,{"className":"flex flex-col gap-10","children":[["$","h2",null,{"id":"examples","className":"sr-only","children":"Examples"}],[["$","section","AmountRow",{"id":"demo-AmountRow","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Ticket amount row"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"InputShell — Ticket amount row preview","src":"/gallery/input-shell-AmountRow.webp"}]]}],["$","section","Sizes",{"id":"demo-Sizes","className":"scroll-mt-24","children":[["$","h3",null,{"className":"mb-3 text-lg font-medium","children":"Sizes and states"}],["$","img",null,{"className":"w-full rounded-xl border border-border","alt":"InputShell — Sizes and states preview","src":"/gallery/input-shell-Sizes.webp"}]]}]]]}],["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$Ld",null,{"href":"/components/textarea","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L1c",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Textarea"}]]}],["$","$Ld",null,{"href":"/components/labeled-field","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ","$L1d"]}],"$L1e"]}]]}]]}],"$L1f"]}],["$L20"],"$L21"]}],"p":"$@22","v":null,"s":"$f"}}]]
+19:[["children",{"s":{"n":"slug","t":"d","k":"input-shell","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@1a","v":"$18","s":"$f"},"c":"$Q1b"}]]
+16:[["children",{"s":"components","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@17","v":"$18","s":"$f"},"c":"$Q19"}]]
+10:[["children",{"s":"(docs)","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","div",null,{"className":"mx-auto flex w-full max-w-[90rem] gap-10 px-4 md:px-6","children":[["$","$L12",null,{}],["$","main",null,{"className":"min-w-0 flex-1 py-10 lg:py-12","children":["$","$La",null,{"parallelRouterKey":"children","template":["$","$L14",null,{"children":["$","$Lb",null,{}]}],"templateStyles":[],"templateScripts":null}]}]]}]]}],"p":"$@15","v":null,"s":"$f"},"c":"$Q16"}]]
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/5343a68f809ef0e1.css","precedence":"next"}]],["$","html",null,{"lang":"en","className":"dark overscroll-none font-restart-soft mono-local","children":["$","body",null,{"data-shells-theme":true,"data-simple":true,"className":"min-h-dvh bg-background text-foreground antialiased","children":["$","$L8",null,{"children":[["$","$L9",null,{}],["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}],"notFound":[["$","div",null,{"className":"mx-auto max-w-[90rem] px-4 md:px-6","children":["$","div",null,{"className":"flex flex-col items-start gap-3 py-20","children":[["$","p",null,{"className":"font-mono text-primary text-xs","children":"404"}],["$","h1",null,{"className":"font-heading font-semibold text-3xl text-foreground","children":"Nothing here"}],["$","$Ld",null,{"href":"/components","className":"text-primary text-sm hover:underline","children":"Browse all components"}]]}]}],[]]}]]}]}]}]]}],"p":"$@e","v":null,"s":"$f"},"c":"$Q10"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$27",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"InputShell · Component Library"}],["$","meta","1",{"name":"description","content":"Group an input and its surrounding controls inside one border."}],["$","link","2",{"rel":"icon","href":"/favicon.svg"}],["$","$L28","3",{}]]}]}],null]}],null]}],"p":"$@29","v":null,"s":"$f"}},"u":"$@2a","b":"uSVP9zzjN6t9dEK7OLq41"}
+2b:I[5028,["658","$2","989","$3","262","$c"],"Toc"]
+2c:I[2233,[],"OutletBoundary"]
 :HL["/_next/static/css/f7ebf40dbf83ad7b.css","style"]
-22:["$","div",null,{"className":"pt-6","children":["$","div",null,{"className":"doc-prose","children":[["$","h2","h2-0",{"id":"purpose","children":"Purpose"}],"\n",["$","p","p-0",{"children":"Shared dense control surface for ticket inputs and similar inline form rows."}],"\n",["$","p","p-1",{"children":"Use this before recreating another rounded dark input wrapper with the same height, padding, and optional focus chrome."}],"\n",["$","h2","h2-1",{"id":"reach-for-this-when","children":"Reach For This When"}],"\n",["$","ul","ul-0",{"children":["\n",["$","li","li-0",{"children":"The field body is a compact horizontal row with an input, suffix, icon, or action."}],"\n",["$","li","li-1",{"children":"The surface is the dark rounded shell used across Shells trade tickets."}],"\n",["$","li","li-2",{"children":"You want consistent size, padding, and optional focus treatment."}],"\n"]}],"\n",["$","h2","h2-2",{"id":"do-not-use-this-when","children":"Do Not Use This When"}],"\n",["$","ul","ul-1",{"children":["\n",["$","li","li-0",{"children":["The whole input should just use ",["$","code","code-0",{"children":"TextInput"}],"."]}],"\n",["$","li","li-1",{"children":"The control is a full card, menu row, or token chip."}],"\n",["$","li","li-2",{"children":"The layout needs stacked content instead of a single horizontal row."}],"\n"]}],"\n",["$","h2","h2-3",{"id":"api-notes","children":"API Notes"}],"\n",["$","ul","ul-2",{"children":["\n",["$","li","li-0",{"children":[["$","code","code-0",{"children":"size"}],": ",["$","code","code-1",{"children":"sm"}],", ",["$","code","code-2",{"children":"md"}],", ",["$","code","code-3",{"children":"lg"}]]}],"\n",["$","li","li-1",{"children":[["$","code","code-0",{"children":"interactive"}],": adds hover/focus shell treatment"]}],"\n",["$","li","li-2",{"children":[["$","code","code-0",{"children":"disabled"}],": dims the surface when the field is unavailable"]}],"\n",["$","li","li-3",{"children":[["$","code","code-0",{"children":"className"}],": acceptable for local tweaks, but avoid replacing the base shell recipe wholesale"]}],"\n"]}],"\n",["$","h2","h2-4",{"id":"composition-rules","children":"Composition Rules"}],"\n",["$","ul","ul-3",{"children":["\n",["$","li","li-0",{"children":["Keep behavior in the caller; ",["$","code","code-0",{"children":"InputShell"}]," is structural."]}],"\n",["$","li","li-1",{"children":["Prefer composing ",["$","code","code-0",{"children":"InputShell"}]," inside ",["$","code","code-1",{"children":"LabeledField"}]," rather than baking labels into the primitive."]}],"\n",["$","li","li-2",{"children":"If a route needs a truly different field shell, keep it route-private until a second consumer appears."}],"\n"]}],"\n",["$","h2","h2-5",{"id":"common-patterns","children":"Common Patterns"}],"\n",["$","$L30","pre-0,code-0",{"code":"<InputShell size=\"lg\" interactive>\n  <input className=\"body min-w-0 flex-1 bg-transparent outline-none\" />\n  <span className=\"body text-muted-foreground\">USD</span>\n</InputShell>","lang":"tsx","className":"my-4"}]]}]}]
-23:["$","nav",null,{"className":"mt-16 grid grid-cols-2 gap-4 border-border border-t pt-8","children":[["$","$L10",null,{"href":"/components/textarea","className":"group flex flex-col gap-1 rounded-xl p-3 transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":[["$","$L31",null,{"icon":{"name":"arrow-left","size":24,"node":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]]},"className":"size-3"}]," Previous"]}],["$","span",null,{"className":"font-medium text-foreground","children":"Textarea"}]]}],["$","$L10",null,{"href":"/components/labeled-field","className":"group flex flex-col items-end gap-1 rounded-xl p-3 text-right transition-[background-color] duration-150 ease-out hover:bg-surface-1","children":[["$","span",null,{"className":"flex items-center gap-1 text-muted-foreground text-xs","children":["Next ",["$","$L31",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]]}],["$","span",null,{"className":"font-medium text-foreground","children":"LabeledField"}]]}]]}]
-24:["$","$L32",null,{"items":[{"id":"demo-AmountRow","text":"Ticket amount row"},{"id":"demo-Sizes","text":"Sizes and states"},{"id":"purpose","text":"Purpose"},{"id":"reach-for-this-when","text":"Reach For This When"},{"id":"do-not-use-this-when","text":"Do Not Use This When"},{"id":"api-notes","text":"API Notes"},{"id":"composition-rules","text":"Composition Rules"},{"id":"common-patterns","text":"Common Patterns"}]}]
-25:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
-26:["$","$L33",null,{"children":["$","$2c",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
-12:300
-34:null
-2f:true
-12:C
-1d:"$undefined"
+1d:["$","$L1c",null,{"icon":{"name":"arrow-right","size":24,"node":[["path",{"d":"M5 12h14","key":"1ays0h"}],["path",{"d":"m12 5 7 7-7 7","key":"xquz4c"}]]},"className":"size-3"}]
+1e:["$","span",null,{"className":"font-medium text-foreground","children":"LabeledField"}]
+1f:["$","$L2b",null,{"items":[{"id":"demo-AmountRow","text":"Ticket amount row"},{"id":"demo-Sizes","text":"Sizes and states"}]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/f7ebf40dbf83ad7b.css","precedence":"next"}]
+21:["$","$L2c",null,{"children":["$","$27",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+f:300
+2d:null
+2a:true
+f:C
 1a:"$undefined"
-18:"$undefined"
-11:"$undefined"
-2e:"$undefined"
-27:"$undefined"
+17:"$undefined"
+15:"$undefined"
+e:"$undefined"
+29:"$undefined"
+22:"$undefined"
