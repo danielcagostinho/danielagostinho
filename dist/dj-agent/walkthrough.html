@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DJ Agent — Preparing a set from a local music library</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        color-scheme: dark;
+        --lime: #aff779;
+        background: #0c0c0f;
+        color: #f4f4f6;
+        font:
+          17px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          Arial,
+          sans-serif;
+      }
+      body {
+        margin: 0;
+      }
+      main {
+        width: min(90%, 1260px);
+        margin: auto;
+      }
+      header,
+      footer,
+      .row,
+      .actions,
+      .brand {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+      header,
+      footer {
+        padding: 26px 0;
+        border-bottom: 1px solid #29292e;
+      }
+      .brand {
+        gap: 10px;
+        font-size: 22px;
+        font-weight: 650;
+        letter-spacing: -0.04em;
+      }
+      small {
+        font:
+          500 12px/1.6 ui-monospace,
+          monospace;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--lime);
+      }
+      header small {
+        color: #b7b6bc;
+      }
+      h1,
+      h2 {
+        line-height: 1.04;
+        letter-spacing: -0.054em;
+        margin: 0;
+        font-weight: 600;
+        text-wrap: balance;
+      }
+      h1 {
+        font-size: clamp(44px, 5vw, 80px);
+        max-width: 820px;
+      }
+      em {
+        color: var(--lime);
+        font-style: normal;
+      }
+      .row {
+        margin: 54px 0 40px;
+        align-items: flex-end;
+      }
+      button,
+      a {
+        font: inherit;
+        font-size: 15px;
+        font-weight: 600;
+        cursor: pointer;
+        color: inherit;
+        background: transparent;
+        text-decoration: none;
+        border: 1px solid #45454b;
+        border-radius: 40px;
+        padding: 13px 22px;
+        white-space: nowrap;
+      }
+      button:hover,
+      a:hover {
+        border-color: white;
+      }
+      button.primary {
+        background: var(--lime);
+        color: #131a0f;
+        border-color: transparent;
+      }
+      button.primary:hover {
+        background: #caff9e;
+      }
+      .actions {
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      video,
+      img {
+        display: block;
+        width: 100%;
+      }
+      figure {
+        margin: 0;
+        position: relative;
+        border: 1px solid #313135;
+        border-radius: 18px;
+        overflow: hidden;
+      }
+      video {
+        aspect-ratio: 16/9;
+      }
+      #motion {
+        position: absolute;
+        bottom: 12px;
+        right: 12px;
+        color: white;
+        background: #131315dd;
+        padding: 9px 14px;
+        font-size: 12px;
+      }
+      section {
+        display: grid;
+        grid-template-columns: 1fr 1.28fr;
+        gap: 7%;
+        align-items: center;
+        padding: 85px 0;
+        border-bottom: 1px solid #303033;
+      }
+      h2 {
+        font-size: clamp(34px, 3.4vw, 54px);
+        margin: 20px 0;
+      }
+      p {
+        color: #b9b9c3;
+        max-width: 56ch;
+      }
+      strong {
+        color: white;
+      }
+      img {
+        border-radius: 14px;
+        border: 1px solid #303033;
+      }
+      footer {
+        padding: 44px 0;
+        flex-wrap: wrap;
+      }
+      footer p {
+        font-size: 15px;
+        margin: 0;
+      }
+      dialog {
+        width: min(94vw, 151vh);
+        max-width: none;
+        padding: 0;
+        background: #000;
+        border: 1px solid #444;
+        border-radius: 14px;
+      }
+      dialog::backdrop {
+        background: #080809ee;
+      }
+      #close {
+        position: absolute;
+        right: 12px;
+        top: 12px;
+        background: #151518db;
+        padding: 7px 15px;
+      }
+      @media (max-width: 980px) {
+        .row {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 26px;
+          margin: 36px 0 26px;
+        }
+        section {
+          grid-template-columns: 1fr;
+          gap: 20px;
+          padding: 42px 0;
+        }
+        header small {
+          font-size: 10px;
+        }
+        header {
+          padding: 18px 0;
+        }
+        button,
+        a {
+          font-size: 14px;
+          padding: 11px 14px;
+        }
+        #motion {
+          bottom: 5px;
+          right: 5px;
+          padding: 5px 10px;
+        }
+        figure {
+          border-radius: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand"
+          ><svg
+            width="33"
+            height="34"
+            fill="none"
+            stroke="#aff779"
+            stroke-width="3"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M2 15v4m5-9v14m5-20v26m5-18v10m5-16v22m5-17v12m5-8v4" />
+          </svg>
+          DJ Agent</span
+        ><small>Fictional sample library</small>
+      </header>
+      <div class="row">
+        <h1>How much of a set do you <em>already own?</em></h1>
+        <div class="actions">
+          <button class="primary" id="watch">
+            ▶ &nbsp; Watch film · 1 min</button
+          ><a href="DJ-Agent-Demo.html">Try desktop demo ↗</a>
+        </div>
+      </div>
+      <figure>
+        <video
+          id="loop"
+          muted
+          loop
+          playsinline
+          poster="DJ-Agent-Poster.jpg"
+          aria-label="Previewing a track in the DJ Agent library"
+          src="DJ-Agent-Hero.mp4"
+        ></video
+        ><button id="motion">Play preview</button>
+      </figure>
+      <section>
+        <div>
+          <small>01 &nbsp; / &nbsp; The problem</small>
+          <h2>A familiar title can hide a different mix.</h2>
+          <p>
+            I built DJ Agent to answer a question I kept asking while listening
+            to sets. Could I recreate that transition with the files I already
+            have?
+          </p>
+          <p>
+            In the fictional set <strong>Solar Drift</strong>, the library covers 14 of 18 tracks.
+            Three are missing. The fourth is more interesting. I have
+            <strong>Mirage</strong>, but the DJ played the
+            <strong>West Edit</strong>.
+          </p>
+        </div>
+        <img
+          src="DJ-Agent-solar.jpg"
+          alt="Solar Drift tracklist with 14 in the library, one different version and three missing"
+        />
+      </section>
+      <section>
+        <div>
+          <small>02 &nbsp; / &nbsp; The interaction</small>
+          <h2>Listen to one track. Inspect another.</h2>
+          <p>
+            The playing track stays highlighted while the side panel follows my
+            selection. I can check the key and tempo of the tracks either side
+            of a transition without interrupting playback.
+          </p>
+          <p>
+            In staging, I can compare two copies, review suggested tags and undo
+            an import.
+          </p>
+        </div>
+        <img
+          loading="lazy"
+          src="DJ-Agent-playing.jpg"
+          alt="Afterglow playing with its artwork, key, tempo and waveform visible"
+        />
+      </section>
+      <section>
+        <div>
+          <small>03 &nbsp; / &nbsp; The build</small>
+          <h2>A desktop workflow you can try in a browser.</h2>
+          <p>
+            The desktop app pairs Electron and React with a local Python
+            service. The demo reuses the React views and TypeScript matching
+            logic with an in-memory sample library.
+          </p>
+          <p>
+            Open <strong>Sets → Solar Drift → Different version</strong> and
+            save the West Edit to the wishlist. Then open Afterglow to see the
+            tracks around it.
+          </p>
+        </div>
+        <img
+          loading="lazy"
+          src="DJ-Agent-sets.jpg"
+          alt="Nine sets with illustrated covers and library coverage"
+        />
+      </section>
+      <footer>
+        <p>
+          This walkthrough and desktop demo use fictional tracks and two original audio previews. Reload
+          to reset your changes.
+        </p>
+        <a href="DJ-Agent-Demo.html">Try desktop demo ↗</a>
+      </footer>
+    </main>
+    <dialog id="player" aria-label="DJ Agent product film">
+      <video
+        controls
+        playsinline
+        preload="none"
+        id="film"
+        src="DJ-Agent-Film.mp4"
+        aria-label="One-minute walkthrough with on-screen text and instrumental music"
+      ></video
+      ><button id="close">Close ×</button>
+    </dialog>
+    <script>
+      const el = (id) => document.getElementById(id),
+        loop = el("loop"),
+        film = el("film"),
+        player = el("player");
+      let resume = false;
+      function playPreview() {
+        loop.play().catch(() => {});
+      }
+      loop.onplay = () => (el("motion").textContent = "Pause preview");
+      loop.onpause = () => (el("motion").textContent = "Play preview");
+      el("motion").onclick = () => (loop.paused ? playPreview() : loop.pause());
+      if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+        playPreview();
+      el("watch").onclick = () => {
+        resume = !loop.paused;
+        loop.pause();
+        player.showModal();
+        film.play().catch(() => {});
+      };
+      el("close").onclick = () => player.close();
+      player.onclose = () => {
+        film.pause();
+        if (resume) playPreview();
+      };
+    </script>
+  </body>
+</html>
